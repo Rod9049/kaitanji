@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>台股與全球市場儀表板｜加權指數、景氣燈號、台積電ADR每日整理</title>
+<!-- SEO: 上線後把 example.com.tw 改成自己的網域（canonical / og:url / JSON-LD / sitemap / robots 同步改） -->
+<meta name="description" content="台股與全球市場每日整理：加權指數 2026-12-16 收盤 36,866.52 點（+764.46 (+2.12%)）。景氣燈號（2026年10月）40 分紅燈，領先 104.64、同時 105.66。台股12/16結算日深V反轉收漲764點、櫃買漲3.62%；美股12/16費半大漲5.99%、台積電ADR漲5.04%，台指期夜盤37,849點。油輪攻擊推升能源與航運風險；景氣燈號連11個月紅燈，估值位階偏高需留意波動。今日台灣、英國、ECB三央行決議，明日日本央行、四巫日與0050/0056換股生效。07:30早報與21:30完整版更新，資料標出處與日期。">
+<link rel="canonical" href="https://example.com.tw/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="台股與全球市場儀表板">
+<meta property="og:title" content="台股與全球市場儀表板｜加權指數、景氣燈號、台積電ADR">
+<meta property="og:description" content="每日07:30早報與21:30完整版：台股籌碼、景氣燈號、估值、庫存backlog與全球財經，表格化加趨勢圖。">
+<meta property="og:url" content="https://example.com.tw/">
+<!-- og:image 上線後放自己的 1200x630 分享圖 -->
+<meta property="og:image" content="https://example.com.tw/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="台股與全球市場儀表板">
+<meta name="twitter:description" content="加權指數、景氣燈號、台積電ADR與全球財經每日整理。">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"台股與全球市場儀表板","url":"https://example.com.tw/","inLanguage":"zh-Hant-TW","description":"台股與全球市場每日整理：加權指數、景氣燈號、台積電ADR、庫存與backlog。"}
+</script>
+<style>
+:root{--navy:#0b2a4a;--ink:#17202a;--muted:#5b6b7a;--line:#dbe3ea;--up:#c0392b;--down:#1e8449;--bg:#f5f7fa;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+header{background:var(--navy);color:#fff;padding:14px 16px}header h1{margin:0;font-size:20px}header p{margin:4px 0 0;color:#cfe0ef;font-size:13px}
+nav{display:flex;gap:4px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);padding:0 8px}
+nav button{border:0;background:none;padding:12px 14px;font-size:15px;cursor:pointer;white-space:nowrap;color:var(--muted)}
+nav button[aria-selected="true"]{color:var(--navy);font-weight:700;border-bottom:3px solid var(--navy)}
+.wrap{max-width:1100px;margin:0 auto;padding:16px}
+.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}.quote b{font-size:18px}
+.up{color:var(--up)}.down{color:var(--down)}.muted{color:var(--muted);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.ad-slot{background:#eef2f6;border:1px dashed #b9c6d3;color:var(--muted);display:flex;align-items:center;justify-content:center;font-size:13px;border-radius:8px;margin:14px 0}
+.ad-top{min-height:90px}.ad-side{min-height:250px}
+.layout{display:grid;grid-template-columns:1fr 300px;gap:16px}@media(max-width:820px){.layout{grid-template-columns:1fr}
+ table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:8px;background:#fff}td{border:0;padding:4px 6px}}
+footer{padding:24px 16px;color:var(--muted);font-size:13px;text-align:center}footer a{color:var(--navy)}
+:focus-visible{outline:3px solid #2e86de;outline-offset:2px}
+</style>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b3d66">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="探吉">
+<link rel="apple-touch-icon" href="/icons/icon-192.png">
+</head>
+<body>
+<header><h1>台股與全球市場儀表板</h1><p>07:30 全球財經早報・21:30 統一完整版・資料核對後更新</p></header>
+<nav role="tablist" aria-label="主要分頁">
+<button role="tab" aria-selected="true" data-tab="overview" id="tab-overview" aria-controls="panel">總覽</button>
+<button role="tab" aria-selected="false" data-tab="morning" id="tab-morning" aria-controls="panel">全球早報</button>
+<button role="tab" aria-selected="false" data-tab="full" id="tab-full" aria-controls="panel">完整版</button>
+<button role="tab" aria-selected="false" data-tab="news" id="tab-news" aria-controls="panel">重大新聞</button>
+<button role="tab" aria-selected="false" data-tab="calendar" id="tab-calendar" aria-controls="panel">月曆</button>
+<button role="tab" aria-selected="false" data-tab="reports" id="tab-reports" aria-controls="panel">報告連結</button>
+</nav>
+<main class="wrap">
+<!-- SSG:START build.py 會把 data/overview.json 的總覽重點預渲染到這區，Google 爬蟲不跑 JS 也讀得到 -->
+<section aria-label="今日總覽重點">
+<h2>今日總覽重點（2026-12-17 09:07 更新）</h2>
+<p>加權指數 2026-12-16 收盤 36,866.52 點（+764.46 (+2.12%)）。景氣燈號（2026年10月）40 分紅燈，領先 104.64、同時 105.66。台股12/16結算日深V反轉收漲764點、櫃買漲3.62%；美股12/16費半大漲5.99%、台積電ADR漲5.04%，台指期夜盤37,849點。油輪攻擊推升能源與航運風險；景氣燈號連11個月紅燈，估值位階偏高需留意波動。今日台灣、英國、ECB三央行決議，明日日本央行、四巫日與0050/0056換股生效。 台積電 ADR 與美股連動、庫存與 backlog、估值專欄見全球早報與完整版分頁。資料出處：臺灣證券交易所、國家發展委員會，日期與口徑標示於各表。</p>
+</section>
+<!-- SSG:END -->
+<div id="panel" role="tabpanel" aria-labelledby="tab-overview" aria-live="polite"><p class="muted">載入總覽資料中…</p></div>
+<!-- AdSense: 審核通過後把廣告碼貼進下面容器，固定高度避免 CLS 版面跳動 -->
+<div class="ad-slot ad-top" aria-label="廣告版位（預留）">廣告版位預留 90px（AdSense 貼碼處）</div>
+<div class="layout"><div class="card"><h2>趨勢圖</h2>
+<div role="group" aria-label="圖表週期切換">
+<button data-range="day">日</button><button data-range="week">週</button><button data-range="month">月</button>
+</div><div id="chart" role="img" aria-label="加權指數趨勢圖"></div><p class="muted" id="chart-note"></p></div>
+<aside><div class="ad-slot ad-side" aria-label="廣告版位（預留）">廣告版位預留 250px（AdSense 貼碼處）</div></aside></div>
+</main>
+<footer>
+<p><a href="about.html">關於本站</a>・<a href="disclaimer.html">資料口徑與免責聲明</a>・<a href="privacy.html">隱私權政策</a></p>
+<p>本站資料僅供參考，不構成投資建議。資料來源與日期標示於各表，可能有延遲，請以官方公告為準。</p>
+</footer>
+<script>
+"use strict";
+var cache={}, currentOverview=null;
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function tableHtml(rows){if(!rows||!rows.length)return"";var h="<table><thead><tr>"+rows[0].map(function(c){return"<th scope='col'>"+esc(c)+"</th>"}).join("")+"</tr></thead><tbody>";
+for(var i=1;i<rows.length;i++){h+="<tr>"+rows[i].map(function(c){return"<td>"+esc(c)+"</td>"}).join("")+"</tr>"}return h+"</tbody></table>"}
+function renderOverview(d){currentOverview=d;var h="<p class='muted'>更新時間："+esc(d.updatedAt)+"・資料核對狀態：已核對</p><div class='quotes'>";
+d.quotes.forEach(function(q){var cls=String(q.change).indexOf("-")===0?"down":"up";
+h+="<div class='quote'><div class='muted'>"+esc(q.name)+"</div><b>"+esc(q.value)+"</b><div class='"+cls+"'>"+esc(q.change)+"</div><div class='muted'>"+esc(q.date)+"・<a href='"+esc(q.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(q.source)+"</a></div></div>"});
+h+="</div><div class='card'><h2>景氣燈號</h2><p>"+esc(d.businessCycle.month)+" 綜合分數 <b>"+esc(d.businessCycle.score)+" 分・"+esc(d.businessCycle.light)+"</b>，領先 "+esc(d.businessCycle.leading)+"、同時 "+esc(d.businessCycle.coincident)+"（<a href='"+esc(d.businessCycle.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.businessCycle.source)+"</a>）</p>"+(d.businessCycle.note?"<p>"+esc(d.businessCycle.note)+"</p>":"")+"<p>"+esc(d.theme)+"</p></div>";
+if(d.valuation&&d.valuation.rows)h+="<section class='card'><h2>估值專欄：本益比河流圖與巴菲特指標</h2>"+tableHtml(d.valuation.rows)+"<p class='muted'>"+esc(d.valuation.note)+"（<a href='"+esc(d.valuation.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.valuation.source)+"</a>）</p></section>";
+if(d.inventoryHighlights&&d.inventoryHighlights.length){h+="<section class='card'><h2>庫存／backlog 重點</h2>"+tableHtml([["產品","庫存水位／backlog","資料日期","來源"]].concat(d.inventoryHighlights.map(function(x){return[x.product,x.status,x.date,x.source]})))+"</section>"}
+if(d.headlines&&d.headlines.length){h+="<section class='card'><h2>重點新聞</h2><ul>"+d.headlines.map(function(x){return"<li><a href='"+esc(x.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(x.title)+"</a> <span class='muted'>"+esc(x.time)+"・"+esc(x.source)+"</span></li>"}).join("")+"</ul></section>"}
+document.getElementById("panel").innerHTML=h;drawChart("month")}
+function renderSections(d){var h="<p class='muted'>更新時間："+esc(d.updatedAt)+"</p>";
+(d.sections||[]).forEach(function(s){h+="<section class='card'><h2>"+esc(s.heading)+"</h2>"+tableHtml(s.rows)+(s.sourceUrl?"<p class='muted'><a href='"+esc(s.sourceUrl)+"' target='_blank' rel='noopener'>來源連結</a></p>":"")+"</section>"});
+document.getElementById("panel").innerHTML=h}
+function loadTab(tab){document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.tab===tab?"true":"false")});
+document.getElementById("panel").setAttribute("aria-labelledby","tab-"+tab);
+if(cache[tab]){tab==="overview"?renderOverview(cache[tab]):renderSections(cache[tab]);return}
+document.getElementById("panel").innerHTML="<p class='muted'>載入中…</p>";
+fetch("data/"+tab+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){cache[tab]=d;tab==="overview"?renderOverview(d):renderSections(d)})
+.catch(function(){document.getElementById("panel").innerHTML="<p>資料載入失敗，請稍後再試（本機直接開檔案時 fetch 會被瀏覽器擋，請用本機伺服器或部署後開啟）。</p>"})}
+function linePoints(points,w,h,min,max){return points.map(function(p,i){var x=points.length===1?w/2:i*(w/(points.length-1));var y=h-((p[1]-min)/(max-min||1))*h;return x.toFixed(1)+","+y.toFixed(1)}).join(" ")}
+function drawChart(range){if(!currentOverview)return;var s=currentOverview.chartSeries,pts=s[range]||[];
+var vals=pts.map(function(p){return p[1]}),min=Math.min.apply(null,vals),max=Math.max.apply(null,vals);
+document.getElementById("chart").innerHTML="<svg viewBox='0 0 640 220' width='100%' role='img' aria-label='"+esc(s.label)+"'><polyline fill='none' stroke='#0b2a4a' stroke-width='2' points='"+linePoints(pts,640,220,min,max)+"'/></svg>";
+document.getElementById("chart-note").textContent=s.label+"・區間 "+(pts[0]?pts[0][0]:"")+" 至 "+(pts.length?pts[pts.length-1][0]:"")+"・出處："+s.source+"・雙系列圖一律基期=100標準化比較";}
+document.querySelectorAll("nav button").forEach(function(b){b.addEventListener("click",function(){loadTab(b.dataset.tab)})});
+document.querySelectorAll("[data-range]").forEach(function(b){b.addEventListener("click",function(){drawChart(b.dataset.range)})});
+loadTab("overview"); /* 首頁只載 overview，其他分頁點了才 fetch */
+</script>
+<script>
+// PWA：註冊 service worker；推播訂閱需後端 VAPID 金鑰，部署時填入
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('/sw.js');
+}
+async function enablePush(vapidPublicKey) {
+  const reg = await navigator.serviceWorker.ready;
+  const perm = await Notification.requestPermission();
+  if (perm !== 'granted') return null;
+  const sub = await reg.pushManager.subscribe({
+    userVisibleOnly: true,
+    applicationServerKey: vapidPublicKey
+  });
+  return sub; // 將訂閱資訊送回後端保存，更新時由後端發送推播
+}
+</script>
+</body>
+</html>
