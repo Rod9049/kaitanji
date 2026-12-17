@@ -1,7 +1,7 @@
 {
   "name": "探吉財經",
   "short_name": "探吉",
-  "description": "台股與全球市場儀表板：探吉晨報、探吉晚報、重大速報",
+  "description": "探吉財經：今日台股盤勢、美股ADR、景氣燈號與法人籌碼每日整理",
   "lang": "zh-TW",
   "start_url": "/",
   "scope": "/",
