@@ -23,10 +23,11 @@ cards = "".join(card(q["name"], q["value"], q["change"], f'{q["date"]}<br>{q["so
 cards += card("景氣燈號", f'{bc["score"]} 分・{bc["light"]}',
               f'領先 {bc["leading"]}、同時 {bc["coincident"]}', f'{bc["month"]}<br>{bc["source"]}')
 bullets = "".join(f"<li><strong>{h['label']}</strong>{h['text']}</li>" for h in ov.get("highlights", [])) or f"<li><strong>【盤勢重點】</strong>{ov['theme']}</li>"
-ssg = f"""<!-- SSG:START build.py 依 data/overview.json 預渲染首屏六張核心行情卡與總覽重點 -->
-<section class="hero" aria-label="今日總覽重點">
-<h2>今日總覽重點（{ov['updatedAt']} 更新，行情為盤後／延遲資料）</h2>
-<div class="quotes">{cards}</div>
+ssg = f"""<!-- SSG:START build.py 依 data/overview.json 預渲染首屏六張核心行情卡與今日總覽重點 -->
+<div class="quotes core" style="margin-bottom:16px">{cards}</div>
+<section class="card hero-card" aria-label="今日總覽重點">
+<h2><span class="tag">今日總覽重點</span></h2>
+<p class="hero-meta">{ov['updatedAt']} 更新，行情為盤後／延遲資料</p>
 <ul>{bullets}</ul>
 </section>
 <!-- SSG:END -->"""
