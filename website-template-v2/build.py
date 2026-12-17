@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """SSG 範例：讀 data/overview.json，把總覽重點預渲染進 index.html 的 SSG 標記區，
 並更新 meta description、sitemap.xml、robots.txt。
-用法：python3 build.py [你的網域]，例：python3 build.py https://example.com.tw
+用法：python3 build.py [你的網域]，例：python3 build.py https://kaitanji.com
 每日更新流程：改 data/*.json → 跑本腳本 → push GitHub（Cloudflare Pages 自動部署）。"""
 import json, re, sys
 from pathlib import Path
 from datetime import date
 
 BASE = Path(__file__).resolve().parent
-DOMAIN = (sys.argv[1] if len(sys.argv) > 1 else "https://example.com.tw").rstrip("/")
+DOMAIN = (sys.argv[1] if len(sys.argv) > 1 else "https://kaitanji.com").rstrip("/")
 
 overview = json.loads((BASE / "data/overview.json").read_text(encoding="utf-8"))
 tw = next((q for q in overview["quotes"] if "加權" in q["name"]), overview["quotes"][0])
@@ -21,7 +21,7 @@ summary = (
 ssg = (
     "<!-- SSG:START build.py 會把 data/overview.json 的總覽重點預渲染到這區，Google 爬蟲不跑 JS 也讀得到 -->\n"
     f"<section aria-label=\"今日總覽重點\">\n<h2>今日總覽重點（{overview['updatedAt']} 更新）</h2>\n"
-    f"<p>{summary} 台積電 ADR 與美股連動、庫存與 backlog、估值專欄見全球早報與完整版分頁。"
+    f"<p>{summary} 台積電 ADR 與美股連動、庫存與 backlog、估值專欄見探吉晨報與探吉晚報分頁。"
     f"資料出處：{tw['source']}、{bc['source']}，日期與口徑標示於各表。</p>\n</section>\n<!-- SSG:END -->"
 )
 
@@ -30,7 +30,7 @@ html = re.sub(r"<!-- SSG:START.*?<!-- SSG:END -->", ssg, html, flags=re.S)
 desc = f"台股與全球市場每日整理：{summary}07:30早報與21:30完整版更新，資料標出處與日期。"
 html = re.sub(r'<meta name="description" content="[^"]*">',
               f'<meta name="description" content="{desc}">', html)
-html = html.replace("https://example.com.tw", DOMAIN)
+html = html.replace("https://kaitanji.com", DOMAIN)
 (BASE / "index.html").write_text(html, encoding="utf-8")
 
 pages = ["", "about.html", "privacy.html", "disclaimer.html"]

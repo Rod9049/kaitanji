@@ -4,41 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>台股與全球市場儀表板｜加權指數、景氣燈號、台積電ADR每日整理</title>
-<!-- SEO: 上線後把 example.com.tw 改成自己的網域（canonical / og:url / JSON-LD / sitemap / robots 同步改） -->
+<!-- SEO: 上線後把 kaitanji.com 改成自己的網域（canonical / og:url / JSON-LD / sitemap / robots 同步改） -->
 <meta name="description" content="台股與全球市場每日整理：加權指數 2026-12-16 收盤 36,866.52 點（+764.46 (+2.12%)）。景氣燈號（2026年10月）40 分紅燈，領先 104.64、同時 105.66。台股12/16結算日深V反轉收漲764點、櫃買漲3.62%；美股12/16費半大漲5.99%、台積電ADR漲5.04%，台指期夜盤37,849點。油輪攻擊推升能源與航運風險；景氣燈號連11個月紅燈，估值位階偏高需留意波動。今日台灣、英國、ECB三央行決議，明日日本央行、四巫日與0050/0056換股生效。07:30早報與21:30完整版更新，資料標出處與日期。">
-<link rel="canonical" href="https://example.com.tw/">
+<link rel="canonical" href="https://kaitanji.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="台股與全球市場儀表板">
 <meta property="og:title" content="台股與全球市場儀表板｜加權指數、景氣燈號、台積電ADR">
 <meta property="og:description" content="每日07:30早報與21:30完整版：台股籌碼、景氣燈號、估值、庫存backlog與全球財經，表格化加趨勢圖。">
-<meta property="og:url" content="https://example.com.tw/">
+<meta property="og:url" content="https://kaitanji.com/">
 <!-- og:image 上線後放自己的 1200x630 分享圖 -->
-<meta property="og:image" content="https://example.com.tw/og-image.png">
+<meta property="og:image" content="https://kaitanji.com/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="台股與全球市場儀表板">
 <meta name="twitter:description" content="加權指數、景氣燈號、台積電ADR與全球財經每日整理。">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"台股與全球市場儀表板","url":"https://example.com.tw/","inLanguage":"zh-Hant-TW","description":"台股與全球市場每日整理：加權指數、景氣燈號、台積電ADR、庫存與backlog。"}
+{"@context":"https://schema.org","@type":"WebSite","name":"台股與全球市場儀表板","url":"https://kaitanji.com/","inLanguage":"zh-Hant-TW","description":"台股與全球市場每日整理：加權指數、景氣燈號、台積電ADR、庫存與backlog。"}
 </script>
 <style>
-:root{--navy:#0b2a4a;--ink:#17202a;--muted:#5b6b7a;--line:#dbe3ea;--up:#c0392b;--down:#1e8449;--bg:#f5f7fa;--card:#fff}
-*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
-header{background:var(--navy);color:#fff;padding:14px 16px}header h1{margin:0;font-size:20px}header p{margin:4px 0 0;color:#cfe0ef;font-size:13px}
-nav{display:flex;gap:4px;overflow-x:auto;background:#fff;border-bottom:1px solid var(--line);padding:0 8px}
-nav button{border:0;background:none;padding:12px 14px;font-size:15px;cursor:pointer;white-space:nowrap;color:var(--muted)}
-nav button[aria-selected="true"]{color:var(--navy);font-weight:700;border-bottom:3px solid var(--navy)}
-.wrap{max-width:1100px;margin:0 auto;padding:16px}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
-.quote{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px}.quote b{font-size:18px}
-.up{color:var(--up)}.down{color:var(--down)}.muted{color:var(--muted);font-size:13px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin:14px 0}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
-.ad-slot{background:#eef2f6;border:1px dashed #b9c6d3;color:var(--muted);display:flex;align-items:center;justify-content:center;font-size:13px;border-radius:8px;margin:14px 0}
+:root{--navy:#0b2a4a;--navy2:#0e3a63;--ink:#17202a;--muted:#5b6b7a;--faint:#8a99a8;--line:#e2e9f0;--line2:#eef2f6;--up:#c0392b;--up-bg:#fdf0ee;--down:#1e8449;--down-bg:#ecf6f0;--bg:#f3f6f9;--card:#fff;--accent:#c9a227;--radius:14px;--shadow:0 1px 2px rgba(11,42,74,.05),0 6px 20px rgba(11,42,74,.06)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:15px}
+a{color:var(--navy2);text-decoration:none}a:hover{text-decoration:underline}
+/* 頂部導覽 */
+header{background:linear-gradient(120deg,var(--navy) 0%,var(--navy2) 70%,#14507f 100%);color:#fff;padding:20px 16px 18px;border-bottom:3px solid var(--accent)}
+.header-inner{max-width:1120px;margin:0 auto;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+header h1{margin:0;font-size:26px;font-weight:800;letter-spacing:.06em}
+header h1 .brand-sub{font-size:13px;font-weight:500;letter-spacing:.18em;color:#cfe0ef;margin-left:10px}
+header p{margin:0;color:#cfe0ef;font-size:13px;letter-spacing:.04em}
+nav{position:sticky;top:0;z-index:20;display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:0 max(8px,calc((100% - 1120px)/2));box-shadow:0 2px 10px rgba(11,42,74,.05)}
+nav::-webkit-scrollbar{display:none}
+nav button{border:0;background:none;padding:13px 16px;font-size:15px;font-family:inherit;cursor:pointer;white-space:nowrap;color:var(--muted);border-bottom:3px solid transparent;transition:color .15s,border-color .15s}
+nav button:hover{color:var(--navy)}
+nav button[aria-selected="true"]{color:var(--navy);font-weight:700;border-bottom-color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:18px 16px 8px}
+section[aria-label="今日總覽重點"]{background:linear-gradient(180deg,#fff,#fbfcfe);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px 20px;margin-bottom:16px}
+section[aria-label="今日總覽重點"] h2{margin:0 0 6px;font-size:17px;color:var(--navy)}
+section[aria-label="今日總覽重點"] p{margin:0;font-size:14.5px;color:#33414f}
+.updated{color:var(--faint);font-size:12.5px;margin:2px 0 12px;letter-spacing:.03em}
+.muted{color:var(--muted);font-size:13px}
+.up{color:var(--up)}.down{color:var(--down)}
+/* 指數小圖卡 */
+.quotes{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px;margin-bottom:4px}
+.quote{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:13px 15px 11px;position:relative;overflow:hidden}
+.quote::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--line)}
+.quote.is-up::before{background:var(--up)}.quote.is-down::before{background:var(--down)}
+.quote .q-name{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.03em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.quote .q-value{font-size:21px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.35;color:var(--ink)}
+.quote .q-change{display:inline-block;font-size:12.5px;font-weight:700;font-variant-numeric:tabular-nums;padding:1px 8px;border-radius:999px;margin:2px 0 6px}
+.quote .q-change.up{background:var(--up-bg)}.quote .q-change.down{background:var(--down-bg)}
+.quote .q-meta{font-size:11.5px;color:var(--faint);line-height:1.5}
+.quote .q-meta a{color:var(--faint)}
+/* 卡片與章節 */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;margin:16px 0}
+.card h2{margin:0 0 12px;font-size:17px;font-weight:800;color:var(--navy);padding-bottom:9px;border-bottom:2px solid var(--line2);display:flex;align-items:center;gap:8px}
+.card h2::before{content:"";width:4px;height:17px;border-radius:2px;background:var(--accent);flex:none}
+.card p{margin:8px 0}
+.bc-score{font-size:16px}.bc-score b{color:var(--up);font-size:19px}
+/* 表格 */
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:4px -4px;padding:0 4px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;font-variant-numeric:tabular-nums}
+thead th{background:#f0f4f8;color:var(--navy);font-weight:700;font-size:12.5px;letter-spacing:.04em;text-align:left;padding:9px 10px;border-bottom:2px solid #d7e1ec;white-space:nowrap}
+tbody td{padding:8px 10px;border-bottom:1px solid var(--line2);vertical-align:top;color:#2b3844}
+tbody tr:nth-child(even){background:#fafcfe}
+tbody tr:hover{background:#f2f7fc}
+td.num,th.num{text-align:right;white-space:nowrap}
+td.cell-up{color:var(--up);font-weight:600}td.cell-down{color:var(--down);font-weight:600}
+.source-note{font-size:12.5px;color:var(--faint);margin-top:10px}
+/* 頭條新聞卡片 */
+.headlines{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.headline{border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:linear-gradient(180deg,#fff,#fbfcfe);transition:border-color .15s,box-shadow .15s}
+.headline:hover{border-color:#c8d6e4;box-shadow:var(--shadow)}
+.headline a{font-size:15px;font-weight:700;color:var(--ink);line-height:1.55;display:block}
+.headline a:hover{color:var(--navy2);text-decoration:none}
+.headline .h-meta{margin-top:8px;font-size:12px;color:var(--faint)}
+/* 圖表 */
+.chart-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.chart-head h2{border-bottom:0;padding-bottom:0;margin-bottom:4px}
+.range-group{display:inline-flex;background:#eef2f6;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.range-group button{border:0;background:transparent;font-family:inherit;font-size:13px;padding:5px 16px;border-radius:999px;cursor:pointer;color:var(--muted);transition:all .15s}
+.range-group button:hover{color:var(--navy)}
+.range-group button[aria-pressed="true"]{background:var(--navy);color:#fff;font-weight:700;box-shadow:0 2px 6px rgba(11,42,74,.25)}
+#chart{width:100%;height:300px;margin-top:6px}
+#chart canvas{display:block;width:100%;height:100%}
+#chart-note{font-size:12px;color:var(--faint);margin:8px 0 0}
+.layout{display:block}
+.ad-slot{display:none!important;/* 廣告版位預留先隱藏，AdSense通過後移除此行 */background:#eef2f6;border:1px dashed #b9c6d3;color:var(--muted);align-items:center;justify-content:center;font-size:13px;border-radius:8px;margin:14px 0}
 .ad-top{min-height:90px}.ad-side{min-height:250px}
-.layout{display:grid;grid-template-columns:1fr 300px;gap:16px}@media(max-width:820px){.layout{grid-template-columns:1fr}
- table,thead,tbody,tr,th,td{display:block}thead{display:none}tr{border:1px solid var(--line);border-radius:10px;margin:10px 0;padding:8px;background:#fff}td{border:0;padding:4px 6px}}
-footer{padding:24px 16px;color:var(--muted);font-size:13px;text-align:center}footer a{color:var(--navy)}
+footer{margin-top:28px;padding:26px 16px 34px;color:var(--muted);font-size:13px;text-align:center;background:#fff;border-top:1px solid var(--line)}
+footer a{color:var(--navy);font-weight:600}
+footer p{margin:6px 0}
 :focus-visible{outline:3px solid #2e86de;outline-offset:2px}
+@media(max-width:640px){
+ header{padding:16px 14px 14px}header h1{font-size:22px}header h1 .brand-sub{display:none}
+ .wrap{padding:14px 10px 4px}
+ .quotes{grid-template-columns:repeat(2,1fr);gap:9px}
+ .quote{padding:11px 12px 9px}.quote .q-value{font-size:18px}
+ .card{padding:14px 13px;margin:12px 0;border-radius:12px}
+ .headlines{grid-template-columns:1fr}
+ #chart{height:240px}
+ table{font-size:12.5px}thead th,tbody td{padding:7px 8px}
+ nav button{padding:12px 12px;font-size:14.5px}
+}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="theme-color" content="#0b3d66">
@@ -48,11 +115,11 @@ footer{padding:24px 16px;color:var(--muted);font-size:13px;text-align:center}foo
 <link rel="apple-touch-icon" href="/icons/icon-192.png">
 </head>
 <body>
-<header><h1>台股與全球市場儀表板</h1><p>07:30 全球財經早報・21:30 統一完整版・資料核對後更新</p></header>
+<header><div class="header-inner"><h1>探吉財經<span class="brand-sub">KAITANJI</span></h1><p>探吉晨報 07:30・探吉晚報 21:30・重大突發即時速報</p></div></header>
 <nav role="tablist" aria-label="主要分頁">
 <button role="tab" aria-selected="true" data-tab="overview" id="tab-overview" aria-controls="panel">總覽</button>
-<button role="tab" aria-selected="false" data-tab="morning" id="tab-morning" aria-controls="panel">全球早報</button>
-<button role="tab" aria-selected="false" data-tab="full" id="tab-full" aria-controls="panel">完整版</button>
+<button role="tab" aria-selected="false" data-tab="morning" id="tab-morning" aria-controls="panel">探吉晨報</button>
+<button role="tab" aria-selected="false" data-tab="full" id="tab-full" aria-controls="panel">探吉晚報</button>
 <button role="tab" aria-selected="false" data-tab="news" id="tab-news" aria-controls="panel">重大新聞</button>
 <button role="tab" aria-selected="false" data-tab="calendar" id="tab-calendar" aria-controls="panel">月曆</button>
 <button role="tab" aria-selected="false" data-tab="reports" id="tab-reports" aria-controls="panel">報告連結</button>
@@ -61,38 +128,43 @@ footer{padding:24px 16px;color:var(--muted);font-size:13px;text-align:center}foo
 <!-- SSG:START build.py 會把 data/overview.json 的總覽重點預渲染到這區，Google 爬蟲不跑 JS 也讀得到 -->
 <section aria-label="今日總覽重點">
 <h2>今日總覽重點（2026-12-17 09:07 更新）</h2>
-<p>加權指數 2026-12-16 收盤 36,866.52 點（+764.46 (+2.12%)）。景氣燈號（2026年10月）40 分紅燈，領先 104.64、同時 105.66。台股12/16結算日深V反轉收漲764點、櫃買漲3.62%；美股12/16費半大漲5.99%、台積電ADR漲5.04%，台指期夜盤37,849點。油輪攻擊推升能源與航運風險；景氣燈號連11個月紅燈，估值位階偏高需留意波動。今日台灣、英國、ECB三央行決議，明日日本央行、四巫日與0050/0056換股生效。 台積電 ADR 與美股連動、庫存與 backlog、估值專欄見全球早報與完整版分頁。資料出處：臺灣證券交易所、國家發展委員會，日期與口徑標示於各表。</p>
+<p>加權指數 2026-12-16 收盤 36,866.52 點（+764.46 (+2.12%)）。景氣燈號（2026年10月）40 分紅燈，領先 104.64、同時 105.66。台股12/16結算日深V反轉收漲764點、櫃買漲3.62%；美股12/16費半大漲5.99%、台積電ADR漲5.04%，台指期夜盤37,849點。油輪攻擊推升能源與航運風險；景氣燈號連11個月紅燈，估值位階偏高需留意波動。今日台灣、英國、ECB三央行決議，明日日本央行、四巫日與0050/0056換股生效。 台積電 ADR 與美股連動、庫存與 backlog、估值專欄見探吉晨報與探吉晚報分頁。資料出處：臺灣證券交易所、國家發展委員會，日期與口徑標示於各表。</p>
 </section>
 <!-- SSG:END -->
 <div id="panel" role="tabpanel" aria-labelledby="tab-overview" aria-live="polite"><p class="muted">載入總覽資料中…</p></div>
 <!-- AdSense: 審核通過後把廣告碼貼進下面容器，固定高度避免 CLS 版面跳動 -->
-<div class="ad-slot ad-top" aria-label="廣告版位（預留）">廣告版位預留 90px（AdSense 貼碼處）</div>
-<div class="layout"><div class="card"><h2>趨勢圖</h2>
-<div role="group" aria-label="圖表週期切換">
-<button data-range="day">日</button><button data-range="week">週</button><button data-range="month">月</button>
-</div><div id="chart" role="img" aria-label="加權指數趨勢圖"></div><p class="muted" id="chart-note"></p></div>
-<aside><div class="ad-slot ad-side" aria-label="廣告版位（預留）">廣告版位預留 250px（AdSense 貼碼處）</div></aside></div>
+<!-- 廣告版位預留（隱藏，AdSense通過後在此貼碼） -->
+<div class="layout"><div class="card"><div class="chart-head"><h2>趨勢圖</h2>
+<div class="range-group" role="group" aria-label="圖表週期切換">
+<button data-range="day" aria-pressed="false">日</button><button data-range="week" aria-pressed="false">週</button><button data-range="month" aria-pressed="true">月</button>
+</div></div><div id="chart" role="img" aria-label="加權指數趨勢圖"></div><p class="muted" id="chart-note"></p></div>
+<!-- 廣告版位預留（隱藏） --></div>
 </main>
 <footer>
 <p><a href="about.html">關於本站</a>・<a href="disclaimer.html">資料口徑與免責聲明</a>・<a href="privacy.html">隱私權政策</a></p>
-<p>本站資料僅供參考，不構成投資建議。資料來源與日期標示於各表，可能有延遲，請以官方公告為準。</p>
+<p>本內容為資訊整理，不構成投資建議。資料來源與日期標示於各表，行情為盤後／延遲資料，請以官方公告為準。</p>
 </footer>
 <script>
 "use strict";
 var cache={}, currentOverview=null;
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function tableHtml(rows){if(!rows||!rows.length)return"";var h="<table><thead><tr>"+rows[0].map(function(c){return"<th scope='col'>"+esc(c)+"</th>"}).join("")+"</tr></thead><tbody>";
-for(var i=1;i<rows.length;i++){h+="<tr>"+rows[i].map(function(c){return"<td>"+esc(c)+"</td>"}).join("")+"</tr>"}return h+"</tbody></table>"}
-function renderOverview(d){currentOverview=d;var h="<p class='muted'>更新時間："+esc(d.updatedAt)+"・資料核對狀態：已核對</p><div class='quotes'>";
+function cellClass(c){var s=String(c==null?"":c).trim();
+if(/^[+＋]/.test(s)&&/[0-9]/.test(s))return" class='num cell-up'";
+if(/^[-−–]/.test(s)&&/[0-9]/.test(s)&&!/^\d{4}-/.test(s))return" class='num cell-down'";
+if(/^[\d,]+(\.\d+)?(%|點|元|口|張|億|兆)?$/.test(s))return" class='num'";
+return""}
+function tableHtml(rows){if(!rows||!rows.length)return"";var h="<div class='table-wrap'><table><thead><tr>"+rows[0].map(function(c){return"<th scope='col'>"+esc(c)+"</th>"}).join("")+"</tr></thead><tbody>";
+for(var i=1;i<rows.length;i++){h+="<tr>"+rows[i].map(function(c){return"<td"+cellClass(c)+">"+esc(c)+"</td>"}).join("")+"</tr>"}return h+"</tbody></table></div>"}
+function renderOverview(d){currentOverview=d;var h="<p class='updated'>更新時間："+esc(d.updatedAt)+"</p><div class='quotes'>";
 d.quotes.forEach(function(q){var cls=String(q.change).indexOf("-")===0?"down":"up";
-h+="<div class='quote'><div class='muted'>"+esc(q.name)+"</div><b>"+esc(q.value)+"</b><div class='"+cls+"'>"+esc(q.change)+"</div><div class='muted'>"+esc(q.date)+"・<a href='"+esc(q.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(q.source)+"</a></div></div>"});
-h+="</div><div class='card'><h2>景氣燈號</h2><p>"+esc(d.businessCycle.month)+" 綜合分數 <b>"+esc(d.businessCycle.score)+" 分・"+esc(d.businessCycle.light)+"</b>，領先 "+esc(d.businessCycle.leading)+"、同時 "+esc(d.businessCycle.coincident)+"（<a href='"+esc(d.businessCycle.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.businessCycle.source)+"</a>）</p>"+(d.businessCycle.note?"<p>"+esc(d.businessCycle.note)+"</p>":"")+"<p>"+esc(d.theme)+"</p></div>";
-if(d.valuation&&d.valuation.rows)h+="<section class='card'><h2>估值專欄：本益比河流圖與巴菲特指標</h2>"+tableHtml(d.valuation.rows)+"<p class='muted'>"+esc(d.valuation.note)+"（<a href='"+esc(d.valuation.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.valuation.source)+"</a>）</p></section>";
+h+="<div class='quote is-"+cls+"'><div class='q-name'>"+esc(q.name)+"</div><div class='q-value'>"+esc(q.value)+"</div><span class='q-change "+cls+"'>"+esc(q.change)+"</span><div class='q-meta'>"+esc(q.date)+"<br><a href='"+esc(q.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(q.source)+"</a></div></div>"});
+h+="</div><div class='card'><h2>景氣燈號</h2><p class='bc-score'>"+esc(d.businessCycle.month)+" 綜合分數 <b>"+esc(d.businessCycle.score)+" 分・"+esc(d.businessCycle.light)+"</b>，領先 "+esc(d.businessCycle.leading)+"、同時 "+esc(d.businessCycle.coincident)+"（<a href='"+esc(d.businessCycle.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.businessCycle.source)+"</a>）</p>"+(d.businessCycle.note?"<p>"+esc(d.businessCycle.note)+"</p>":"")+"<p>"+esc(d.theme)+"</p></div>";
+if(d.valuation&&d.valuation.rows)h+="<section class='card'><h2>估值專欄：本益比河流圖與巴菲特指標</h2>"+tableHtml(d.valuation.rows)+"<p class='source-note'>"+esc(d.valuation.note)+"（<a href='"+esc(d.valuation.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(d.valuation.source)+"</a>）</p></section>";
 if(d.inventoryHighlights&&d.inventoryHighlights.length){h+="<section class='card'><h2>庫存／backlog 重點</h2>"+tableHtml([["產品","庫存水位／backlog","資料日期","來源"]].concat(d.inventoryHighlights.map(function(x){return[x.product,x.status,x.date,x.source]})))+"</section>"}
-if(d.headlines&&d.headlines.length){h+="<section class='card'><h2>重點新聞</h2><ul>"+d.headlines.map(function(x){return"<li><a href='"+esc(x.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(x.title)+"</a> <span class='muted'>"+esc(x.time)+"・"+esc(x.source)+"</span></li>"}).join("")+"</ul></section>"}
+if(d.headlines&&d.headlines.length){h+="<section class='card'><h2>重點新聞</h2><div class='headlines'>"+d.headlines.map(function(x){return"<article class='headline'><a href='"+esc(x.sourceUrl)+"' target='_blank' rel='noopener'>"+esc(x.title)+"</a><div class='h-meta'>"+esc(x.time)+"・"+esc(x.source)+"</div></article>"}).join("")+"</div></section>"}
 document.getElementById("panel").innerHTML=h;drawChart("month")}
-function renderSections(d){var h="<p class='muted'>更新時間："+esc(d.updatedAt)+"</p>";
-(d.sections||[]).forEach(function(s){h+="<section class='card'><h2>"+esc(s.heading)+"</h2>"+tableHtml(s.rows)+(s.sourceUrl?"<p class='muted'><a href='"+esc(s.sourceUrl)+"' target='_blank' rel='noopener'>來源連結</a></p>":"")+"</section>"});
+function renderSections(d){var h="<p class='updated'>更新時間："+esc(d.updatedAt)+"</p>";
+(d.sections||[]).forEach(function(s){h+="<section class='card'><h2>"+esc(s.heading)+"</h2>"+tableHtml(s.rows)+(s.sourceUrl?"<p class='source-note'><a href='"+esc(s.sourceUrl)+"' target='_blank' rel='noopener'>來源連結</a></p>":"")+"</section>"});
 document.getElementById("panel").innerHTML=h}
 function loadTab(tab){document.querySelectorAll("nav button").forEach(function(b){b.setAttribute("aria-selected",b.dataset.tab===tab?"true":"false")});
 document.getElementById("panel").setAttribute("aria-labelledby","tab-"+tab);
@@ -100,11 +172,78 @@ if(cache[tab]){tab==="overview"?renderOverview(cache[tab]):renderSections(cache[
 document.getElementById("panel").innerHTML="<p class='muted'>載入中…</p>";
 fetch("data/"+tab+".json").then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(d){cache[tab]=d;tab==="overview"?renderOverview(d):renderSections(d)})
 .catch(function(){document.getElementById("panel").innerHTML="<p>資料載入失敗，請稍後再試（本機直接開檔案時 fetch 會被瀏覽器擋，請用本機伺服器或部署後開啟）。</p>"})}
-function linePoints(points,w,h,min,max){return points.map(function(p,i){var x=points.length===1?w/2:i*(w/(points.length-1));var y=h-((p[1]-min)/(max-min||1))*h;return x.toFixed(1)+","+y.toFixed(1)}).join(" ")}
-function drawChart(range){if(!currentOverview)return;var s=currentOverview.chartSeries,pts=s[range]||[];
+var currentRange="month";
+function fmtVal(v){if(Math.abs(v)>=1000)return v.toLocaleString("zh-TW",{maximumFractionDigits:0});
+if(Math.abs(v)>=100)return v.toFixed(1);return v.toFixed(2)}
+/* Fritsch–Carlson 單調三次插值：平滑曲線通過每個真實採樣點且不超射 */
+function monotoneTangents(xs,ys){var n=xs.length,m=[],d=[];
+for(var i=0;i<n-1;i++)d[i]=(ys[i+1]-ys[i])/((xs[i+1]-xs[i])||1);
+m[0]=d[0];m[n-1]=d[n-2];
+for(var i=1;i<n-1;i++){m[i]=(d[i-1]*d[i]<=0)?0:(d[i-1]+d[i])/2}
+for(var i=0;i<n-1;i++){if(d[i]===0){m[i]=0;m[i+1]=0}else{var a=m[i]/d[i],b=m[i+1]/d[i],s=a*a+b*b;
+if(s>9){var t=3/Math.sqrt(s);m[i]=t*a*d[i];m[i+1]=t*b*d[i]}}}
+return m}
+function drawChart(range){if(!currentOverview)return;currentRange=range;
+document.querySelectorAll("[data-range]").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.range===range?"true":"false")});
+var s=currentOverview.chartSeries,pts=(s[range]||[]).filter(function(p){return p&&isFinite(p[1])});
+var box=document.getElementById("chart");if(!pts.length){box.innerHTML="<p class='muted'>此週期尚無資料</p>";return}
+var W=box.clientWidth||640,H=box.clientHeight||300,dpr=window.devicePixelRatio||1;
+var cv=document.createElement("canvas");cv.width=W*dpr;cv.height=H*dpr;
+cv.setAttribute("role","img");cv.setAttribute("aria-label",s.label);
+box.innerHTML="";box.appendChild(cv);
+var ctx=cv.getContext("2d");ctx.scale(dpr,dpr);
+var padL=58,padR=78,padT=16,padB=30,iw=W-padL-padR,ih=H-padT-padB;
 var vals=pts.map(function(p){return p[1]}),min=Math.min.apply(null,vals),max=Math.max.apply(null,vals);
-document.getElementById("chart").innerHTML="<svg viewBox='0 0 640 220' width='100%' role='img' aria-label='"+esc(s.label)+"'><polyline fill='none' stroke='#0b2a4a' stroke-width='2' points='"+linePoints(pts,640,220,min,max)+"'/></svg>";
-document.getElementById("chart-note").textContent=s.label+"・區間 "+(pts[0]?pts[0][0]:"")+" 至 "+(pts.length?pts[pts.length-1][0]:"")+"・出處："+s.source+"・雙系列圖一律基期=100標準化比較";}
+var span=(max-min)||Math.abs(max)*0.05||1;min-=span*0.08;max+=span*0.08;
+var xs=pts.map(function(p,i){return padL+(pts.length===1?iw/2:i*(iw/(pts.length-1)))});
+var ys=vals.map(function(v){return padT+ih-((v-min)/(max-min))*ih});
+var up=vals[vals.length-1]>=vals[0],line=up?"#c0392b":"#1e8449";
+ctx.font="11px 'Noto Sans TC',sans-serif";
+/* 格線與數值軸 */
+for(var g=0;g<=4;g++){var gv=min+(max-min)*g/4,gy=padT+ih-(ih*g/4);
+ctx.strokeStyle=g===0?"#d7e1ec":"#edf1f5";ctx.lineWidth=1;
+ctx.beginPath();ctx.moveTo(padL,gy);ctx.lineTo(padL+iw,gy);ctx.stroke();
+ctx.fillStyle="#8a99a8";ctx.textAlign="right";ctx.textBaseline="middle";
+ctx.fillText(fmtVal(gv),padL-8,gy)}
+/* 日期軸：首／中／末 */
+ctx.fillStyle="#8a99a8";ctx.textBaseline="top";
+var idx=[0,Math.floor((pts.length-1)/2),pts.length-1].filter(function(v,i,a){return a.indexOf(v)===i});
+idx.forEach(function(i){ctx.textAlign=i===0?"left":(i===pts.length-1?"right":"center");
+ctx.fillText(String(pts[i][0]).slice(2),xs[i],padT+ih+8)});
+/* 平滑曲線路徑 */
+function tracePath(){ctx.beginPath();ctx.moveTo(xs[0],ys[0]);
+if(pts.length===2){ctx.lineTo(xs[1],ys[1]);return}
+var m=monotoneTangents(xs,ys);
+for(var i=0;i<pts.length-1;i++){var dx=xs[i+1]-xs[i];
+ctx.bezierCurveTo(xs[i]+dx/3,ys[i]+m[i]*dx/3,xs[i+1]-dx/3,ys[i+1]-m[i+1]*dx/3,xs[i+1],ys[i+1])}}
+/* 面積填色 */
+tracePath();ctx.lineTo(xs[xs.length-1],padT+ih);ctx.lineTo(xs[0],padT+ih);ctx.closePath();
+var grad=ctx.createLinearGradient(0,padT,0,padT+ih);
+grad.addColorStop(0,up?"rgba(192,57,43,.16)":"rgba(30,132,73,.16)");
+grad.addColorStop(1,up?"rgba(192,57,43,0)":"rgba(30,132,73,0)");
+ctx.fillStyle=grad;ctx.fill();
+/* 曲線 */
+tracePath();ctx.strokeStyle=line;ctx.lineWidth=2.2;ctx.lineJoin="round";ctx.lineCap="round";ctx.stroke();
+/* 採樣點（點少時顯示） */
+if(pts.length<=14){ctx.fillStyle="#fff";pts.forEach(function(p,i){ctx.beginPath();
+ctx.arc(xs[i],ys[i],3,0,Math.PI*2);ctx.fill();ctx.strokeStyle=line;ctx.lineWidth=1.6;ctx.stroke()})}
+/* 最新值標註 */
+var lx=xs[xs.length-1],ly=ys[ys.length-1],label=fmtVal(vals[vals.length-1]);
+ctx.beginPath();ctx.arc(lx,ly,4.5,0,Math.PI*2);ctx.fillStyle=line;ctx.fill();
+ctx.strokeStyle="#fff";ctx.lineWidth=2;ctx.stroke();
+ctx.font="700 12.5px 'Noto Sans TC',sans-serif";
+var tw=ctx.measureText(label).width,bw=tw+16,bh=22;
+var bx=Math.min(lx+10,W-bw-2),by=Math.max(2,Math.min(ly-bh/2,H-padB-bh));
+ctx.fillStyle=line;ctx.beginPath();
+if(ctx.roundRect)ctx.roundRect(bx,by,bw,bh,6);else ctx.rect(bx,by,bw,bh);
+ctx.fill();ctx.fillStyle="#fff";ctx.textAlign="center";ctx.textBaseline="middle";
+ctx.fillText(label,bx+bw/2,by+bh/2+0.5);
+var chg=vals[0]?((vals[vals.length-1]/vals[0]-1)*100):0;
+document.getElementById("chart-note").textContent=s.label+"・區間 "+pts[0][0]+" 至 "+pts[pts.length-1][0]+
+"・區間漲跌 "+(chg>=0?"+":"")+chg.toFixed(2)+"%・出處："+s.source;}
+var resizeTimer=null;
+window.addEventListener("resize",function(){clearTimeout(resizeTimer);
+resizeTimer=setTimeout(function(){if(currentOverview)drawChart(currentRange)},150)});
 document.querySelectorAll("nav button").forEach(function(b){b.addEventListener("click",function(){loadTab(b.dataset.tab)})});
 document.querySelectorAll("[data-range]").forEach(function(b){b.addEventListener("click",function(){drawChart(b.dataset.range)})});
 loadTab("overview"); /* 首頁只載 overview，其他分頁點了才 fetch */
