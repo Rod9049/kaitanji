@@ -358,7 +358,7 @@ return "<article class='headline'><div class='h-meta'>"+esc(x.time)+"・"+esc(x.
 }
 var main="";
 if(d.chartSeries)main+=chartCardHtml("ov-chart1","加權指數趨勢",true);
-if(d.dualSeries)main+=chartCardHtml("ov-chart2","標普500 費半 SOX（基期=100）",true);
+if(d.dualSeries)main+=chartCardHtml("ov-chart2","標普500 費半 SOX（首點=100）",true);
 if(d.valuation&&d.valuation.rows)
 main+=sectionCard("估值專欄：本益比河流圖與巴菲特指標",d.valuation.rows,
 "<p class='source-note'>"+esc(d.valuation.note)+fnLink(d.valuation.sourceUrl,d.valuation.source)+"</p>",{noFold:true});
@@ -396,7 +396,7 @@ series:[{name:s.label.replace(/近半年.*$/,""),color:null,pointsByRange:{day:s
 }
 function resample(points,range){
 var pts=(points||[]).filter(function(p){return p&&isFinite(p[1])});
-if(range==="day")return pts.slice(-22);
+if(range==="day")return pts.slice(-35);
 var bucket={};
 pts.forEach(function(p){
 var d=new Date(p[0]+"T00:00:00"),key;
@@ -404,12 +404,14 @@ if(range==="month")key=p[0].slice(0,7);
 else{var day=(d.getDay()+6)%7;d.setDate(d.getDate()-day);key=d.toISOString().slice(0,10)}
 bucket[key]=p; /* 每桶取最後一點 */
 });
-return Object.keys(bucket).sort().map(function(k){return bucket[k]});
+return Object.keys(bucket).sort().map(function(k){return bucket[k]}).slice(-35);
 }
 function dualSeriesCfg(s){
+function norm(pts){if(!pts.length)return pts;var b=pts[0][1];
+return pts.map(function(p){return[p[0],Math.round(p[1]/b*10000)/100]})}
 function cfg(x,color){return{name:x.name,color:color,pointsByRange:{
-day:resample(x.points,"day"),week:resample(x.points,"week"),month:resample(x.points,"month")}}}
-return{label:s.label,source:"Yahoo Finance 日線（基期=100 標準化）",area:false,
+day:norm(resample(x.points,"day")),week:norm(resample(x.points,"week")),month:norm(resample(x.points,"month"))}}}
+return{label:s.label,source:"Yahoo Finance 日線（各週期首點=100 標準化，日/週/月各35點）",area:false,
 series:[cfg(s.seriesA,"#1a4474"),cfg(s.seriesB,"#c8102e")]};
 }
 function fmtVal(v){if(Math.abs(v)>=1000)return v.toLocaleString("zh-TW",{maximumFractionDigits:0});
