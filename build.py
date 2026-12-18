@@ -5,6 +5,7 @@
 每日更新：改 data/*.json（overview/morning/full/inventory/technical/industry/news/calendar/reports）
 → 跑本腳本 → 上傳覆蓋。"""
 import json, re, sys
+from urllib.parse import quote
 from pathlib import Path
 from datetime import date
 
@@ -23,10 +24,15 @@ cards = "".join(card(q["name"], q["value"], q["change"], f'{q["date"]}<br>{q["so
 cards += card("景氣燈號", f'{bc["score"]} 分・{bc["light"]}',
               f'領先 {bc["leading"]}、同時 {bc["coincident"]}', f'{bc["month"]}<br>{bc["source"]}')
 bullets = "".join(f"<li><strong>{h['label']}</strong>{h['text']}</li>" for h in ov.get("highlights", [])) or f"<li><strong>【盤勢重點】</strong>{ov['theme']}</li>"
+share_pts = "\n".join(f"{i+1}. {h['label']}{h['text']}" for i, h in enumerate(ov.get("highlights", [])[:3]))
+share_text = (f"探吉財經今日重點（{ov['updatedAt']} 更新，行情為盤後／延遲資料）\n{share_pts}\n"
+              "https://kaitanji.com/\n來源：探吉財經 kaitanji.com\n本內容為資訊整理，不構成投資建議。")
+line_url = "https://line.me/R/msg/text/?" + quote(share_text)
 ssg = f"""<!-- SSG:START build.py 依 data/overview.json 預渲染首屏六張核心行情卡與今日總覽重點 -->
 <div class="quotes core" style="margin-bottom:16px">{cards}</div>
 <section class="card hero-card" aria-label="今日總覽重點">
-<h2><span class="tag">今日總覽重點</span></h2>
+<div class="hero-head"><h2><span class="tag">今日總覽重點</span></h2>
+<div class="share-row"><button type="button" class="btn primary" onclick="copyToday(this)">複製今日重點</button><a class="btn line" href="{line_url}" target="_blank" rel="noopener">LINE 分享</a></div></div>
 <p class="hero-meta">{ov['updatedAt']} 更新，行情為盤後／延遲資料</p>
 <ul>{bullets}</ul>
 </section>
