@@ -1,7 +1,47 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-18 18:30",
+ "updatedAt": "2026-12-19 12:17",
  "reports": [
+  {
+   "id": "flash-20261219-0607",
+   "title": "重大突發速報（2026-12-19 06:07）",
+   "time": "2026-12-19 06:07",
+   "desc": "胡塞宣稱攻擊沙烏地能源設施，沙方僅證實吉贊配電站；伊朗宣稱荷姆茲油輪觸雷未獨立證實。",
+   "pdf": "https://drive.google.com/file/d/1iUhnB-U8hbIPcPJgBp6-J_Q4waDo8KXO/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261219-0407",
+   "title": "重大突發速報（2026-12-19 04:07）",
+   "time": "2026-12-19 04:07",
+   "desc": "羅馬尼亞黑海領海三艘商船遭無人機擊中。",
+   "pdf": "https://drive.google.com/file/d/1RLRl-EvFYELtd0Wl-1oTBw48npilmZN2/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-2207",
+   "title": "重大突發速報（2026-12-18 22:07）",
+   "time": "2026-12-18 22:07",
+   "desc": "北海道東方外海／千島群島規模7.2強震（後精算7.4），無海嘯災害疑慮。",
+   "pdf": "https://drive.google.com/file/d/1NeKhmBusjQmGHTmmhoGwo_NSU2l7p3jE/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-1807",
+   "title": "重大突發速報（2026-12-18 18:07）",
+   "time": "2026-12-18 18:07",
+   "desc": "荷姆茲反艦飛彈宣稱未獨立證實；克里米亞大橋攻擊獲俄方證實；印尼強震無海嘯威脅。",
+   "pdf": "https://drive.google.com/file/d/1bc0TVGXRoo3apE6FjqKkcpyS5sjcpBcJ/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-1207",
+   "title": "重大突發速報（2026-12-18 12:07）",
+   "time": "2026-12-18 12:07",
+   "desc": "克里米亞大橋傳遭烏克蘭攻擊（當時未官方證實，18:07獲俄方證實）。",
+   "pdf": "https://drive.google.com/file/d/11w_dkZDIu7AU3sII7iSfT6HYQwFchwJK/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "evening-20261218",
    "title": "探吉晚報（2026-12-18 18:30）",

@@ -1,5 +1,5 @@
 // 探吉 PWA service worker：快取外殼、JSON 網路優先、推播通知
-const CACHE = 'tanji-v5';
+const CACHE = 'tanji-v6';
 const SHELL = ['/', '/index.html', '/manifest.webmanifest'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
