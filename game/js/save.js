@@ -39,7 +39,7 @@
       zone.innerHTML="";
       var q=document.createElement("span");
       q.textContent="真的要刪掉進度，重新開始嗎？";
-      q.style.cssText="font-weight:900;font-size:14px;margin-right:8px";
+      q.className="save-confirm-text";
       var yes=document.createElement("button");
       yes.type="button"; yes.className="save-btn danger"; yes.textContent="是，重新開始";
       yes.addEventListener("click",function(){

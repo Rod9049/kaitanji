@@ -1592,3 +1592,218 @@ rt{opacity:1;font-weight:800}
 @media (max-width:400px){
   .explore-viewport{height:calc(100dvh - 435px);min-height:275px}
 }
+
+/* ================= 自適應 APP 殼層 v6（2026-12-20） =================
+   手機：全螢幕地圖 + 精簡 HUD 浮層 + 拇指區操作；遭遇戰整個視窗切換
+   為戰鬥畫面，結束回地圖原位置。背包/圖鑑/夥伴/道館/日誌摺疊進 HUD
+   「功能」按鈕，展開選單後以疊加視窗開啟（右上方 X 關閉）。
+   桌機：維持寬版（max 1060），地圖佔滿剩餘高度、功能同樣用疊加視窗。 */
+body.app-shell{padding-bottom:0;height:100dvh;overflow:hidden}
+.game-root{height:100dvh;display:flex;flex-direction:column;overflow:hidden;position:relative}
+.game-container{flex:1;min-height:0}
+.wrap{height:100%;display:flex;flex-direction:column;padding:10px 16px 12px}
+.hud{position:relative;top:auto;flex:none;z-index:45;flex-wrap:nowrap}
+.tabbar{display:none !important}
+#view-explore{flex:1;min-height:0;display:flex;flex-direction:column}
+#view-explore>.section-title,#view-explore>.sub,#view-explore>.country-row,
+#view-explore>.town-entry,#view-explore>.pet-home-head,#view-explore>#pet-home,
+#view-explore>.workshop{display:none !important}
+.explore-box{flex:1;min-height:0;position:relative;display:flex;flex-direction:column;
+  padding:0;border:none;box-shadow:none;background:transparent;border-radius:22px;overflow:hidden}
+.explore-head{flex:none;display:flex;align-items:center;gap:8px;padding:8px 4px 10px;margin:0;flex-wrap:nowrap}
+.explore-head .pill{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#explore-zone{flex:1 1 auto;min-width:0;text-align:left}
+.explore-viewport{flex:1;min-height:0;height:auto;border-radius:22px}
+.explore-controls{position:absolute;inset:0;z-index:25;pointer-events:none;margin:0;padding:0;
+  background:none;border:none;box-shadow:none}
+.dpad{position:absolute;left:14px;pointer-events:auto;
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  grid-template-columns:repeat(3,58px);grid-template-rows:repeat(2,58px);gap:5px}
+.dpad-btn{background:rgba(255,255,255,.97);border:3px solid #bcd9ea;color:#12283f;
+  font-size:23px;border-radius:17px;box-shadow:0 5px 0 rgba(23,50,79,.35)}
+.explore-side{position:absolute;right:14px;width:136px;pointer-events:auto;
+  bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.explore-side .big-btn{width:100%;min-height:74px;font-size:22px;border-radius:22px}
+.explore-hint{position:absolute;right:0;bottom:calc(100% + 10px);width:250px;margin:0;
+  background:rgba(255,255,255,.97);border:2.5px solid #bcd9ea;border-radius:16px;
+  padding:8px 12px;color:#2f4f6d;font-size:13px;line-height:1.55;font-weight:800;
+  box-shadow:0 10px 24px rgba(23,50,79,.28);pointer-events:none}
+.minimap{z-index:15}
+.edge-exit{z-index:14}
+.exit-south{bottom:calc(146px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+
+/* HUD 功能按鈕 */
+.app-menu-btn{display:inline-flex;align-items:center;gap:6px;flex:none;border:none;cursor:pointer;
+  background:linear-gradient(180deg,#37c978,#1f9e4f);color:#fff;font-weight:900;font-size:16px;
+  border-radius:999px;padding:9px 18px;min-height:46px;box-shadow:0 4px 0 #177a3a}
+.app-menu-btn svg{width:20px;height:20px}
+.app-menu-btn:active{transform:translateY(2px);box-shadow:0 2px 0 #177a3a}
+body.in-battle .app-menu-btn{visibility:hidden}
+
+/* 功能展開選單 */
+.app-menu-backdrop{position:fixed;inset:0;z-index:54;background:rgba(16,32,54,.38)}
+.app-menu{position:fixed;z-index:55;top:calc(76px + env(safe-area-inset-top,0px));
+  right:max(16px,calc(50vw - 514px));width:min(470px,calc(100vw - 24px));
+  background:#ffffff;border:3px solid #bcd9ea;border-radius:26px;padding:14px;
+  box-shadow:0 24px 54px rgba(23,50,79,.4);animation:appMenuIn .22s cubic-bezier(.2,1.3,.4,1)}
+@keyframes appMenuIn{from{opacity:0;transform:translateY(-12px) scale(.97)}to{opacity:1;transform:none}}
+.app-menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.app-menu-item{display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer;
+  background:linear-gradient(180deg,#ffffff,#eef7ff);border:2.5px solid #bcd9ea;border-radius:20px;
+  padding:13px 6px 11px;color:#12283f;min-height:104px}
+.app-menu-item:active{transform:scale(.96);background:#dff3e4}
+.ami-icon{width:46px;height:46px;border-radius:15px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(180deg,#37c978,#1f9e4f);box-shadow:0 4px 0 #177a3a}
+.app-menu-item:nth-child(2) .ami-icon{background:linear-gradient(180deg,#4db2ff,#1d7fd1);box-shadow:0 4px 0 #155e9c}
+.app-menu-item:nth-child(3) .ami-icon{background:linear-gradient(180deg,#ff9ec4,#e85d9e);box-shadow:0 4px 0 #b93d78}
+.app-menu-item:nth-child(4) .ami-icon{background:linear-gradient(180deg,#ffb03a,#f08a1d);box-shadow:0 4px 0 #b96a10}
+.app-menu-item:nth-child(5) .ami-icon{background:linear-gradient(180deg,#a78bfa,#7c5cd6);box-shadow:0 4px 0 #5a3fb0}
+.app-menu-item:nth-child(6) .ami-icon{background:linear-gradient(180deg,#3fd0c9,#189a94);box-shadow:0 4px 0 #0f6f6a}
+.app-menu-item:nth-child(7) .ami-icon{background:linear-gradient(180deg,#ffd94d,#f0b41d);box-shadow:0 4px 0 #b98710;color:#5b3d00}
+.app-menu-item:nth-child(8) .ami-icon{background:linear-gradient(180deg,#ff8a7a,#e85d4a);box-shadow:0 4px 0 #b93d2c}
+.app-menu-item:nth-child(9) .ami-icon{background:linear-gradient(180deg,#7e93a8,#54687e);box-shadow:0 4px 0 #3a4a5c}
+.ami-icon svg{width:27px;height:27px}
+.app-menu-item b{font-size:16.5px;font-weight:900;line-height:1.5}
+.app-menu-item small{font-size:12px;font-weight:800;color:#2f4f6d;line-height:1.45}
+
+/* 疊加視窗（背包/圖鑑/夥伴/道館/日誌） */
+.app-sheet-overlay{position:fixed;inset:0;z-index:70;background:rgba(16,32,54,.58);
+  display:grid;place-items:center;padding:18px}
+.app-sheet-overlay[hidden]{display:none !important}
+.app-sheet{width:min(920px,100%);height:min(88dvh,900px);display:flex;flex-direction:column;
+  background:linear-gradient(180deg,#ffffff,#f2f9ff);border:3.5px solid #bcd9ea;border-radius:28px;
+  box-shadow:0 30px 70px rgba(16,32,54,.5);overflow:hidden;animation:appSheetIn .26s cubic-bezier(.2,1.25,.4,1)}
+@keyframes appSheetIn{from{opacity:0;transform:translateY(26px) scale(.98)}to{opacity:1;transform:none}}
+.app-sheet-head{flex:none;display:flex;align-items:center;gap:10px;padding:14px 16px 12px;
+  background:linear-gradient(180deg,#ffffff,#e8f6ff);border-bottom:3px solid #d7ecf7}
+.app-sheet-head h2{flex:1;margin:0;font-size:22px;font-weight:900;color:#12283f;line-height:1.5}
+.app-sheet-close,.modal-close,.dlg-close-x{flex:none;width:48px;height:48px;border-radius:50%;
+  border:3px solid #ffd2cc;background:linear-gradient(180deg,#ff7a6b,#f04a3a);color:#fff;
+  display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 0 #b92f22}
+.app-sheet-close svg,.modal-close svg,.dlg-close-x svg{width:24px;height:24px}
+.app-sheet-close:active,.modal-close:active,.dlg-close-x:active{transform:translateY(2px);box-shadow:0 2px 0 #b92f22}
+.app-sheet-body{flex:1;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  padding:16px;padding-bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.app-sheet-body>*{margin-top:0 !important}
+.app-sheet-body>*+*{margin-top:14px !important}
+.app-sheet-body .card-box{box-shadow:none;border-width:2.5px}
+.app-sheet-body .workshop>h2,.app-sheet-body #gym-box>h2,.app-sheet-body #team-box>h2,
+.app-sheet-body #dex-box>.section-title,.app-sheet-body #view-log>.section-title,
+.app-sheet-body #view-log>.sub{display:none}
+.app-sheet-body #view-log{display:block}
+.modal{position:relative}
+.modal-close{position:absolute;top:12px;right:12px;z-index:3;width:44px;height:44px}
+.modal-close svg{width:21px;height:21px}
+
+/* NPC 對話：底部疊加視窗 */
+#explore-dialog{position:fixed;left:50%;transform:translateX(-50%);z-index:65;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  width:min(720px,calc(100vw - 20px));max-height:74dvh;overflow-y:auto;margin:0;
+  border-radius:26px;box-shadow:0 26px 60px rgba(16,32,54,.5)}
+.dlg-close-x{width:44px;height:44px}
+.dlg-close-x svg{width:21px;height:21px}
+
+/* 遭遇戰：整個視窗切換為戰鬥畫面 */
+#pet-battle{position:fixed;inset:0;z-index:60;overflow-y:auto;-webkit-overflow-scrolling:touch;
+  background:linear-gradient(180deg,#dcefff,#bfeaff 42%,#eaf9ff);padding:12px 16px;
+  padding-bottom:calc(18px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+#pet-battle .battle-top,#pet-battle .stadium,#pet-battle .panel{max-width:1060px;margin-left:auto;margin-right:auto}
+#pet-battle .battle-top{margin-top:2px}
+#pet-battle .stadium{min-height:min(430px,44dvh)}
+#pet-battle .panel{min-height:0}
+.toast{bottom:calc(158px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:96}
+
+/* 存檔列（Muse 版與公開版共用） */
+.save-bar{flex:none;width:min(1060px,calc(100% - 32px));margin:10px auto 0;display:flex;
+  align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;
+  font-family:"Noto Sans TC",system-ui,sans-serif;z-index:44}
+.save-status{display:inline-flex;align-items:center;gap:6px;background:#ffffff;
+  border:2px solid #bcd9ea;border-radius:999px;padding:5px 13px;font-weight:900;
+  font-size:14px;color:#12283f;box-shadow:0 6px 16px rgba(23,50,79,.18)}
+.save-btn{border:2px solid #bcd9ea;background:#ffffff;color:#2f4f6d;border-radius:999px;
+  padding:6px 14px;font-weight:900;font-size:14px;min-height:36px;cursor:pointer}
+.save-btn.danger{border:none;background:#ff5252;color:#fff}
+.save-confirm-text{font-weight:900;font-size:14px;color:#12283f;background:#ffffff;
+  border:2px solid #ffd2cc;border-radius:999px;padding:5px 13px}
+.save-loading,.save-error{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);z-index:100;
+  background:#ffffff;border:3px solid #bcd9ea;border-radius:22px;padding:20px 26px;margin:0;
+  text-align:center;font-weight:900;font-size:18px;color:#12283f;max-width:92vw;
+  box-shadow:0 24px 54px rgba(23,50,79,.35);font-family:"Noto Sans TC",system-ui,sans-serif}
+.save-error{color:#c62828;border-color:#ffd2cc;font-size:16px}
+
+/* 手機：全螢幕地圖 */
+@media (max-width:680px){
+  .wrap{padding:0;max-width:none}
+  .hud{position:fixed;left:8px;right:8px;z-index:45;gap:6px;padding:6px 8px;border-radius:22px;
+    top:calc(8px + env(safe-area-inset-top,0px));box-shadow:0 12px 28px rgba(23,50,79,.35)}
+  .hud .me span{display:none}
+  .hud .me b{font-size:14px}
+  .hud .me .face{width:40px;height:40px}
+  .hud .pill[title="星星"],.hud .grade-hud-btn,.hud .zy-btn,.hud .icon-btn{display:none}
+  .beta-badge{font-size:12px;padding:4px 8px}
+  .app-menu-btn{font-size:16px;padding:9px 16px;min-height:48px}
+  .save-bar{position:fixed;left:50%;transform:translateX(-50%);margin:0;width:max-content;max-width:calc(100vw - 16px);
+    top:calc(72px + env(safe-area-inset-top,0px));z-index:44}
+  .save-status{font-size:12.5px;padding:4px 11px}
+  .save-btn{font-size:12.5px;padding:4px 11px;min-height:32px}
+  .save-confirm-text{font-size:12.5px}
+  #view-explore{height:100dvh}
+  .explore-box{border-radius:0}
+  .explore-head{display:none}
+  .explore-viewport{border:none;border-radius:0}
+  .minimap{left:8px;width:88px;padding:4px;border-radius:14px;
+    top:calc(122px + env(safe-area-inset-top,0px))}
+  .minimap-map svg,.mm-base,.mm-overlay{height:58px}
+  .minimap-place{font-size:10.5px;line-height:1.45}
+  .edge-exit{font-size:10.5px;padding:5px 8px;min-height:30px;max-width:44%;white-space:nowrap}
+  .edge-exit rt{display:none}
+  .exit-north{left:auto;right:8px;transform:none;top:calc(122px + env(safe-area-inset-top,0px))}
+  .exit-north:active{transform:scale(.96)}
+  .exit-west{left:6px;max-width:36%}
+  .exit-east{right:6px;max-width:36%}
+  .dpad{left:10px;grid-template-columns:repeat(3,57px);grid-template-rows:repeat(2,57px);
+    bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .explore-side{right:10px;width:112px;
+    bottom:calc(12px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .explore-side .big-btn{min-height:78px;font-size:22px}
+  .explore-hint{width:196px;font-size:12.5px}
+  .app-menu{left:8px;right:8px;width:auto;top:calc(72px + env(safe-area-inset-top,0px))}
+  .app-menu-item{min-height:98px}
+  .app-sheet-overlay{padding:0}
+  .app-sheet{width:100%;height:100dvh;border:none;border-radius:0}
+  .app-sheet-head{padding-top:calc(12px + env(safe-area-inset-top,0px))}
+  .app-sheet-body{padding:14px}
+  .app-sheet-body .pet-grid,.app-sheet-body .region-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .app-sheet-body .recipe-grid{grid-template-columns:1fr 1fr;gap:9px}
+  .app-sheet-body .gym-grid{grid-template-columns:1fr}
+  .app-sheet-body .log-grid{grid-template-columns:1fr}
+  #pet-battle{padding:10px 10px calc(16px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  #pet-battle .battle-top{margin:0 0 8px}
+  #pet-battle .battle-top h2{font-size:19px}
+  #pet-battle .stadium{min-height:35dvh;border-radius:22px}
+  #pet-battle .panel{padding:15px 13px;border-radius:22px;margin-top:10px}
+  .toast{bottom:calc(150px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .arrival-banner{top:24%}
+}
+@media (max-width:400px){
+  .hud .me{display:none}
+  .dpad{grid-template-columns:repeat(3,53px);grid-template-rows:repeat(2,53px)}
+  .explore-side{width:102px}
+  .app-menu-item b{font-size:15px}
+}
+@media (prefers-reduced-motion:reduce){
+  .app-menu,.app-sheet{animation:none}
+}
+
+/* v6.1：手機提示列浮層顯示（最近 NPC 方向）、戰鬥說明不溢出 */
+.panel .q-count{overflow-wrap:anywhere;min-width:0}
+@media (max-width:680px){
+  .explore-hint{display:block;width:188px;font-size:12px;line-height:1.5;
+    display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+}
+
+/* v6.2：手機提示框不遮南方出口、文字完整顯示 */
+@media (max-width:680px){
+  .explore-hint{display:block;width:196px;-webkit-line-clamp:none;overflow:visible}
+  .exit-south{bottom:calc(232px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+}

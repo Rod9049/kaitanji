@@ -21,24 +21,16 @@
     --img-hero-bo:url(assets/hero-bo.webp);
     --img-hero-lin:url(assets/hero-lin.webp);
   }
-  .save-bar{max-width:1060px;margin:0 auto;padding:10px 16px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
-    font-family:"Noto Sans TC",system-ui,sans-serif}
-  .save-status{display:inline-flex;align-items:center;gap:6px;background:var(--panel,#fff);
-    border:2px solid var(--line,#d7ecf7);border-radius:999px;padding:5px 12px;font-weight:900;font-size:14px;color:var(--ink,#17324f)}
-  .save-btn{border:2px solid var(--line,#d7ecf7);background:var(--panel,#fff);color:var(--ink-soft,#4a6a86);
-    border-radius:999px;padding:6px 14px;font-weight:900;font-size:14px;min-height:36px;cursor:pointer}
-  .save-btn.danger{border:none;background:#ff5252;color:#fff}
 </style>
 </head>
 <body>
 <div class="game-root">
   <div class="save-bar">
-    <span class="beta-badge">公開測試版</span>
     <span class="save-status" id="save-status" role="status">讀取進度中…</span>
-    <span style="flex:1"></span>
     <span id="reset-zone"></span>
   </div>
-  <div id="game-container">
+  <div id="game-container" class="game-container">
+
 <div class="wrap">
   <div class="hud" role="banner">
     <div class="me">
@@ -52,6 +44,7 @@
     <button class="grade-hud-btn" id="grade-btn" aria-label="更改年級">三年級・更改</button>
     <button class="zy-btn" id="zy-btn" aria-pressed="true" aria-label="注音開關">注音</button>
     <button class="icon-btn" id="sound-btn" aria-label="關閉音效" aria-pressed="true"></button>
+    <button class="app-menu-btn" id="app-menu-btn" aria-haspopup="true" aria-expanded="false" aria-label="打開功能選單"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>功能</button>
   </div>
 
 <nav class="tabbar" aria-label="主要選單">
@@ -201,7 +194,7 @@
       </div>
       <section class="panel explore-dialog" id="explore-dialog" aria-live="polite" hidden></section>
     </section>
-    <section class="card-box workshop" aria-labelledby="workshop-h">
+    <section class="card-box workshop" id="workshop-box" aria-labelledby="workshop-h">
       <h2 id="workshop-h">生產工坊・背包</h2>
       <p>走到地圖上閃閃發亮的名產採集點，就能收集各地名產。用生產技能把名產做成補血或加攻擊力的道具，帶去寵物對戰使用！</p>
       <h3 class="ws-h">收集到的名產</h3>
@@ -233,7 +226,7 @@
     <h3 class="section-title pet-home-head" style="font-size:clamp(21px,4.4vw,29px)">冒險手錶夥伴</h3>
     <p class="sub pet-home-head">收服的寵物都住在冒險手錶的數位棲息空間裡。在這裡換出戰夥伴、回復體力，也可以快速前往各地區探索，或查看寵物圖鑑。</p>
     <div id="pet-home">
-      <section class="card-box" aria-labelledby="pet-partner-h">
+      <section class="card-box" id="team-box" aria-labelledby="pet-partner-h">
         <h2 id="pet-partner-h">我的出戰隊伍</h2>
         <p id="pet-partner-info"></p>
         <div class="team-strip" id="team-strip" aria-label="出戰隊伍"></div>
@@ -252,16 +245,18 @@
         <p>用自己訓練的 6 隻夥伴挑戰館主，題目就是該年級的題目。招式威力越高題目越難，還可以使出會心一擊挑戰高一個年級的難題！打贏一年級道館才能挑戰二年級，一路推進到六年級。</p>
         <div class="gym-grid" id="gym-grid"></div>
       </section>
-      <section class="card-box" style="margin-top:14px" aria-labelledby="pet-region-h">
+      <section class="card-box" id="region-box" style="margin-top:14px" aria-labelledby="pet-region-h">
         <h2 id="pet-region-h">去哪裡探索？</h2>
         <p>不同地方住著不同動物。走進草叢裡，看看會遇到誰！</p>
         <div class="region-grid" id="region-grid"></div>
         <div id="grass-slot"></div>
       </section>
+      <div id="dex-box">
       <h3 class="section-title" style="font-size:clamp(21px,4.4vw,29px)">我的寵物圖鑑</h3>
       <p class="sub" id="pet-dex-sub"></p>
       <div class="dex-filter" id="dex-filter" role="group" aria-label="依稀有度篩選圖鑑"></div>
       <div class="pet-grid" id="pet-grid"></div>
+      </div>
     </div>
   </main>
 
@@ -355,7 +350,7 @@
     </section>
     <section class="card-box" style="margin-top:14px" aria-labelledby="log-resource-h">
       <h2 id="log-resource-h">給家長與老師的話</h2>
-      <p>本網站目前為公開測試版，開放「探險」與「日誌」；地圖、棋盤、競技、卡牌模式暫時隱藏，之後會再開放。遊戲題目依十二年國教課綱各年級常見單元與題型原創編寫，涵蓋一到六年級國語、數學、英文、自然與社會。學習進度只保存在這台裝置的瀏覽器裡，不會上傳到伺服器；換裝置或清除瀏覽器資料後，進度不會跟著走。</p>
+      <p>本網站目前為公開測試版，開放「探險」與功能選單裡的背包、圖鑑、夥伴、道館、日誌；地圖、棋盤、競技、卡牌模式暫時隱藏，之後會再開放。手機開啟時全螢幕為探險地圖，遇到遭遇戰會切換為戰鬥畫面；背包、圖鑑等功能收在畫面上方「功能」按鈕裡，點開後以新視窗疊加顯示，右上方有關閉鍵。遊戲題目依十二年國教課綱各年級常見單元與題型原創編寫，涵蓋一到六年級國語、數學、英文、自然與社會。學習進度只保存在這台裝置的瀏覽器裡，不會上傳到伺服器；換裝置或清除瀏覽器資料後，進度不會跟著走。</p>
     </section>
   </main>
 
@@ -406,6 +401,20 @@
 
 </div>
 
+
+<div class="app-menu-backdrop" id="app-menu-backdrop" hidden></div>
+<nav class="app-menu" id="app-menu" role="menu" aria-label="功能選單" hidden>
+  <div class="app-menu-grid"><button type="button" class="app-menu-item" data-app="bag" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg></span><b>背包</b><small>名產與道具</small></button><button type="button" class="app-menu-item" data-app="dex" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6"/><circle cx="12" cy="17" r="1.4" fill="currentColor" stroke="none"/></svg></span><b>圖鑑</b><small>寵物收集</small></button><button type="button" class="app-menu-item" data-app="team" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3.2"/><path d="M3.5 20c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="10" r="2.6"/><path d="M16 15.2c2.4.2 4 1.8 4.5 4.8"/></svg></span><b>夥伴</b><small>隊伍與探索</small></button><button type="button" class="app-menu-item" data-app="gym" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V4"/><path d="M5 5h12l-2.5 3.5L17 12H5"/></svg></span><b>道館</b><small>年級挑戰</small></button><button type="button" class="app-menu-item" data-app="log" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h13a1 1 0 0 1 1 1v17l-3.5-2.6L12 21l-3.5-2.6L5 21z"/><path d="M9 8h6M9 12h6"/></svg></span><b>日誌</b><small>答對率・錯題</small></button><button type="button" class="app-menu-item" data-app="world" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg></span><b>世界地圖</b><small>國家與交通</small></button><button type="button" class="app-menu-item" data-app="grade" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V6a2 2 0 0 1 2-2h13v13H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h13"/></svg></span><b>更改年級</b><small><span id="menu-grade-state">目前三年級</span></small></button><button type="button" class="app-menu-item" data-app="zhuyin" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14M12 5v14M8 19h8"/></svg></span><b>注音</b><small><span id="menu-zy-state">目前：開</span></small></button><button type="button" class="app-menu-item" data-app="sound" role="menuitem"><span class="ami-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor" stroke="none"/><path d="M16 9a4.5 4.5 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/></svg></span><b>音效</b><small><span id="menu-sound-state">目前：開</span></small></button></div>
+</nav>
+<div class="app-sheet-overlay" id="app-sheet-overlay" hidden>
+  <section class="app-sheet" id="app-sheet" role="dialog" aria-modal="true" aria-labelledby="app-sheet-title">
+    <header class="app-sheet-head">
+      <h2 id="app-sheet-title">功能</h2>
+      <button type="button" class="app-sheet-close" id="app-sheet-close" aria-label="關閉視窗"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </header>
+    <div class="app-sheet-body" id="app-sheet-body"></div>
+  </section>
+</div>
 <div class="dice-toss" id="dice-toss" aria-hidden="true">
   <div class="dice-stage">
     <div class="dice-result" id="dice-result"></div>
@@ -421,6 +430,7 @@
   <div class="modal" id="modal"></div>
 </div>
 <div class="toast" id="toast" role="status"></div>
+
 
 </div>
 </div>

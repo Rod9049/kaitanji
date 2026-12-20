@@ -906,7 +906,7 @@ $("grade-btn").addEventListener("click",function(){
   showModal('<h2 id="modal-title">更改年級</h2>'
     +'<p>現在是 <b>'+state.grade+' 年級</b>。選新的年級後，題目難度、能遇到的寵物稀有度和獎勵倍率馬上改變，存檔進度、寵物和徽章都不會消失。</p>'
     +'<div class="grade-pick-grid">'+rows+'</div>'
-    +'<div class="actions"><button class="ghost-btn" id="grade-cancel">先不改</button></div>');
+    +'<div class="actions"><button class="ghost-btn" id="grade-cancel">先不改</button></div>',true);
   Array.prototype.forEach.call(document.querySelectorAll("[data-pick-grade]"),function(btn){
     btn.addEventListener("click",function(){ hideModal(); setGrade(parseInt(btn.dataset.pickGrade,10)); });
   });
@@ -964,6 +964,9 @@ function renderStagePanel(){
 /* ================= 分頁 ================= */
 /* 捲動到遊戲視窗本身（地圖/探險/競技場），不要停在網頁最頂端 */
 function scrollToGame(id){
+  /* 自適應 APP 殼層：地圖固定全螢幕、功能用疊加視窗，
+     不再捲動整頁（戰鬥結束直接回到地圖原位置）。 */
+  if(document.body.classList.contains("app-shell")) return;
   requestAnimationFrame(function(){
     var el=typeof id==="string"?$(id):id;
     if(el) el.scrollIntoView({behavior:"smooth",block:"start"});
@@ -973,6 +976,7 @@ var VIEW_FOCUS={explore:"explore-head",map:"island",board:"board",battle:"arena"
 var HIDDEN_VIEWS={map:true,board:true,duel:true,cards:true,battle:true}; /* 暫時隱藏：地圖/棋盤/競技/卡牌（功能與存檔保留，清空此表即可恢復） */
 function showView(name,focusId){
   if(HIDDEN_VIEWS[name]){ name="explore"; focusId=undefined; }
+  if(name==="log"&&$("app-sheet")){ openAppSheet("log"); return; }
   ["explore","map","board","battle","duel","cards","log"].forEach(function(v){
     $("view-"+v).hidden = (v!==name);
   });
@@ -990,6 +994,106 @@ function showView(name,focusId){
 }
 Array.prototype.forEach.call(document.querySelectorAll(".tabbar button"),function(b){
   b.addEventListener("click",function(){ sfx("click"); showView(b.dataset.view); });
+});
+
+/* ================= 自適應 APP 殼層：功能摺疊選單 + 疊加視窗 =================
+   背包/圖鑑/夥伴/道館/日誌不再排在地圖下方，改由 HUD「功能」按鈕展開選單，
+   點功能後以新視窗疊加在地圖上（右上方 X 關閉、點背景或 Esc 也可關），
+   關閉後回到地圖原位置。視窗內容是把原本的區塊搬進來，關閉再搬回去，
+   所有按鈕與渲染邏輯不變。 */
+document.body.classList.add("app-shell");
+var appSheetHomes=[], appSheetKey="";
+function appSheetNodes(key){
+  if(key==="bag") return [$("workshop-box")];
+  if(key==="dex") return [$("dex-box")];
+  if(key==="team") return [$("team-box"),$("region-box")];
+  if(key==="gym") return [$("gym-box")];
+  if(key==="log") return [$("view-log")];
+  return [];
+}
+var APP_SHEET_TITLES={bag:"背包・生產工坊",dex:"我的寵物圖鑑",team:"夥伴隊伍・探索地區",
+  gym:"各地道館・年級挑戰之路",log:"冒險學習日誌"};
+function refreshAppMenu(){
+  var g=$("menu-grade-state"); if(g) g.textContent="目前 "+state.grade+" 年級";
+  var z=$("menu-zy-state"); if(z) z.textContent="目前："+(state.zhuyin?"開":"關");
+  var sd=$("menu-sound-state"); if(sd) sd.textContent="目前："+(state.sound?"開":"關");
+  if(state.zhuyin) applyZhuyin($("app-menu"));
+}
+function closeAppMenu(){
+  var m=$("app-menu"), bd=$("app-menu-backdrop"), btn=$("app-menu-btn");
+  if(m) m.hidden=true;
+  if(bd) bd.hidden=true;
+  if(btn) btn.setAttribute("aria-expanded","false");
+}
+function openAppMenu(){
+  refreshAppMenu();
+  $("app-menu").hidden=false;
+  $("app-menu-backdrop").hidden=false;
+  $("app-menu-btn").setAttribute("aria-expanded","true");
+}
+function closeAppSheet(restoreFocus){
+  if(!appSheetKey) return;
+  appSheetHomes.forEach(function(h){
+    if(h.node.id==="view-log") h.node.hidden=true;
+    if(h.next&&h.next.parentNode===h.parent) h.parent.insertBefore(h.node,h.next);
+    else h.parent.appendChild(h.node);
+  });
+  appSheetHomes=[]; appSheetKey="";
+  $("app-sheet-overlay").hidden=true;
+  document.body.classList.remove("sheet-open");
+  if(restoreFocus){ var b=$("app-menu-btn"); if(b) b.focus(); }
+}
+function openAppSheet(key){
+  closeAppMenu();
+  if(appSheetKey===key) return;
+  closeAppSheet(false);
+  var nodes=appSheetNodes(key).filter(Boolean);
+  if(!nodes.length) return;
+  var body=$("app-sheet-body");
+  appSheetHomes=nodes.map(function(n){ return {node:n,parent:n.parentNode,next:n.nextSibling}; });
+  nodes.forEach(function(n){ n.hidden=false; body.appendChild(n); });
+  appSheetKey=key;
+  $("app-sheet-title").textContent=APP_SHEET_TITLES[key]||"功能";
+  $("app-sheet-overlay").hidden=false;
+  document.body.classList.add("sheet-open");
+  /* 開窗才渲染該功能（延遲建立，移動地圖時不做這些工作） */
+  if(key==="bag") renderWorkshop();
+  else if(key==="log") renderLog();
+  else renderPetHome();
+  if(state.zhuyin) applyZhuyin($("app-sheet"));
+  body.scrollTop=0;
+  var c=$("app-sheet-close"); if(c) c.focus();
+}
+$("app-menu-btn").addEventListener("click",function(){
+  sfx("click");
+  if($("app-menu").hidden) openAppMenu(); else closeAppMenu();
+});
+$("app-menu-backdrop").addEventListener("click",closeAppMenu);
+$("app-sheet-close").addEventListener("click",function(){ sfx("click"); closeAppSheet(true); });
+$("app-sheet-overlay").addEventListener("click",function(e){
+  if(e.target===$("app-sheet-overlay")) closeAppSheet(true);
+});
+Array.prototype.forEach.call(document.querySelectorAll("[data-app]"),function(btn){
+  btn.addEventListener("click",function(){
+    var key=btn.dataset.app;
+    sfx("click");
+    if(key==="grade"){ closeAppMenu(); $("grade-btn").click(); }
+    else if(key==="world"){ closeAppMenu(); openWorldLayer(); }
+    else if(key==="zhuyin"){ $("zy-btn").click(); refreshAppMenu(); }
+    else if(key==="sound"){ $("sound-btn").click(); refreshAppMenu(); }
+    else openAppSheet(key);
+  });
+});
+document.addEventListener("keydown",function(e){
+  if(e.key!=="Escape") return;
+  if($("overlay").classList.contains("show")){
+    if($("overlay").dataset.closeable==="1") hideModal();
+    return;
+  }
+  if(appSheetKey){ closeAppSheet(true); return; }
+  if(!$("app-menu").hidden){ closeAppMenu(); return; }
+  var dlg=$("explore-dialog");
+  if(dlg&&!dlg.hidden) dlg.hidden=true;
 });
 
 /* ================= 卡牌圖鑑 / 學習日誌 ================= */
@@ -1423,13 +1527,24 @@ function loseBattle(){
     $("m-retry").addEventListener("click",function(){ hideModal(); startBattle(B.stageIdx); });
   },800);
 }
-function showModal(html){
-  $("modal").innerHTML=html;
+function showModal(html,closeable){
+  $("modal").innerHTML=(closeable
+    ? '<button type="button" class="modal-close" id="modal-close" aria-label="關閉視窗">'
+      +'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
+    : "")+html;
+  $("overlay").dataset.closeable=closeable?"1":"";
   $("overlay").classList.add("show");
-  var btn=$("modal").querySelector(".big-btn")||$("modal").querySelector("button");
-  if(btn) btn.focus();
+  var mc=$("modal-close");
+  if(mc) mc.addEventListener("click",function(){ sfx("click"); hideModal(); });
+  /* 可關閉視窗先聚焦右上方關閉鍵，避免長內容彈窗一開就捲到底部 */
+  var btn=mc||$("modal").querySelector(".big-btn")||$("modal").querySelector("button");
+  if(btn) btn.focus({preventScroll:true});
+  $("modal").scrollTop=0;
 }
 function hideModal(){ $("overlay").classList.remove("show"); }
+$("overlay").addEventListener("click",function(e){
+  if(e.target===$("overlay")&&$("overlay").dataset.closeable==="1") hideModal();
+});
 $("back-btn").addEventListener("click",function(){
   if(B && B.aimRAF) cancelAnimationFrame(B.aimRAF);
   $("aim-zone").classList.remove("show");
@@ -2674,6 +2789,8 @@ function startPetBattle(wildId, region, fromExplore){
   PB={wild:wild, wildHP:wildMax, wildMax:wildMax, wildLv:wildLv, mine:mine, busy:false, over:false, region:region, participants:{},
       isGym:false, gym:null, foeIdx:0, qGrade:state.grade, foeLabel:"野生"+wild.name};
   PB.participants[mine.id]=true;
+  closeAppSheet(false); closeAppMenu();
+  var dlg0=$("explore-dialog"); if(dlg0) dlg0.hidden=true;
   $("pet-home").hidden=true; $("pet-battle").hidden=false;
   $("view-explore").classList.add("in-pet-battle");
   $("pet-battle-title").textContent="在"+region.name+"遇到了"+rarityOf(wild).name+"級的野生"+wild.name+"！";
@@ -2687,7 +2804,7 @@ function startPetBattle(wildId, region, fromExplore){
     +(wild.rare>=4?"這是很難遇到的夥伴，攻擊力特別高，把牠的體力打低再用手錶連結！":"")
     +petName(mine.id)+" Lv."+petLv(mine.id)+" 上場！招式威力越高，題目越難；答對就能擊中牠！");
   showPetMoves();
-  $("pet-battle").scrollIntoView({behavior:"smooth",block:"start"});
+  $("pet-battle").scrollTop=0;
 }
 function petLog(msg){ $("pet-log").textContent=msg; }
 function plateHTML(name, hp, max, mine){
@@ -3052,7 +3169,7 @@ function petCaught(){
     +'<span class="pill">已收服 <span class="num">'+Object.keys(state.pets.caught).length+" / "+PETS.length+'</span></span></div>'
     +'<div class="actions"><button class="ghost-btn" id="m-pet-home">看手錶棲息空間</button>'
     +'<button class="big-btn" id="m-pet-again">繼續探索 →</button></div>');
-  $("m-pet-home").addEventListener("click",function(){ hideModal(); checkEvolutions(teamList(),function(){ endPetBattle(); var g=$("pet-grid"); if(g) g.scrollIntoView({behavior:"smooth",block:"start"}); }); });
+  $("m-pet-home").addEventListener("click",function(){ hideModal(); checkEvolutions(teamList(),function(){ endPetBattle(); openAppSheet("dex"); }); });
   $("m-pet-again").addEventListener("click",function(){ hideModal(); checkEvolutions(teamList(),function(){ endPetBattle(); }); });
 }
 function petWin(){
@@ -3100,12 +3217,14 @@ function petLose(){
 function endPetBattle(msg){
   PB=null;
   petReturnTo="explore";
+  closeAppSheet(false); closeAppMenu();
   $("view-explore").classList.remove("in-pet-battle");
   $("pet-battle").hidden=true; $("pet-home").hidden=false;
   $("grass-slot").innerHTML="";
   document.body.classList.remove("in-battle");
   renderPetHome(); renderHUD();
-  showView("explore","explore-head");
+  /* 全螢幕戰鬥關閉後直接回到地圖原位置（座標與鏡頭不變、不捲頁） */
+  if(typeof positionPlayer==="function") positionPlayer(false);
   if(msg) toast(msg);
 }
 $("pet-flee-top").addEventListener("click",function(){
@@ -3206,6 +3325,7 @@ function startGymBattle(gymId){
       region:{name:gym.place}, participants:{}, isGym:true, gym:gym, foeIdx:0,
       qGrade:gym.grade, foeLabel:gym.leader+"的"+foe.name};
   PB.participants[mine.id]=true;
+  closeAppSheet(false); closeAppMenu();
   $("pet-home").hidden=true; $("pet-battle").hidden=false;
   $("view-explore").classList.add("in-pet-battle");
   $("pet-battle-title").textContent=gym.place+"・"+gym.grade+" 年級道館挑戰";
@@ -3217,7 +3337,7 @@ function startGymBattle(gymId){
   petLog("館主"+gym.leader+"派出"+foe.name+" Lv."+foeLv+"！這場道館對戰的題目是 "+gym.grade
     +" 年級的題目，打贏館主全部 "+gym.team.length+" 隻夥伴，就能拿到「"+gym.badge+"」！");
   showPetMoves();
-  $("pet-battle").scrollIntoView({behavior:"smooth",block:"start"});
+  $("pet-battle").scrollTop=0;
 }
 function foeDefeated(){
   if(PB.isGym&&PB.foeIdx<PB.gym.team.length-1){
@@ -3646,7 +3766,7 @@ var zyDoneViews={};
 function zyObservePanels(){
   /* 注音只處理變化的部分：戰鬥新題目、對話、事件與彈窗面板；
      移動期間的區域名稱等即時文字不觸發注音重建。 */
-  ["panel","pet-panel","duel-panel","event-panel","explore-dialog","modal"].forEach(function(id){
+  ["panel","pet-panel","duel-panel","event-panel","explore-dialog","modal","app-sheet-body","app-menu"].forEach(function(id){
     var el=$(id); if(el) zyObserver.observe(el,{childList:true,subtree:true,characterData:true});
   });
 }
@@ -3654,6 +3774,8 @@ function zyWatch(){
   if(zyObserver) zyObserver.disconnect();
   applyZhuyin(document.querySelector(".hud"));
   applyZhuyin(document.querySelector(".tabbar"));
+  applyZhuyin($("app-menu"));
+  applyZhuyin($("app-sheet"));
   zyObserver=new MutationObserver(function(mutations){
     zyObserver.disconnect();
     mutations.forEach(function(m){
@@ -3764,7 +3886,7 @@ window.__gameInit=function(save){
   $("go-pet-btn").addEventListener("click",function(){ sfx("click"); showView("explore"); });
   var gnb=$("gym-nav-btn");
   if(gnb) gnb.addEventListener("click",function(){
-    sfx("click"); showView("explore","gym-box");
+    sfx("click"); openAppSheet("gym");
     var gym=nextGym();
     toast(gym?("下一個道館："+gym.place+"（"+gym.grade+" 年級），"+gymDirectionText(gym)+"。")
              :"六座道館都挑戰成功了，可以再次挑戰複習！");
@@ -5015,7 +5137,7 @@ function openWorldLayer(){
           +'<div class="travel-btns"><button class="partner-btn" data-travel="'+c.id+':plane:300">購買飛機票 300 金幣</button>'
           +'<button class="partner-btn" data-travel="'+c.id+':ship:150">購買船票 150 金幣</button></div></div>';
       }).join("")+'</div>'
-    +'<div class="actions"><button class="big-btn" id="m-world-close">關閉</button></div>');
+    +'<div class="actions"><button class="big-btn" id="m-world-close">關閉</button></div>',true);
   $("m-world-close").addEventListener("click",hideModal);
   Array.prototype.forEach.call(document.querySelectorAll("[data-travel]"),function(btn){
     btn.addEventListener("click",function(){
@@ -5206,7 +5328,7 @@ function openWorldMap(){
           +'</div></div>';
       }).join("")+'</div>'
     +'<p class="bag-empty">想去其他國家？打開大地圖・世界地圖，搭飛機或船前往日本、埃及、澳洲、巴西，抵達後也會進入該城市的專屬地圖！</p>'
-    +'<div class="actions"><button class="big-btn" id="m-world-close">關閉中地圖</button></div>');
+    +'<div class="actions"><button class="big-btn" id="m-world-close">關閉中地圖</button></div>',true);
   $("m-world-close").addEventListener("click",hideModal);
   Array.prototype.forEach.call(document.querySelectorAll("[data-train]"),function(btn){
     btn.addEventListener("click",function(){
@@ -5312,6 +5434,9 @@ function buildExplore(){
     document.addEventListener("keydown",function(e){
       if($("view-explore").hidden) return;
       if($("overlay").classList.contains("show")) return;
+      if(appSheetKey||!$("app-menu").hidden) return;
+      var dlgK=$("explore-dialog");
+      if(dlgK&&!dlgK.hidden) return;
       var map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right",
                w:"up",s:"down",a:"left",d:"right",W:"up",S:"down",A:"left",D:"right"};
       var dir=map[e.key];
@@ -5498,7 +5623,7 @@ function updateExploreHead(){
   $("explore-pets-pill").innerHTML="手錶夥伴 <span class='num'>"
     +Object.keys(state.pets.caught).length+" / "+PETS.length+"</span> 隻";
    if(npc){
-     $("explore-hint").textContent="旁邊是"+npc.name+"（"+npc.role+"），按「說話」觸發事件任務！頭上有「！」表示還有沒試過的選擇。";
+     $("explore-hint").textContent="旁邊是"+npc.name+"（"+npc.role+"），按「說話」觸發事件！";
    }else{
      var near=null,nd=1e9;
      Object.keys(NPCS).forEach(function(k){
@@ -5507,9 +5632,8 @@ function updateExploreHead(){
      });
      var dirTxt=near?((near.y<state.explore.y?"北方":near.y>state.explore.y?"南方":"")
        +(near.x<state.explore.x?"西方":near.x>state.explore.x?"東方":"")):"";
-     $("explore-hint").textContent="「"+currentTown().name+"城鎮」有 "+Object.keys(NPCS).length+" 位居民，頭上有「！"
-       +"的可以觸發事件。最近的是"+(near?dirTxt+"約 "+nd+" 步的"+near.npc.name+"（"+near.npc.role+"）":"附近居民")
-       +"，走到他旁邊按「說話」！鑽草叢遇敵、採集名產賺金幣買交通票券。";
+     $("explore-hint").textContent="最近 NPC："+(near?dirTxt+"約 "+nd+" 步的"+near.npc.name+"（"+near.npc.role+"）":"附近居民")
+       +"，走到旁邊按「說話」！";
    }
   $("explore-talk").disabled=!npc;
 }
@@ -5652,6 +5776,8 @@ function openDialogue(npc){
   dlg.innerHTML='<div class="dlg-head"><span class="dlg-face">'+npcSVG(npc.color)+'</span>'
     +'<b>'+esc(npc.name)+'</b><span class="tag" style="background:var(--blue)">'+esc(npc.role)+'</span>'
     +(tried.length?'<span class="q-count">已試過 '+tried.length+' / '+npc.choices.length+' 種選擇</span>':"")
+    +'<span class="spacer" style="flex:1"></span>'
+    +'<button type="button" class="dlg-close-x" id="dlg-close-x" aria-label="關閉對話視窗"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>'
     +'</div><p class="question" style="font-size:19px">'+esc(npc.intro)+'</p>'
     +'<div class="options" style="grid-template-columns:1fr">'
     +npc.choices.map(function(c,i){
@@ -5660,7 +5786,7 @@ function openDialogue(npc){
       }).join("")+'</div>'
     +'<div class="feedback" id="dlg-feedback" role="status"></div>'
     +'<div class="actions"><button class="ghost-btn" id="dlg-close">先去探險</button></div>';
-  dlg.scrollIntoView({behavior:"smooth",block:"nearest"});
+  dlg.scrollTop=0;
   Array.prototype.forEach.call(dlg.querySelectorAll("[data-choice]"),function(btn){
     btn.addEventListener("click",function(){
       var i=parseInt(btn.dataset.choice,10), c=npc.choices[i];
@@ -5681,4 +5807,6 @@ function openDialogue(npc){
     });
   });
   $("dlg-close").addEventListener("click",function(){ dlg.hidden=true; sfx("click"); });
+  var dx=$("dlg-close-x");
+  if(dx) dx.addEventListener("click",function(){ dlg.hidden=true; sfx("click"); });
 }
