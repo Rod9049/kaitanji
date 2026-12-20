@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="知識島大冒險：卡牌射手（公開測試版）——給台灣國小 1–6 年級兒童的學習遊戲，開放探險、原創寵物對戰收服、NPC 事件與各地道館。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="知識島大冒險：卡牌射手（公開測試版）">
+<meta property="og:description" content="公開測試版：給台灣國小 1–6 年級兒童的學習遊戲，開放探險、寵物對戰與各地道館，每個中文字附注音。">
+<meta property="og:image" content="assets/island.webp">
+<link rel="icon" href="assets/island.webp">
+<title>知識島大冒險：卡牌射手（公開測試版）</title>
+<link rel="stylesheet" href="css/game.css">
+<style>
+  :root{
+    --img-island:url(assets/island.webp);
+    --img-arena:url(assets/arena.webp);
+    --img-village:url(assets/village.webp);
+    --img-hero-qing:url(assets/hero-qing.webp);
+    --img-hero-bo:url(assets/hero-bo.webp);
+    --img-hero-lin:url(assets/hero-lin.webp);
+  }
+  .save-bar{max-width:1060px;margin:0 auto;padding:10px 16px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    font-family:"Noto Sans TC",system-ui,sans-serif}
+  .save-status{display:inline-flex;align-items:center;gap:6px;background:var(--panel,#fff);
+    border:2px solid var(--line,#d7ecf7);border-radius:999px;padding:5px 12px;font-weight:900;font-size:14px;color:var(--ink,#17324f)}
+  .save-btn{border:2px solid var(--line,#d7ecf7);background:var(--panel,#fff);color:var(--ink-soft,#4a6a86);
+    border-radius:999px;padding:6px 14px;font-weight:900;font-size:14px;min-height:36px;cursor:pointer}
+  .save-btn.danger{border:none;background:#ff5252;color:#fff}
+</style>
+</head>
+<body>
+<div class="game-root">
+  <div class="save-bar">
+    <span class="beta-badge">公開測試版</span>
+    <span class="save-status" id="save-status" role="status">讀取進度中…</span>
+    <span style="flex:1"></span>
+    <span id="reset-zone"></span>
+  </div>
+  <div id="game-container">
+<div class="wrap">
+  <div class="hud" role="banner">
+    <div class="me">
+      <span class="face" id="hud-face" aria-hidden="true"></span>
+      <span><b id="hud-name">小晴</b><span id="hud-level">Lv.1 冒險家</span></span>
+    </div>
+    <span class="beta-badge">公開測試版</span>
+    <span class="spacer"></span>
+    <span class="pill" title="星星"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#ffc93c" stroke="#e8a90c" stroke-width="1.6" d="M12 2.6l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.5l-5.9 3.1 1.2-6.5L2.5 9.5l6.6-.9z"/></svg><span class="num" id="hud-stars">0</span></span>
+    <span class="pill" title="金幣"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="#ffd94d" stroke="#e8a90c" stroke-width="2"/><circle cx="12" cy="12" r="5.6" fill="none" stroke="#e8a90c" stroke-width="2"/></svg><span class="num" id="hud-coins">0</span></span>
+    <button class="grade-hud-btn" id="grade-btn" aria-label="更改年級">三年級・更改</button>
+    <button class="zy-btn" id="zy-btn" aria-pressed="true" aria-label="注音開關">注音</button>
+    <button class="icon-btn" id="sound-btn" aria-label="關閉音效" aria-pressed="true"></button>
+  </div>
+
+<nav class="tabbar" aria-label="主要選單">
+  <button data-view="explore" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="currentColor" stroke="none"/></svg>探險</button>
+  <button data-view="map" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>地圖</button>
+  <button data-view="board" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="15.5" cy="8.5" r="1.6" fill="currentColor" stroke="none"/><circle cx="8.5" cy="15.5" r="1.6" fill="currentColor" stroke="none"/></svg>棋盤</button>
+  <button data-view="duel" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3l14 14M19 3L5 17"/><path d="M3 21l3-1-2-2zM21 21l-3-1 2-2z"/></svg>競技</button>
+  <button data-view="cards" aria-pressed="false" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="13" height="18" rx="2.5"/><path d="M17 8l3-1v12a2 2 0 0 1-2 2"/></svg>卡牌</button>
+  <button data-view="log" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h13a1 1 0 0 1 1 1v17l-3.5-2.6L12 21l-3.5-2.6L5 21z"/></svg>日誌</button>
+</nav>
+
+  <!-- ======= MAP VIEW ======= -->
+  <main id="view-map" hidden>
+    <div class="hero-banner" role="img" aria-label="知識島全景：山林、瀑布、村莊與城堡"></div>
+  <h1 class="lead">知識島被搗蛋怪物佔領了，<span class="hl">用腦力把牠們打跑！</span></h1>
+    <p class="sub">答對課堂問題就能集氣、抽卡、瞄準射擊。選好年級和冒險家，點地圖上的地點出發吧！</p>
+
+    <div class="setup">
+      <section class="card-box" aria-labelledby="grade-h">
+        <h2 id="grade-h">我是幾年級？</h2>
+        <p>題目會跟著你的年級變難，隨時可以換。年級越高，能遇到的寵物越稀有、越強，獎勵也越多；選低年級雖然簡單，但只能遇到常見夥伴、獎勵很少。探險裡的各地道館會從一年級依序挑戰到六年級。</p>
+        <div class="grade-row" role="group" aria-label="選擇年級">
+          <button class="grade-btn" data-grade="1" aria-pressed="false">一年級<small>注音・加減・生活<br>常見夥伴・獎勵 0.3 倍</small></button>
+          <button class="grade-btn" data-grade="2" aria-pressed="false">二年級<small>乘法・平分・社區<br>稀有夥伴・獎勵 0.55 倍</small></button>
+          <button class="grade-btn" data-grade="3" aria-pressed="true">三年級<small>乘除法・量詞・植物<br>珍稀夥伴・獎勵 1 倍</small></button>
+          <button class="grade-btn" data-grade="4" aria-pressed="false">四年級<small>小數分數・成語・電路<br>夢幻夥伴・獎勵 1.4 倍</small></button>
+          <button class="grade-btn" data-grade="5" aria-pressed="false">五年級<small>通分・面積・歷史<br>傳說夥伴・獎勵 1.9 倍</small></button>
+          <button class="grade-btn" data-grade="6" aria-pressed="false">六年級<small>比值・圓・速率<br>傳說夥伴・獎勵 2.6 倍</small></button>
+        </div>
+      </section>
+      <section class="card-box" aria-labelledby="hero-h">
+        <h2 id="hero-h">選你的冒險家</h2>
+        <p>三位夥伴能力一樣，選你最喜歡的造型。</p>
+        <div class="hero-row" role="group" aria-label="選擇冒險家" id="hero-row"></div>
+      </section>
+    </div>
+
+    <section class="map-box" aria-labelledby="map-h">
+      <div class="map-head">
+        <h2 id="map-h">知識島地圖</h2>
+        <div class="progress-track" role="progressbar" aria-label="冒險進度" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" id="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <b id="progress-text">0 / 6 個地點</b>
+      </div>
+      <div class="island" id="island">
+        <div class="sun" aria-hidden="true"></div>
+        <div class="cloud c1" aria-hidden="true"></div>
+        <div class="cloud c2" aria-hidden="true"></div>
+        <div class="hill h1" aria-hidden="true"></div>
+        <div class="hill h2" aria-hidden="true"></div>
+        <div class="hill h3" aria-hidden="true"></div>
+        <svg class="path-svg" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M150,470 C300,430 210,340 360,310 C510,280 470,390 620,350 C760,312 700,210 830,180 C900,164 880,110 800,84"
+                fill="none" stroke="#fff3c4" stroke-width="17" stroke-linecap="round" stroke-dasharray="2 30" opacity=".95"/>
+        </svg>
+        <span class="tree" style="left:7%;top:56%" aria-hidden="true"><b></b><i></i></span>
+        <span class="tree pink" style="left:30%;top:40%" aria-hidden="true"><b></b><i></i></span>
+        <span class="tree" style="left:52%;top:58%" aria-hidden="true"><b></b><i></i></span>
+        <span class="tree" style="left:74%;top:44%" aria-hidden="true"><b></b><i></i></span>
+        <span class="tree pink" style="left:90%;top:60%" aria-hidden="true"><b></b><i></i></span>
+        <span class="tree" style="left:42%;top:26%" aria-hidden="true"><b></b><i></i></span>
+        <div class="sea" aria-hidden="true"></div>
+      </div>
+      <div class="stage-panel" id="stage-panel"></div>
+    </section>
+
+
+    <section class="mode-banner" style="background:linear-gradient(120deg,#14532d,#2f9e4f)" aria-labelledby="explore-banner-h">
+      <div class="mb-art" id="explore-banner-art" aria-hidden="true"></div>
+      <div class="mb-info">
+        <h2 id="explore-banner-h">開放探險：三層地圖環遊世界</h2>
+        <p>自由走動探索村莊、森林、河邊與海岸！鑽進草叢會遇到當地的野生寵物，和村民聊天會接到事件任務。對戰打贏後，用冒險手錶把寵物收進數位棲息空間。地圖分三層：大地圖是地球世界地圖，中地圖是各個國家，小地圖是精緻俯視卷軸地圖；搭飛機或船可以去日本、埃及、澳洲、巴西，要付運輸費用，金幣從對戰、對話和事件獲得！</p>
+      </div>
+      <button class="big-btn" id="go-explore-btn">出發探險！</button>
+    </section>
+
+    <section class="mode-banner" aria-labelledby="board-banner-h">
+      <div class="mb-art" id="board-banner-art" aria-hidden="true"></div>
+      <div class="mb-info">
+        <h2 id="board-banner-h">新模式：環島事件棋盤</h2>
+        <p>擲骰子繞台灣一圈！走到每一格都會遇到真實事件——颱風要躲哪裡、橋要怎麼蓋才不會垮、港口為什麼會變熱鬧？先猜、做選擇、看後果，再發現背後的原因。選錯也能重試別的做法，把三種結果都試出來！</p>
+      </div>
+      <button class="big-btn" id="go-board-btn">擲骰出發！</button>
+    </section>
+
+
+    <section class="mode-banner" style="background:linear-gradient(120deg,#4a1e5c,#8b3a9e)" aria-labelledby="pet-banner-h">
+      <div class="mb-art" id="pet-banner-art" aria-hidden="true"></div>
+      <div class="mb-info">
+        <h2 id="pet-banner-h">寵物大冒險：稀有夥伴與各地道館</h2>
+        <p>到台灣各地探索，路上遇到可愛的野生寵物就進入競技場對戰！選招式後答題，答對才擊中、答錯被迴避。夥伴分常見、稀有、珍稀、夢幻、傳說五級，越稀有攻擊力越高。把體力打低，再用冒險手錶的夥伴連結把牠收進數位棲息空間，收集全部 32 隻夥伴，再依序挑戰一年級到六年級的各地道館！</p>
+      </div>
+      <button class="big-btn" id="go-pet-btn">去探險抓寵物！</button>
+    </section>
+
+    <section class="mode-banner" style="background:linear-gradient(120deg,#5c1e1e,#c04a3a)" aria-labelledby="duel-banner-h">
+      <div class="mb-art" id="duel-banner-art" aria-hidden="true"></div>
+      <div class="mb-info">
+        <h2 id="duel-banner-h">知識競技場：電腦對戰・多人競技</h2>
+        <p>和電腦一對一，或和朋友在同一台裝置 2–4 人輪流上場。答對攻擊對手、答錯被迴避，答得越快攻擊越強，最後站著的人獲勝！</p>
+      </div>
+      <button class="big-btn" id="go-duel-btn">進入競技場！</button>
+    </section>
+
+    <div class="how">
+      <div class="step"><div class="n" style="background:var(--blue)">1</div>
+        <h3>回答問題集氣</h3><p>答對國語、數學、英文、自然、社會題目，就能獲得能量水晶。答錯也沒關係，會有解說幫你搞懂。</p></div>
+      <div class="step"><div class="n" style="background:var(--purple)">2</div>
+        <h3>打出強力卡牌</h3><p>用能量打出泡泡射擊、閃電三連、星星大炮……打贏怪物還能解鎖新卡，收集整套圖鑑。</p></div>
+      <div class="step"><div class="n" style="background:var(--coral)">3</div>
+        <h3>瞄準弱點發射</h3><p>準星會左右移動，在它經過金色圓圈時按下發射，就能打出完美一擊，傷害大提升！</p></div>
+    </div>
+  </main>
+
+
+  <!-- ======= EXPLORE VIEW （三層地圖・開放探險） ======= -->
+  <main id="view-explore">
+    <h2 class="section-title">三層地圖・開放探險</h2>
+    <p class="sub">大地圖是地球世界地圖（飛機／船跨國航線），中地圖是各國區域地圖（火車路線連通城鎮），小地圖是 2.5D 開放探索地圖：5×5 螢幕視窗網格、共 25 個區域，走到畫面邊緣才卷軸換到下一頁，四邊出口可往北方／南方／東方／西方區域連接到相鄰鄉鎮，抵達會顯示鄉鎮名稱。用方向按鈕或鍵盤方向鍵自由走動；鑽進草叢、溪邊和沙灘會遇敵對戰，走到村民旁邊按「說話」接 NPC 任務，閃亮處採集名產——對戰、對話與事件賺到的金幣可以購買飛機、火車、船的交通票券。左上角全域圖顯示目前層級、國家與鄉鎮。往下還有各地道館，從一年級依序挑戰到六年級，拿到徽章後夢幻級、傳說級夥伴才會現身！</p>
+    <div class="country-row" role="group" aria-label="選擇國家地圖" id="country-row"></div>
+    <section class="explore-box" aria-label="台灣村莊探險地圖">
+      <div class="explore-head" id="explore-head">
+        <span class="pill" id="explore-zone">台灣村莊</span>
+        <span class="spacer"></span>
+        <button class="gym-nav-btn" id="gym-nav-btn">道館導航 →</button>
+        <span class="pill" id="explore-pets-pill"></span>
+      </div>
+      <div class="explore-viewport" id="explore-viewport">
+        <div class="explore-world" id="explore-world"></div>
+        <button class="minimap" id="minimap" aria-label="打開全域圖">
+          <span class="minimap-map" id="minimap-map"></span>
+          <span class="minimap-place" id="minimap-place">台灣村莊</span>
+        </button>
+      </div>
+      <div class="explore-controls">
+        <div class="dpad" role="group" aria-label="移動方向">
+          <span></span><button class="dpad-btn" data-dir="up" aria-label="往上走">▲</button><span></span>
+          <button class="dpad-btn" data-dir="left" aria-label="往左走">◀</button>
+          <button class="dpad-btn" data-dir="down" aria-label="往下走">▼</button>
+          <button class="dpad-btn" data-dir="right" aria-label="往右走">▶</button>
+        </div>
+        <div class="explore-side">
+          <button class="big-btn" id="explore-talk">說話</button>
+          <p class="explore-hint" id="explore-hint">走到村民旁邊，就可以和他說話。</p>
+        </div>
+      </div>
+      <section class="panel explore-dialog" id="explore-dialog" aria-live="polite" hidden></section>
+    </section>
+    <section class="card-box workshop" aria-labelledby="workshop-h">
+      <h2 id="workshop-h">生產工坊・背包</h2>
+      <p>走到地圖上閃閃發亮的名產採集點，就能收集各地名產。用生產技能把名產做成補血或加攻擊力的道具，帶去寵物對戰使用！</p>
+      <h3 class="ws-h">收集到的名產</h3>
+      <div class="bag-row" id="bag-materials"></div>
+      <h3 class="ws-h">可以製作的道具</h3>
+      <div class="recipe-grid" id="recipe-grid"></div>
+      <h3 class="ws-h">做好的道具</h3>
+      <div class="bag-row" id="bag-items"></div>
+    </section>
+    <div id="pet-battle" hidden>
+      <div class="battle-top">
+        <button class="ghost-btn" id="pet-flee-top">← 逃跑</button>
+        <h2 id="pet-battle-title">野生寵物出現了！</h2>
+      </div>
+      <div class="stadium" id="pet-stadium">
+        <div class="lights" aria-hidden="true"></div>
+        <div class="arches" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="spot" style="left:6%" aria-hidden="true"></div>
+        <div class="spot" style="right:6%" aria-hidden="true"></div>
+        <div class="floor" aria-hidden="true"></div>
+        <div class="hp-plates" id="pet-plates"></div>
+        <div class="pet-fighter wild" id="wild-fighter"><div class="sprite" id="wild-sprite"></div><div class="pet-shadow"></div></div>
+        <div class="pet-fighter mine" id="mine-fighter"><div class="sprite" id="mine-sprite"></div><div class="pet-shadow"></div></div>
+        <div class="fx-layer" id="pet-fx" aria-hidden="true"></div>
+        <div class="battle-log" id="pet-log" aria-live="polite"></div>
+      </div>
+      <section class="panel" id="pet-panel" aria-live="polite"></section>
+    </div>
+    <h3 class="section-title pet-home-head" style="font-size:clamp(21px,4.4vw,29px)">冒險手錶夥伴</h3>
+    <p class="sub pet-home-head">收服的寵物都住在冒險手錶的數位棲息空間裡。在這裡換出戰夥伴、回復體力，也可以快速前往各地區探索，或查看寵物圖鑑。</p>
+    <div id="pet-home">
+      <section class="card-box" aria-labelledby="pet-partner-h">
+        <h2 id="pet-partner-h">我的出戰隊伍</h2>
+        <p id="pet-partner-info"></p>
+        <div class="team-strip" id="team-strip" aria-label="出戰隊伍"></div>
+        <div class="actions" style="display:flex;gap:11px;flex-wrap:wrap">
+          <button class="ghost-btn" id="pet-heal-btn">休息站：回復全部寵物</button>
+          <span class="pill" id="pet-balls-pill"></span>
+          <span class="pill" id="pet-count-pill"></span>
+        </div>
+      </section>
+      <section class="card-box gym-box" id="gym-box" style="margin-top:14px" aria-labelledby="gym-h">
+        <h2 id="gym-h">各地道館・年級挑戰之路</h2>
+        <p id="gym-progress"></p>
+        <div class="progress-track gym-track" role="progressbar" aria-label="道館徽章進度" aria-valuemin="0" aria-valuemax="6" id="gym-progress-track">
+          <div class="progress-fill" id="gym-progress-fill"></div>
+        </div>
+        <p>用自己訓練的 6 隻夥伴挑戰館主，題目就是該年級的題目。招式威力越高題目越難，還可以使出會心一擊挑戰高一個年級的難題！打贏一年級道館才能挑戰二年級，一路推進到六年級。</p>
+        <div class="gym-grid" id="gym-grid"></div>
+      </section>
+      <section class="card-box" style="margin-top:14px" aria-labelledby="pet-region-h">
+        <h2 id="pet-region-h">去哪裡探索？</h2>
+        <p>不同地方住著不同動物。走進草叢裡，看看會遇到誰！</p>
+        <div class="region-grid" id="region-grid"></div>
+        <div id="grass-slot"></div>
+      </section>
+      <h3 class="section-title" style="font-size:clamp(21px,4.4vw,29px)">我的寵物圖鑑</h3>
+      <p class="sub" id="pet-dex-sub"></p>
+      <div class="dex-filter" id="dex-filter" role="group" aria-label="依稀有度篩選圖鑑"></div>
+      <div class="pet-grid" id="pet-grid"></div>
+    </div>
+  </main>
+
+  <!-- ======= BATTLE VIEW ======= -->
+  <main id="view-battle" hidden>
+    <div class="battle-top">
+      <button class="ghost-btn" id="back-btn">← 回地圖</button>
+      <h2 id="battle-title">國語森林</h2>
+      <div class="steps" aria-hidden="true">
+        <span id="step-1">1 答題集氣</span><span id="step-2">2 選卡牌</span><span id="step-3">3 瞄準發射</span>
+      </div>
+    </div>
+
+    <div class="arena" id="arena">
+      <div class="sun" aria-hidden="true"></div>
+      <div class="cloud c2" style="top:26px;left:44%" aria-hidden="true"></div>
+      <span class="tree" style="left:44%;top:52%" aria-hidden="true"><b></b><i></i></span>
+      <span class="tree pink" style="left:56%;top:58%" aria-hidden="true"><b></b><i></i></span>
+      <div class="ground" aria-hidden="true"></div>
+      <div class="vs" aria-hidden="true">VS</div>
+
+      <div class="fighter player">
+        <div class="sprite" id="player-sprite"></div>
+        <div class="nameplate">
+          <div class="row"><b id="player-name">小晴</b><span class="hp-num num" id="player-hp-num">100/100</span></div>
+          <div class="hpbar"><div class="hpfill" id="player-hp" style="width:100%"></div></div>
+          <div class="shield-tag" id="player-shield"></div>
+        </div>
+      </div>
+
+      <div class="fighter monster">
+        <div class="sprite" id="monster-sprite"></div>
+        <div class="nameplate">
+          <div class="row"><b id="monster-name">怪物</b><span class="hp-num num" id="monster-hp-num">70/70</span></div>
+          <div class="hpbar"><div class="hpfill" id="monster-hp" style="width:100%"></div></div>
+          <div class="shield-tag" id="monster-status"></div>
+        </div>
+      </div>
+
+      <button class="aim-zone" id="aim-zone" aria-label="瞄準怪物，點一下發射">
+        <span class="aim-track"><span class="aim-target" id="aim-target"></span></span>
+      </button>
+      <div class="projectile" id="projectile" aria-hidden="true"></div>
+    </div>
+
+    <div class="battle-bar">
+      <div class="energy">能量 <span class="crystals" id="crystals" aria-label="能量水晶"></span> <span class="num" id="energy-num">2/6</span></div>
+      <div class="combo" id="combo" aria-live="polite"></div>
+    </div>
+
+    <section class="panel" id="panel" aria-live="polite"></section>
+  </main>
+
+  <!-- ======= BOARD VIEW （事件棋盤） ======= -->
+  <main id="view-board" hidden>
+    <h2 class="section-title">環島事件棋盤</h2>
+    <p class="sub">擲骰子前進，走到哪裡就遇到哪裡的事件。沒有標準答案要背——先想想「如果我這樣做，會發生什麼事？」選下去看結果，再想想為什麼。同一事件可以重試其他選擇，試出全部結果有額外獎勵！</p>
+    <section class="board-wrap" aria-label="環島棋盤">
+      <div class="board" id="board"></div>
+    </section>
+    <section class="event-panel" id="event-panel" aria-live="polite"></section>
+  </main>
+
+  <!-- ======= CARDS VIEW ======= -->
+  <main id="view-cards" hidden>
+    <h2 class="section-title">我的卡牌圖鑑</h2>
+    <p class="sub" id="cards-sub">打贏每個地點的怪物，就能解鎖一張新卡。</p>
+    <div class="card-grid" id="card-grid"></div>
+  </main>
+
+  <!-- ======= LOG VIEW ======= -->
+  <main id="view-log" hidden>
+    <h2 class="section-title">冒險學習日誌</h2>
+    <p class="sub">看看自己哪一科最厲害、哪裡還可以加強。答錯的題目會收在這裡，複習一次就記住了！</p>
+    <div class="log-grid">
+      <section class="card-box" aria-labelledby="log-subj-h">
+        <h2 id="log-subj-h">各科答對率</h2>
+        <p id="log-summary">還沒開始答題，先去地圖挑戰一個地點吧！</p>
+        <div id="subject-bars"></div>
+      </section>
+      <section class="card-box" aria-labelledby="log-review-h">
+        <h2 id="log-review-h">錯題複習本</h2>
+        <p>這些題目在遊戲裡還會再出現，答對就能把它們從本子裡劃掉。</p>
+        <div id="review-list"></div>
+      </section>
+    </div>
+    <section class="card-box" style="margin-top:14px" aria-labelledby="log-discovery-h">
+      <h2 id="log-discovery-h">探索發現筆記</h2>
+      <p id="discovery-summary">在「事件棋盤」裡遇到的每個事件，背後的原因都會記在這裡。</p>
+      <div id="discovery-list"></div>
+    </section>
+    <section class="card-box" style="margin-top:14px" aria-labelledby="log-resource-h">
+      <h2 id="log-resource-h">給家長與老師的話</h2>
+      <p>本網站目前為公開測試版，開放「探險」與「日誌」；地圖、棋盤、競技、卡牌模式暫時隱藏，之後會再開放。遊戲題目依十二年國教課綱各年級常見單元與題型原創編寫，涵蓋一到六年級國語、數學、英文、自然與社會。學習進度只保存在這台裝置的瀏覽器裡，不會上傳到伺服器；換裝置或清除瀏覽器資料後，進度不會跟著走。</p>
+    </section>
+  </main>
+
+  <!-- ======= DUEL VIEW （競技場） ======= -->
+  <main id="view-duel" hidden>
+    <h2 class="section-title">知識競技場</h2>
+    <p class="sub">和電腦對手一對一，或和朋友在同一台裝置輪流上場（2–4 人）。輪到你時回答題目：答對就攻擊對手，答錯對手會迴避！答得越快，攻擊越強。最後站著的人獲勝！</p>
+    <div id="duel-setup">
+      <div class="duel-setup">
+        <section class="card-box" aria-labelledby="duel-ai-h">
+          <h2 id="duel-ai-h">電腦對戰</h2>
+          <p>挑戰電腦冒險家，選一個難度開始。打贏有金幣和星星獎勵！</p>
+          <div class="mode-pick" role="group" aria-label="選擇電腦難度">
+            <button data-ai="easy" aria-pressed="false">簡單<small style="display:block;font-size:12.5px">電腦常答錯</small></button>
+            <button data-ai="normal" aria-pressed="true">普通<small style="display:block;font-size:12.5px">勢均力敵</small></button>
+            <button data-ai="hard" aria-pressed="false">困難<small style="display:block;font-size:12.5px">電腦很厲害</small></button>
+          </div>
+          <div class="actions" style="margin-top:14px"><button class="big-btn" id="duel-ai-start">挑戰電腦！</button></div>
+        </section>
+        <section class="card-box" aria-labelledby="duel-multi-h">
+          <h2 id="duel-multi-h">多人競技（同一台裝置）</h2>
+          <p>和家人朋友輪流答題攻擊，傳給下一位玩家時記得不要偷看答案喔！</p>
+          <div class="mode-pick" role="group" aria-label="選擇玩家人數">
+            <button data-players="2" aria-pressed="true">2 人</button>
+            <button data-players="3" aria-pressed="false">3 人</button>
+            <button data-players="4" aria-pressed="false">4 人</button>
+          </div>
+          <div class="actions" style="margin-top:14px"><button class="big-btn" id="duel-multi-start">多人開戰！</button></div>
+        </section>
+      </div>
+    </div>
+    <div id="duel-game" hidden>
+      <div class="battle-top">
+        <button class="ghost-btn" id="duel-quit">← 離開競技場</button>
+        <h2 id="duel-title">競技對戰</h2>
+      </div>
+      <div class="stadium" id="duel-stadium">
+        <div class="lights" aria-hidden="true"></div>
+        <div class="arches" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="floor" aria-hidden="true"></div>
+        <div class="duel-fighters" id="duel-fighters"></div>
+        <div class="fx-layer" id="duel-fx" aria-hidden="true"></div>
+      </div>
+      <section class="panel" id="duel-panel" aria-live="polite"></section>
+    </div>
+  </main>
+
+
+</div>
+
+<div class="dice-toss" id="dice-toss" aria-hidden="true">
+  <div class="dice-stage">
+    <div class="dice-result" id="dice-result"></div>
+    <div class="dice-shadow" id="dice-shadow"></div>
+    <div class="cube-wrap"><div class="cube" id="dice-cube">
+      <div class="face f1" data-face="1"></div><div class="face f6" data-face="6"></div>
+      <div class="face f3" data-face="3"></div><div class="face f4" data-face="4"></div>
+      <div class="face f2" data-face="2"></div><div class="face f5" data-face="5"></div>
+    </div></div>
+  </div>
+</div>
+<div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal" id="modal"></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+</div>
+</div>
+<script src="js/game.js"></script>
+<script src="js/save.js"></script>
+</body>
+</html>
