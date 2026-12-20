@@ -1066,6 +1066,7 @@ function openAppSheet(key){
 }
 $("app-menu-btn").addEventListener("click",function(){
   sfx("click");
+  if(typeof closeTopBar==="function") closeTopBar();
   if($("app-menu").hidden) openAppMenu(); else closeAppMenu();
 });
 $("app-menu-backdrop").addEventListener("click",closeAppMenu);
@@ -1095,6 +1096,75 @@ document.addEventListener("keydown",function(e){
   var dlg=$("explore-dialog");
   if(dlg&&!dlg.hidden) dlg.hidden=true;
 });
+
+/* ================= 頂部折疊欄 + 任務（2026-12-20） =================
+   狀態列（HUD）與存檔提示平常折疊隱藏，只留頂部一條橫線＋往下
+   三角形；按下展開狀態/功能與「任務」面板（最近 NPC 講解、道館
+   目標、本城鎮未完成事件），點其他地方或按 Esc 縮小。地圖因此
+   直屏橫屏都全屏，不被狀態列擠壓。「說話」按鍵已隱藏，改點
+   NPC 本人說話（見 walkTo）。 */
+function updateQuestPanel(){
+  var gymEl=$("quest-gym"), evEl=$("quest-events");
+  if(!gymEl||!evEl) return;
+  var ng=(typeof nextGym==="function")?nextGym():null;
+  gymEl.textContent=ng
+    ?"下一個道館："+ng.grade+" 年級・"+ng.place+"（台灣・"+gymTownName(ng)+"城鎮），館主 "+ng.leader+"。"
+    :"六個道館徽章都拿到了，你是知識島冠軍！";
+  var left=0,total=0;
+  if(typeof NPCS!=="undefined"&&NPCS){
+    Object.keys(NPCS).forEach(function(k){
+      var n=NPCS[k]; total++;
+      if(((state.explore.talked[n.id]||[]).length)<n.choices.length) left++;
+    });
+  }
+  evEl.textContent=total
+    ?"本城鎮居民事件：還有 "+left+" 位居民有新事件（頭上有「！」），走到旁邊點他說話。"
+    :"";
+}
+function closeTopBar(){
+  document.body.classList.remove("top-open");
+  var t=$("top-toggle"); if(t) t.setAttribute("aria-expanded","false");
+  var p=$("top-panel"); if(p) p.hidden=true;
+}
+function openTopBar(){
+  document.body.classList.add("top-open");
+  var t=$("top-toggle"); if(t) t.setAttribute("aria-expanded","true");
+  var p=$("top-panel"); if(p) p.hidden=false;
+  updateQuestPanel();
+  if(state.zhuyin&&p) applyZhuyin(p);
+}
+(function buildTopBar(){
+  var toggle=document.createElement("button");
+  toggle.type="button"; toggle.id="top-toggle"; toggle.className="top-toggle";
+  toggle.setAttribute("aria-expanded","false");
+  toggle.setAttribute("aria-label","展開狀態列與任務");
+  toggle.innerHTML='<span class="top-toggle-line" aria-hidden="true"></span>'
+    +'<span class="top-toggle-tri" aria-hidden="true"></span>';
+  var panel=document.createElement("section");
+  panel.id="top-panel"; panel.className="top-panel"; panel.hidden=true;
+  panel.setAttribute("aria-label","任務");
+  panel.innerHTML='<h2 class="quest-title">任務</h2>'
+    +'<p class="quest-line" id="quest-gym"></p>'
+    +'<p class="quest-line" id="quest-events"></p>';
+  var hint=$("explore-hint");
+  if(hint) panel.appendChild(hint);
+  document.body.appendChild(toggle);
+  document.body.appendChild(panel);
+  toggle.addEventListener("click",function(){
+    sfx("click");
+    if(document.body.classList.contains("top-open")) closeTopBar(); else openTopBar();
+  });
+  /* 點其他地方縮小（狀態列、存檔列、任務面板、選單/視窗/對話/戰鬥內不縮） */
+  document.addEventListener("pointerdown",function(e){
+    if(!document.body.classList.contains("top-open")) return;
+    if(e.target.closest(".hud,.save-bar,.top-panel,.top-toggle,.app-menu,"
+      +".app-sheet-overlay,#explore-dialog,#pet-battle,.overlay")) return;
+    closeTopBar();
+  },true);
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"&&document.body.classList.contains("top-open")) closeTopBar();
+  });
+})();
 
 /* ================= 卡牌圖鑑 / 學習日誌 ================= */
 function cardHTML(c, locked){
@@ -5429,7 +5499,7 @@ function buildExplore(){
     $("explore-talk").addEventListener("click",function(){
       var npc=adjacentNPC();
       if(npc) openDialogue(npc);
-      else toast("附近沒有村民，走到村民旁邊再按說話喔！");
+      else toast("附近沒有村民，走到村民旁邊點他說話喔！");
     });
     document.addEventListener("keydown",function(e){
       if($("view-explore").hidden) return;
@@ -5636,7 +5706,7 @@ function updateExploreHead(){
   $("explore-pets-pill").innerHTML="手錶夥伴 <span class='num'>"
     +Object.keys(state.pets.caught).length+" / "+PETS.length+"</span> 隻";
    if(npc){
-     $("explore-hint").textContent="旁邊是"+npc.name+"（"+npc.role+"），按「說話」觸發事件！";
+     $("explore-hint").textContent="旁邊是"+npc.name+"（"+npc.role+"），點他就可以觸發事件！";
    }else{
      var near=null,nd=1e9;
      Object.keys(NPCS).forEach(function(k){
@@ -5646,9 +5716,10 @@ function updateExploreHead(){
      var dirTxt=near?((near.y<state.explore.y?"北方":near.y>state.explore.y?"南方":"")
        +(near.x<state.explore.x?"西方":near.x>state.explore.x?"東方":"")):"";
      $("explore-hint").textContent="最近 NPC："+(near?dirTxt+"約 "+nd+" 步的"+near.npc.name+"（"+near.npc.role+"）":"附近居民")
-       +"，走到旁邊按「說話」！";
+       +"，走到旁邊點他說話！";
    }
   $("explore-talk").disabled=!npc;
+  if(typeof updateQuestPanel==="function") updateQuestPanel();
 }
 function adjacentNPC(){
   var dirs=[[0,-1],[0,1],[-1,0],[1,0]];
@@ -5662,9 +5733,24 @@ function stopWalk(){
   if(exploreWalking){ clearInterval(exploreWalking); exploreWalking=null; }
 }
 function walkTo(tx,ty){
+  /* 點 NPC 本人說話：含頭部超出格子的範圍（ty+1 才是 NPC 所在格）。
+     在旁邊直接開對話；太遠先自動走到他旁邊，到了再點他。 */
+  var npcKey=NPCS[tx+","+ty]?tx+","+ty:(NPCS[tx+","+(ty+1)]?tx+","+(ty+1):null);
+  if(npcKey){
+    var np=npcKey.split(","), nx=+np[0], ny=+np[1], npc=NPCS[npcKey];
+    if(Math.abs(nx-state.explore.x)+Math.abs(ny-state.explore.y)===1){ openDialogue(npc); return; }
+    var best=null,bd=1e9;
+    [[0,-1],[0,1],[-1,0],[1,0]].forEach(function(d){
+      var ax=nx+d[0], ay=ny+d[1];
+      if(SOLID[tileAt(ax,ay)]||NPCS[ax+","+ay]) return;
+      var dd=Math.abs(ax-state.explore.x)+Math.abs(ay-state.explore.y);
+      if(dd<bd){ bd=dd; best=[ax,ay]; }
+    });
+    toast("走過去找"+npc.name+"，到了旁邊點他說話！");
+    if(best) walkTo(best[0],best[1]);
+    return;
+  }
   if(SOLID[tileAt(tx,ty)]){
-    var npc=NPCS[tx+","+ty];
-    if(npc&&Math.abs(tx-state.explore.x)+Math.abs(ty-state.explore.y)===1){ openDialogue(npc); return; }
     if(tileAt(tx,ty)==="X"){ toast("路牌：這裡是"+currentTown().name+"城鎮。四邊出口通往相鄰城鎮，左上角小地圖可離開城鎮回中地圖，搭火車、船或飛機去遠方！"); return; }
     return;
   }
