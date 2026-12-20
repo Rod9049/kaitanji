@@ -5474,11 +5474,24 @@ function renderExplore(){
   refreshExplore();
 }
 var vpSizeCache=null;
-window.addEventListener("resize",function(){
+/* 旋轉直屏/橫屏或視窗大小改變：只重新量測視窗並把鏡頭對回玩家目前
+   位置，不重載頁面、不移動玩家座標、不影響存檔。手機旋轉時 resize
+   可能在版面穩定前先觸發，所以再補 rAF 與延遲兩次重新定位。 */
+var resizeTimer=null;
+function onViewportResize(){
   vpSizeCache=null;
   var view=$("view-explore");
   if(exploreBuilt&&view&&!view.hidden) positionPlayer(false);
-});
+}
+function scheduleViewportResize(){
+  onViewportResize();
+  if(window.requestAnimationFrame) requestAnimationFrame(onViewportResize);
+  if(resizeTimer) clearTimeout(resizeTimer);
+  resizeTimer=setTimeout(onViewportResize,320);
+}
+window.addEventListener("resize",scheduleViewportResize);
+window.addEventListener("orientationchange",scheduleViewportResize);
+if(window.visualViewport) window.visualViewport.addEventListener("resize",scheduleViewportResize);
 var CURRENT_PAGE=[], pageElKey="";
 function buildPageElements(tx,ty,vw,vh,force){
   /* 目前頁陣列：只保存目前可視頁內的 NPC、標籤、採集點、地標與出口，

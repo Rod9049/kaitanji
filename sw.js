@@ -9,6 +9,10 @@ self.addEventListener('activate', e => {
 });
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
+  if (url.pathname === '/game' || url.pathname.startsWith('/game/')) {
+    // 遊戲頁獨立更新：不走主站快取，永遠抓最新版
+    return;
+  }
   if (url.pathname.startsWith('/data/')) {
     // 資料 JSON：網路優先，失敗才用快取
     e.respondWith(fetch(e.request).then(r => {

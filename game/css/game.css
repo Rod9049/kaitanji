@@ -1807,3 +1807,104 @@ body.in-battle .app-menu-btn{visibility:hidden}
   .explore-hint{display:block;width:196px;-webkit-line-clamp:none;overflow:visible}
   .exit-south{bottom:calc(232px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
 }
+
+/* ================= 直屏/橫屏全屏 v7（2026-12-20） =================
+   問題：橫屏手機寬度 >680px 被當桌機版面，存檔列＋完整 HUD＋城鎮
+   資訊列把高度吃光，地圖只剩底部一條、控制互相重疊。
+   修法：以 orientation + 高度判斷手機橫屏（不看寬度），套用與直屏
+   相同的全螢幕殼層：地圖滿版寬高、HUD 壓成頂部一列浮層、存檔提示
+   小浮層不佔版面、城鎮/道館資訊列摺疊（小地圖顯示地名、道館在功能
+   選單）、NPC 提示小浮層、方向鍵左下/說話右下不遮出口。
+   戰鬥橫屏改左右分欄（左競技場、右題目/招式可捲動）全屏顯示。
+   旋轉裝置只觸發 resize 重新定位鏡頭，不重載、不丟位置與存檔。 */
+@media (orientation:landscape) and (max-height:600px){
+  .wrap{padding:0;max-width:none}
+  /* HUD：頂部一列浮層 */
+  .hud{position:fixed;left:8px;right:8px;z-index:45;gap:8px;padding:5px 10px;
+    border-radius:20px;top:calc(6px + env(safe-area-inset-top,0px));
+    box-shadow:0 12px 28px rgba(23,50,79,.35)}
+  .hud .me{gap:8px;min-width:0;flex:none}
+  .hud .me .face{width:38px;height:38px;border-radius:12px}
+  .hud .me b{font-size:14px;white-space:nowrap}
+  .hud .me span{display:none}
+  .beta-badge{font-size:12px;padding:4px 9px;letter-spacing:0}
+  .hud .pill[title="星星"]{display:none}
+  .pill{padding:4px 10px;font-size:14px;white-space:nowrap}
+  .pill svg{width:16px;height:16px}
+  .grade-hud-btn,.zy-btn{font-size:13px;padding:5px 10px;min-height:38px}
+  .icon-btn{width:38px;height:38px}
+  .app-menu-btn{font-size:15px;padding:8px 16px;min-height:44px;margin-left:auto}
+  /* 存檔提示：置中小浮層，不佔版面高度 */
+  .save-bar{position:fixed;left:50%;transform:translateX(-50%);margin:0;flex-wrap:nowrap;
+    width:max-content;max-width:calc(100vw - 330px);z-index:44;
+    top:calc(60px + env(safe-area-inset-top,0px))}
+  .save-status{font-size:12px;padding:3px 10px;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis;min-width:0}
+  .save-btn{font-size:12px;padding:3px 10px;min-height:30px;white-space:nowrap;flex:none}
+  .save-confirm-text{font-size:12px;white-space:nowrap}
+  /* 地圖滿版；城鎮/道館資訊列摺疊，地名看小地圖、道館走功能選單 */
+  #view-explore{height:100dvh}
+  .explore-box{border-radius:0}
+  .explore-head{display:none}
+  .explore-viewport{border:none;border-radius:0}
+  .minimap{left:8px;width:104px;padding:4px;border-radius:14px;
+    top:calc(60px + env(safe-area-inset-top,0px))}
+  .minimap-map svg,.mm-base,.mm-overlay{height:60px}
+  .minimap-place{font-size:10.5px;line-height:1.4}
+  /* 出口標籤小浮層：北右上、南置中下緣、東西兩側中段，不遮控制鍵 */
+  .edge-exit{font-size:11px;padding:4px 9px;min-height:28px;white-space:nowrap;max-width:30%}
+  .edge-exit rt{display:none}
+  .exit-north{left:auto;right:8px;transform:none;
+    top:calc(60px + env(safe-area-inset-top,0px))}
+  .exit-north:active{transform:scale(.96)}
+  .exit-west{left:6px;max-width:24%}
+  .exit-east{right:6px;max-width:24%}
+  .exit-south{max-width:34%;
+    bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  /* 拇指控制：方向鍵左下、說話右下、NPC 提示浮在說話上方 */
+  .dpad{left:10px;grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,52px);
+    bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .dpad-btn{font-size:21px;border-radius:15px}
+  .explore-side{right:10px;width:118px;
+    bottom:calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .explore-side .big-btn{min-height:64px;font-size:21px;border-radius:20px}
+  .explore-hint{width:232px;font-size:12px;line-height:1.5;padding:7px 10px}
+  /* 功能選單與疊加視窗（右上 X） */
+  .app-menu{top:calc(60px + env(safe-area-inset-top,0px));right:8px;left:auto;
+    width:min(620px,calc(100vw - 16px));padding:10px}
+  .app-menu-item{min-height:76px;padding:8px 4px 7px}
+  .ami-icon{width:37px;height:37px;border-radius:13px}
+  .ami-icon svg{width:23px;height:23px}
+  .app-menu-item b{font-size:15px}
+  .app-sheet-overlay{padding:0}
+  .app-sheet{width:100%;height:100dvh;border:none;border-radius:0}
+  .app-sheet-head{padding:7px 14px}
+  .app-sheet-head h2{font-size:19px}
+  .app-sheet-close{width:42px;height:42px}
+  .app-sheet-body{padding:12px 14px}
+  #explore-dialog{width:min(760px,calc(100vw - 20px));max-height:calc(100dvh - 16px)}
+  .modal{max-height:calc(100dvh - 20px)}
+  /* 戰鬥橫屏全屏：左競技場、右題目/招式（內部捲動） */
+  #pet-battle{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);
+    grid-template-rows:auto minmax(0,1fr);gap:8px 12px;overflow:hidden;
+    padding:8px 12px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  #pet-battle .battle-top{grid-column:1/-1;margin:0;flex-wrap:nowrap}
+  #pet-battle .battle-top h2{font-size:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  #pet-battle .stadium{min-height:0;height:100%;max-width:none;margin:0;border-radius:20px}
+  #pet-battle .panel{max-width:none;margin:0;overflow-y:auto;-webkit-overflow-scrolling:touch;
+    padding:12px 14px;border-radius:20px}
+  .question{font-size:20px;line-height:1.55}
+  .opt,.choice{min-height:52px;font-size:17px;padding:9px 12px}
+  .move-btn{min-height:54px;font-size:16.5px}
+  .hp-plates{width:62%}
+  .battle-log{font-size:13px}
+  .toast{bottom:calc(124px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .arrival-banner{top:20%}
+}
+/* 窄橫屏（小手機橫放）：HUD 再精簡，存檔浮層讓位給小地圖/北出口 */
+@media (orientation:landscape) and (max-height:600px) and (max-width:760px){
+  .hud .me{display:none}
+  .hud .pill[title="星星"]{display:none}
+  .save-bar{max-width:calc(100vw - 270px)}
+  .explore-hint{width:204px}
+}
