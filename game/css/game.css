@@ -1391,3 +1391,204 @@ main[hidden] *,main[hidden]{animation:none!important;transition:none!important}
   color:#fff;border:2px solid #fff;border-radius:999px;padding:5px 12px;font-weight:900;font-size:14px;
   letter-spacing:1px;white-space:nowrap;box-shadow:0 3px 0 rgba(160,50,20,.45),0 6px 14px rgba(255,82,82,.35)}
 @media (max-width:480px){.beta-badge{font-size:12.5px;padding:4px 9px}}
+
+/* ================= 手機可讀性修復（2026-12-20） =================
+   問題：手機深色模式下，淺色插畫底卡片（題目/工坊）配上白色文字看不見；
+   HUD 過高、地圖太小、出口標籤遮擋。修法：遊戲固定高對比淺色主題，
+   深色文字配淺底；手機地圖滿版、操作鈕放大固定拇指區。 */
+:root{color-scheme:light;--ink:#12283f;--ink-soft:#2f4f6d;--dim:#2f4f6d;
+  --panel:#ffffff;--panel2:#fff6df;--line:#bcd9ea;--bg:#bfeaff;--bg2:#eaf9ff}
+@media (prefers-color-scheme:dark){
+  :root{--ink:#12283f;--ink-soft:#2f4f6d;--dim:#2f4f6d;--panel:#ffffff;--panel2:#fff6df;
+    --line:#bcd9ea;--bg:#bfeaff;--bg2:#eaf9ff;
+    --shadow:0 10px 0 rgba(23,50,79,.10),0 18px 34px rgba(23,50,79,.14)}
+}
+body{color:#12283f}
+.game-root{color:#12283f;background:linear-gradient(180deg,rgba(232,249,255,.92),rgba(232,249,255,.96) 46%,rgba(214,243,255,.98)),var(--img-island) center top / cover no-repeat}
+.card-box,.panel,.map-box,.board-wrap,.event-panel,.explore-box,.workshop,.modal,.town-entry{
+  color:#12283f;background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(244,250,255,.97));
+  border-color:#bcd9ea}
+.hud,.tabbar{color:#12283f;background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(232,246,255,.96));border-color:#bcd9ea}
+.pill{color:#12283f;background:linear-gradient(180deg,#fffdf2,#ffedb8);border-color:#f0cf7a}
+.sub,.card-box p,.explore-hint,.modal p,.event-scene,.discovery-item .da,.review-item .ra,
+.subject-row .snum,.bag-empty,.bag-chip small,.team-slot small,.switch-btn small,
+.recipe-card small,.gym-loc,.town-entry-text small,.country-btn small{color:#2f4f6d}
+.question{color:#0d2136;text-shadow:none}
+.panel .q-count{color:#2f4f6d}
+.opt,.choice{color:#12283f;background:linear-gradient(180deg,#ffffff,#eef7ff);border-color:#9fc6de}
+.opt.dim{opacity:.78}
+.recipe-card,.gym-card,.place-card,.team-slot,.switch-btn,.bag-chip{color:#12283f;
+  background:linear-gradient(180deg,#ffffff,#fff6df);border-color:#e8d9ae}
+.ghost-btn,.grade-btn,.mode-pick button,.country-btn,.dex-filter-btn,.grade-pick,.dpad-btn{color:#12283f}
+button:disabled{opacity:1}
+.opt:disabled,.choice:disabled{opacity:1}
+.big-btn:disabled,.partner-btn:disabled,.mini-btn:disabled{filter:none;background:#d9e4ee;color:#33536e;
+  box-shadow:0 5px 0 #a9bfd2;cursor:not-allowed}
+rt{opacity:1;font-weight:800}
+.tabbar button{color:#2f4f6d}
+.tabbar button[aria-pressed="true"]{color:#fff}
+/* 戰鬥時不讓標題/說明把題目推下去，HUD 不壓住血量與題目 */
+#view-explore.in-pet-battle .section-title,#view-explore.in-pet-battle>.sub,
+#view-explore.in-pet-battle .workshop{display:none}
+#pet-battle,#pet-panel,.stadium{scroll-margin-top:120px}
+
+@media (max-width:680px){
+  .wrap{padding:8px 8px 8px}
+  /* HUD 精簡：兩列以內、不遮地圖 */
+  .hud{top:6px;gap:5px;padding:6px 7px;border-radius:22px;border-width:2.5px}
+  .hud .me{gap:6px}
+  .hud .me .face{width:36px;height:36px;border-radius:11px}
+  .hud .me b{font-size:13.5px}
+  .hud .me span{font-size:11px}
+  .beta-badge{font-size:12px;padding:4px 8px;letter-spacing:0}
+  .pill{padding:3px 8px;font-size:14px}
+  .pill svg{width:16px;height:16px}
+  .grade-hud-btn{padding:5px 9px;font-size:13px;min-height:38px}
+  .zy-btn{padding:5px 10px;font-size:13px;min-height:38px;border-width:2.5px}
+  .icon-btn{width:38px;height:38px;border-width:2.5px}
+  .section-title{font-size:21px;margin:12px 2px 4px}
+  .sub{font-size:13.5px;line-height:1.55;margin-bottom:10px}
+  .country-row{margin-bottom:8px}
+  .town-entry{padding:10px;margin-bottom:8px}
+  .explore-box{padding:6px;border-radius:18px;border-width:2.5px}
+  .explore-head{margin-bottom:6px;gap:6px}
+  /* 地圖滿版：寬貼齊螢幕、高佔大半螢幕 */
+  .explore-viewport{height:64dvh;min-height:430px;border-radius:16px;border-width:3px}
+  .minimap{left:6px;top:6px;width:94px;padding:4px;border-radius:13px}
+  .minimap-map svg,.mm-base,.mm-overlay{height:64px}
+  .minimap-place{font-size:11px;margin-top:2px;line-height:1.4}
+  /* 出口標籤縮小、避開小地圖 */
+  .edge-exit{font-size:11px;padding:5px 8px;min-height:32px;border-width:2.5px;max-width:52%}
+  .exit-north{top:6px;left:auto;right:6px;transform:none}
+  .exit-north:active{transform:scale(.96)}
+  .exit-south{bottom:6px;max-width:56%}
+  .exit-west{left:6px;max-width:33%}
+  .exit-east{right:6px;max-width:33%}
+  /* 操作區放大並固定在拇指區（底部探險/日誌分頁上方） */
+  .explore-controls{position:sticky;bottom:calc(70px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    z-index:35;background:rgba(255,255,255,.97);border:2.5px solid #bcd9ea;border-radius:20px;
+    padding:10px;margin-top:8px;gap:12px;box-shadow:0 12px 28px rgba(23,50,79,.25);flex-wrap:nowrap}
+  .dpad{grid-template-columns:repeat(3,60px);grid-template-rows:repeat(2,60px);gap:5px;flex:none}
+  .dpad-btn{font-size:24px;border-radius:17px;color:#12283f}
+  .explore-side{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
+  .explore-side .big-btn{width:100%;min-height:66px;font-size:21px;padding:12px 10px}
+  .explore-hint{font-size:12.5px;line-height:1.45;margin-top:6px}
+  .tabbar{bottom:calc(8px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  .tabbar button{min-height:52px;font-size:16px}
+  /* 戰鬥題目清楚好按 */
+  .stadium{min-height:350px;border-radius:20px}
+  .panel{padding:16px 14px;border-radius:20px}
+  .question{font-size:22px;line-height:1.6}
+  .opt,.choice{font-size:19px;min-height:66px;padding:13px 14px}
+  .move-btn{min-height:68px;font-size:18px}
+  .hp-plates{width:56%}
+  .battle-log{font-size:13.5px}
+  .recipe-grid{grid-template-columns:1fr 1fr;gap:9px}
+  .recipe-card{padding:10px}
+}
+@media (max-width:400px){
+  .dpad{grid-template-columns:repeat(3,54px);grid-template-rows:repeat(2,54px)}
+  .explore-viewport{height:60dvh;min-height:400px}
+  .hud .me span{display:none}
+}
+
+/* 手機修復 v2：操作區不遮地圖、停用按鈕對比、出口不溢出 */
+.big-btn:disabled,.partner-btn:disabled,.mini-btn:disabled{opacity:1;background:#c9d9e8;color:#1d3a52}
+.big-btn:disabled::after{display:none}
+@media (max-width:680px){
+  .explore-controls{position:static}
+  .explore-viewport{height:62dvh;min-height:430px}
+  .exit-north{max-width:46%;font-size:10.5px;overflow:hidden}
+  .hud .me{flex:none}
+  .hud .me b{font-size:13px}
+}
+
+/* 手機修復 v3：首屏更快看到地圖與操作、出口不重複、HUD 不透字 */
+.hud,.tabbar{background:#ffffff}
+@media (max-width:680px){
+  #view-explore>.sub{display:none}
+  .section-title{font-size:19px;margin:8px 2px 4px}
+  .country-row{gap:6px;margin-bottom:6px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px}
+  .country-btn{flex:none;padding:6px 10px;font-size:13px}
+  .country-btn small{font-size:10.5px}
+  .town-entry{padding:8px 10px}
+  .town-entry-text small{display:none}
+  .town-entry-text b{font-size:16px}
+  .town-entry-row{display:none}
+  .town-enter-btn{min-height:48px;font-size:16px;padding:10px 16px}
+  .explore-head{gap:5px}
+  .explore-head .pill{font-size:12.5px;padding:3px 8px}
+  .gym-nav-btn{font-size:12.5px;padding:6px 10px}
+  .explore-viewport{height:56dvh;min-height:400px}
+  .exit-gate-label{display:none}
+  .edge-exit{font-size:10.5px;padding:4px 7px;min-height:30px}
+  .exit-west,.exit-east{max-width:30%}
+  .exit-north{max-width:42%}
+  .tabbar button{min-height:48px}
+}
+
+/* 手機修復 v4：首屏可操作——分頁移上方不覆蓋地圖、HUD 一列、
+   地圖高度依首屏計算、方向/說話在首屏拇指區、出口標籤不換行 */
+@media (max-width:680px){
+  body{padding-bottom:24px}
+  .wrap{padding:6px 8px}
+  /* HUD 一列精簡 */
+  .hud{flex-wrap:nowrap;top:4px;padding:5px 7px;gap:5px;border-radius:18px}
+  .hud .me{display:none}
+  .hud .pill[title="星星"]{display:none}
+  .beta-badge{font-size:11.5px;padding:4px 7px}
+  .grade-hud-btn{font-size:12.5px;padding:5px 8px;min-height:36px}
+  .zy-btn{font-size:12.5px;padding:5px 9px;min-height:36px}
+  .icon-btn{width:36px;height:36px}
+  /* 分頁改上方靜態列，不覆蓋地圖/玩家 */
+  .tabbar{position:static;width:100%;max-width:100%;margin:6px 0 4px;padding:4px}
+  .tabbar button{min-height:42px;font-size:15px;padding:6px 0}
+  /* 地圖前內容精簡，讓地圖+操作進首屏 */
+  #view-explore .section-title{display:none}
+  .country-row{margin-bottom:4px}
+  .country-btn{padding:5px 9px;font-size:12.5px;min-height:40px}
+  .town-entry{display:none}
+  .explore-box{padding:5px}
+  .explore-head{flex-wrap:nowrap;overflow-x:auto;margin-bottom:5px;scrollbar-width:none}
+  .explore-head::-webkit-scrollbar{display:none}
+  .explore-head .pill,.gym-nav-btn{flex:none;font-size:12px}
+  /* 地圖高度 = 首屏扣掉 HUD/分頁/操作區，寬貼齊 */
+  .explore-viewport{height:calc(100dvh - 395px);min-height:300px}
+  .minimap{width:84px}
+  .minimap-map svg,.mm-base,.mm-overlay{height:56px}
+  .minimap-place{font-size:10.5px}
+  /* 出口標籤再縮小、單行、不遮小地圖 */
+  .edge-exit{font-size:10px;padding:3px 7px;min-height:26px;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis;max-width:40%}
+  .edge-exit rt{display:none}
+  .exit-west,.exit-east{max-width:34%}
+  .exit-north{max-width:44%}
+  .exit-south{max-width:48%}
+  /* 操作區首屏拇指區：方向鍵+說話並排，提示隱藏省高 */
+  .explore-controls{margin-top:6px;padding:8px;gap:10px}
+  .dpad{grid-template-columns:repeat(3,56px);grid-template-rows:repeat(2,56px)}
+  .explore-hint{display:none}
+  .explore-side .big-btn{min-height:64px}
+}
+@media (max-width:400px){
+  .explore-viewport{height:calc(100dvh - 385px);min-height:290px}
+  .dpad{grid-template-columns:repeat(3,52px);grid-template-rows:repeat(2,52px)}
+}
+
+/* 手機修復 v5：國家列/探險列不撐高、方向鍵完整進首屏、出口完整顯示 */
+@media (max-width:680px){
+  .country-row{height:42px;overflow:hidden;align-items:center}
+  .country-btn{max-height:42px;overflow:hidden}
+  .country-btn small{display:none}
+  .crumb{max-height:42px;overflow:hidden;padding:6px 10px;font-size:12.5px}
+  .explore-head{flex-wrap:wrap;overflow:visible}
+  #explore-pets-pill{display:none}
+  #explore-zone{flex:1 1 auto;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .gym-nav-btn{flex:none}
+  .explore-viewport{height:calc(100dvh - 445px);min-height:285px}
+  .edge-exit{font-size:9.5px}
+  .exit-west,.exit-east{max-width:39%}
+}
+@media (max-width:400px){
+  .explore-viewport{height:calc(100dvh - 435px);min-height:275px}
+}
