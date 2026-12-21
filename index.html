@@ -351,7 +351,7 @@ full:"探吉晚報：收盤、籌碼、法人分點、庫存、估值與產業�
 inventory:"庫存水位分類（供不應求／供過於求／分化）與 backlog、交期明細，標資料日期與頻率；無新數據沿用最新一期。",
 technical:"多方／空方型態篩選（底底高、箱型突破、低檔爆大量），不限 0050／0056，成交量門檻與樣本範圍見口徑表，誠實標示非全市場。",
 industry:"產業趨勢與未來市場展望、正在研發的新技術與最新學術論文，附原文連結注號。",
-news:"重大突發新聞由新到舊排列，最新在最上。",
+news:"重大突發新聞由新到舊排列，最新在最上；每則「原文連結」直接連到來源網站原文（新分頁開啟），整理版 PDF 僅作備份。",
 calendar:"提前一個月重要日子月曆：結算、四巫日、除息、成分調整、新股、法說與休市，表後附調整方式細節。",
 reports:"最新速報、探吉晚報、探吉晨報與完整版在站內以表格閱讀，不跳出本站；每篇頂部附「下載 PDF 備份」。歷史 PDF 與圖表包存檔列於頁面下方。"};
 function noteHtml(s){
@@ -379,7 +379,10 @@ var inner=g.extra.map(function(s){return tableHtml(s.rows,{direct:direct})}).joi
 notes.map(noteHtml).join("");
 extra+=noFold?inner:foldHtml(inner,"細部資料（同章子表 "+g.extra.length+" 張、說明 "+notes.length+" 段）");
 }
-if(g.main.sourceUrl)extra+="<p class='source-note'>來源"+fnLink(g.main.sourceUrl,g.heading)+"</p>";
+if(g.main.sources&&g.main.sources.length){extra+="<p class='source-note'>原文連結（來源網站）："+
+g.main.sources.map(function(x){return "<a href='"+esc(x.url)+"' target='_blank' rel='noopener'>"+esc(x.name)+"</a>"+fnLink(x.url,x.name)}).join("・")+
+(g.main.pdfUrl?"・<a href='"+esc(g.main.pdfUrl)+"' target='_blank' rel='noopener'>整理版 PDF（備份，非原文）</a>":"")+"</p>"}
+else if(g.main.sourceUrl)extra+="<p class='source-note'>來源"+fnLink(g.main.sourceUrl,g.heading)+"</p>";
 h+=sectionCard(g.heading,g.main.rows,extra,
 {noFold:noFold,direct:direct,count:/^(inventory|technical)$/.test(tab)});
 });

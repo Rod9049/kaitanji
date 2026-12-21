@@ -34,24 +34,40 @@ ssg = f"""<!-- SSG:START build.py 依 data/overview.json 預渲染首屏六張�
 <div class="hero-head"><h2><span class="tag">今日總覽重點</span></h2>
 <div class="share-row"><button type="button" class="btn primary" onclick="copyToday(this)">複製今日重點</button><a class="btn line" href="{line_url}" target="_blank" rel="noopener">LINE 分享</a></div></div>
 <p class="hero-meta">{ov['updatedAt']} 更新，行情為盤後／延遲資料</p>
+<p class="hero-meta">探吉財經每日整理台股財經新聞與理財資訊：加權指數、法人籌碼、景氣燈號、美股 ADR、庫存水位、技術分析與產業分析。</p>
 <ul>{bullets}</ul>
 </section>
 <!-- SSG:END -->"""
 html = (BASE / "index.html").read_text(encoding="utf-8")
+# 跑馬燈：重大國內外新聞焦點（news.json 新到舊前6則＋總覽頭條），點擊跳重大新聞分頁
+try:
+    _news = json.loads((BASE / "data/news.json").read_text(encoding="utf-8"))
+    _items = [s["heading"] for s in _news.get("sections", [])[:6]]
+except Exception:
+    _items = []
+_items += ["【" + h["title"] + "】" for h in ov.get("headlines", [])[:2]]
+import html as _html
+_track = "".join(f'<span class="ticker-item">{_html.escape(t)}</span>' for t in _items)
+_ticker = ('<div class="ticker" role="button" tabindex="0" aria-label="重大國內外新聞焦點，點擊查看重大新聞" '
+           'onclick="loadTab(\'news\')" onkeydown="if(event.key===\'Enter\')loadTab(\'news\')">'
+           f'<span class="ticker-label">重大焦點</span><div class="ticker-view"><div class="ticker-track" id="tickerTrack">{_track}{_track}</div></div></div>')
+html = re.sub(r'<div class="ticker".*?</div></div></div>', _ticker, html, count=1, flags=re.S)
 html = re.sub(r"<!-- SSG:START.*?<!-- SSG:END -->", ssg, html, flags=re.S)
-desc = (f"探吉財經每日整理：加權指數 {core[0]['date']} {core[0]['value']} 點（{core[0]['change']}），"
-        f"景氣燈號（{bc['month']}）{bc['score']} 分{bc['light']}。探吉晨報 07:30、探吉晚報 18:30 更新，"
+desc = (f"探吉財經（Kaitanji）是每日更新的財經理財新聞整理站：加權指數 {core[0]['date']} {core[0]['value']} 點（{core[0]['change']}），"
+        f"景氣燈號（{bc['month']}）{bc['score']} 分{bc['light']}。探吉晨報 07:30、探吉晚報 18:30 整理台股盤勢、法人籌碼與美股 ADR，"
         "資料標出處與日期，行情為盤後／延遲資料。")
 html = re.sub(r'<meta name="description" content="[^"]*">',
               f'<meta name="description" content="{desc}">', html)
 html = html.replace("https://kaitanji.com", DOMAIN)
 (BASE / "index.html").write_text(html, encoding="utf-8")
-pages = ["", "about.html", "privacy.html", "disclaimer.html"]
+pages = ["", "about.html", "privacy.html", "disclaimer.html"]  # 分頁錨點(#)不入 sitemap：Google 忽略 fragment，改靠頁尾內部連結
 today = date.today().isoformat()
 sitemap = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for p in pages:
-    sitemap.append(f"  <url><loc>{DOMAIN}/{p}</loc><lastmod>{today}</lastmod></url>")
+    freq = "hourly" if p == "" else "daily"
+    pri = "1.0" if p == "" else "0.5"
+    sitemap.append(f"  <url><loc>{DOMAIN}/{p}</loc><lastmod>{today}</lastmod><changefreq>{freq}</changefreq><priority>{pri}</priority></url>")
 sitemap.append("</urlset>")
 (BASE / "sitemap.xml").write_text("\n".join(sitemap) + "\n", encoding="utf-8")
 (BASE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n", encoding="utf-8")
