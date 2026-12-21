@@ -1,1 +1,3382 @@
-{"title": "站內報告", "updatedAt": "2026-12-21 13:07", "reports": [{"id": "flash-20261221-1307", "title": "重大突發速報（2026-12-21 13:07）", "time": "2026-12-21 13:07", "desc": "沙烏地領導聯軍證實胡塞攻擊吉贊工業港碼頭，損壞傷亡未公布；東西方輸油管泵站與吉達港宣稱未證實。", "pdf": "https://drive.google.com/file/d/1hNbsi3EeomhwJvV3rwK64dAEjY2OqP7y/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261221-1007", "title": "重大突發速報（2026-12-21 10:07）", "time": "2026-12-21 10:07", "desc": "UKMTO官方警告256-26／257-26證實荷姆茲海峽散貨船與油輪分別遭不明投射物擊中起火；油輪火勢已撲滅、無傷亡通報，散貨船船員狀況未公布，攻擊者未明。", "pdf": "https://drive.google.com/file/d/1VMzC7cRzpLjvyrlCjRsQ3Z_5B2CK3N8R/view?usp=drivesdk", "sourceTab": "news"}, {"id": "morning-20261221-0730", "title": "探吉晨報（2026-12-21 07:30）", "time": "2026-12-21 07:30", "desc": "美股連三漲、費半守萬點；台指期夜盤39,571點正價差1,133.62點，外資期現貨極度背離；日本央行升息至1.50%生效，今日0050／0056新成分適用。", "pdf": "https://drive.google.com/file/d/1axcfWo6IKVsmYN6mFtqiW59IMKIJQc_B/view?usp=drivesdk", "sourceTab": "morning"}, {"id": "flash-20261221-0107", "title": "重大突發速報（2026-12-21 01:07）", "time": "2026-12-21 01:07", "desc": "伊拉克官方證實巴斯拉兩艘油輪遭無人機擊中、無人傷亡；沙烏地領導聯軍證實吉達Khazeen天然氣設施遭無人機攻擊、損壞未公布；伊朗車輛爆炸2死、暗殺說法未獲官方證實。", "pdf": "https://drive.google.com/file/d/1FkD1x4B8i4u0bw_O-g7HBR4xxr1PMqNx/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261220-0107", "title": "重大突發速報（2026-12-20 01:07）", "time": "2026-12-20 01:07", "desc": "伊朗宣稱荷姆茲再增兩艘油輪爆炸起火、12/19累計四艘（未獨立證實）；胡塞宣稱攻擊吉贊三座電站（沙方未證實）；烏克蘭稱襲擊伊爾斯基煉油廠。", "pdf": "https://drive.google.com/file/d/11XWI7x_VChhAhtiuDxM3g0PdIvY84i8M/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261219-0607", "title": "重大突發速報（2026-12-19 06:07）", "time": "2026-12-19 06:07", "desc": "胡塞宣稱攻擊沙烏地能源設施，沙方僅證實吉贊配電站；伊朗宣稱荷姆茲油輪觸雷未獨立證實。", "pdf": "https://drive.google.com/file/d/1iUhnB-U8hbIPcPJgBp6-J_Q4waDo8KXO/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261219-0407", "title": "重大突發速報（2026-12-19 04:07）", "time": "2026-12-19 04:07", "desc": "羅馬尼亞黑海領海三艘商船遭無人機擊中。", "pdf": "https://drive.google.com/file/d/1RLRl-EvFYELtd0Wl-1oTBw48npilmZN2/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261218-2207", "title": "重大突發速報（2026-12-18 22:07）", "time": "2026-12-18 22:07", "desc": "北海道東方外海／千島群島規模7.2強震（後精算7.4），無海嘯災害疑慮。", "pdf": "https://drive.google.com/file/d/1NeKhmBusjQmGHTmmhoGwo_NSU2l7p3jE/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261218-1807", "title": "重大突發速報（2026-12-18 18:07）", "time": "2026-12-18 18:07", "desc": "荷姆茲反艦飛彈宣稱未獨立證實；克里米亞大橋攻擊獲俄方證實；印尼強震無海嘯威脅。", "pdf": "https://drive.google.com/file/d/1bc0TVGXRoo3apE6FjqKkcpyS5sjcpBcJ/view?usp=drivesdk", "sourceTab": "news"}, {"id": "flash-20261218-1207", "title": "重大突發速報（2026-12-18 12:07）", "time": "2026-12-18 12:07", "desc": "克里米亞大橋傳遭烏克蘭攻擊（當時未官方證實，18:07獲俄方證實）。", "pdf": "https://drive.google.com/file/d/11w_dkZDIu7AU3sII7iSfT6HYQwFchwJK/view?usp=drivesdk", "sourceTab": "news"}, {"id": "evening-20261218", "title": "探吉晚報（2026-12-18 18:30）", "time": "2026-12-18 18:30", "desc": "台股收盤與換股流量、台指期籌碼、法人分點、庫存與全球重點（輕量版）。", "pdf": "https://drive.google.com/file/d/1MfvSBtP-vqeqJRJpIck_scgvAO6MAB_9/view?usp=drivesdk", "sourceTab": "full"}, {"id": "morning-20261218", "title": "探吉晨報（2026-12-18 07:30）", "time": "2026-12-18 07:30", "desc": "美股12/17收盤與台股連動、美光財報、三央行決議、庫存與景氣重點。", "pdf": "https://drive.google.com/file/d/1xR1P8KcfyRSu8QOs_h6JVCFxu4pAyg9g/view?usp=drivesdk", "sourceTab": "morning"}, {"id": "flash-20261218-0307", "title": "重大突發速報（2026-12-18 03:07）", "time": "2026-12-18 03:07", "desc": "沙烏地攔截兩架朝利雅德胡塞無人機；路透稱伊朗24小時擊中至少八艘油輪創2月以來單日最高。站內表格閱讀，PDF為備份。", "pdf": "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk", "sections": [{"heading": "2026-12-18 03:07 國外：沙烏地攔截兩架朝利雅德地區胡塞無人機；路透稱伊朗24小時擊中至少八艘油輪創2月以來單日最高", "rows": [["事件", "時間（台灣時間）", "影響方向", "相關族群個股", "來源"], ["沙烏地聯軍攔截並摧毀兩架胡塞朝利雅德地區無人機，損壞傷亡未公布；路透稱伊朗24小時擊中至少八艘油輪、六艘載原油，為2月以來單日最高（彙總歸因，不重複計數）；伊朗擊落美軍無人機僅為宣稱、未獨立證實", "2026-12-18 00:38至00:44通報；路透2026-12-17 22:50公布", "中東衝突擴及首都地區，油價與航運保險風險溢價維持高檔", "航運、石化、航空", "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"]], "sourceUrl": "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"}, {"heading": "後續關注", "rows": [["事件", "時間（台灣時間）", "來源"], ["沙烏地攔截無人機：攔截地點、損壞傷亡、胡塞方面是否宣稱犯案、沙烏地是否回擊", "待公布", "速報出處注2"], ["八艘油輪彙總：各船名單與歸因證據、荷姆茲通行與轉運是否受阻、油價與保險費率反應（行情為延遲／盤後資料）", "2026-12-18 07:30探吉晨報彙整", "速報出處注5"], ["伊朗擊落無人機宣稱：美方回應與殘骸證據", "待公布", "速報出處注8"]]}]}, {"id": "evening-20261217", "title": "探吉晚報（2026-12-17 21:30）", "time": "2026-12-17 21:30", "desc": "台股12/17收盤38,267.23點、籌碼法人分點、庫存、估值與產業展望完整整理（29章）。", "pdf": "https://drive.google.com/file/d/11H-z_VEiZFuHnGbqffGMI5GyjGQnsOj1/view?usp=drivesdk", "sourceTab": "full"}, {"id": "morning-20261217", "title": "探吉晨報（2026-12-17 07:30）", "time": "2026-12-17 07:30", "desc": "美股12/16收盤與台股連動、全球重大財經、庫存與景氣重點。", "pdf": "https://drive.google.com/file/d/1dWxuAcgo-HhI92I2fAIujFYaCUNbWlnB/view?usp=drivesdk", "sourceTab": "morning"}, {"id": "full-20261216", "title": "台股與全球市場完整版（2026-12-16 21:30）", "time": "2026-12-16 21:30", "desc": "台股12/16收盤36,866.52點完整版產業報告，站內表格閱讀。", "pdf": "https://drive.google.com/file/d/1oXFud8PnqB8HpchuO3mNMtNxaeqa3BfQ/view?usp=drivesdk", "sections": [{"heading": "重點摘要", "rows": [["項目", "最新值", "變化/口徑", "日期", "來源"], ["加權指數", "36,866.52點", "+764.46點（+2.12%），盤中低34,847.88、高36,947.41，上市成交總計8,955.45億元", "2026-12-16收盤定版", "證交所，見第一章"], ["櫃買指數", "290.92點", "+10.15點（+3.62%）", "2026-12-16收盤", "櫃買，見第一章"], ["三大法人現貨（上市）", "買超46.13億元", "外資+0.56億、投信+11.82億、自營商+33.75億", "2026-12-16定案", "證交所，見法人章"], ["台指期法人", "外資淨空99,571口、投信淨多94,826口", "差4,745口極度對作；12月合約結算價36,834點，1月合約接手", "2026-12-16未平倉", "期交所，見台指期章"], ["散戶多空比推估", "小台+14.88%、微台+20.50%", "小台由昨-3.50%翻多、微台由+47.34%收斂", "2026-12-16", "期交所推算，見台指期章"], ["融資融券（上市）", "融資4,196.47億元、融券169,445張", "融資+16.01億、融券-34,175張（-16.78%）", "2026-12-16", "證交所，見融資章"], ["景氣燈號", "40分紅燈", "較9月41分減1分，連11個月紅燈；領先104.64、同時105.66", "2026-10資料，11/27發布", "國發會，見景氣章"], ["本益比/巴菲特指標", "本益比約17.82倍；巴菲特335.8%（上市市值/全體GDP非標準混合口徑推算）", "十年年底平均17.06倍、約第50百分位；上市櫃口徑約400~420%", "2026-12-16推算", "見估值章"], ["全球股市", "日經-0.28%、KOSPI+0.59%、恆生-0.77%", "美股12/15道瓊-1.62%、標普-1.30%、費半-0.52%；12/16盤前期貨反彈", "2026-12-16", "見全球章"], ["升息機率", "Fed 82.0%、ECB 95.0%、BOJ 96.8%、英國77.17%", "台灣無市場定價機率；口徑與採樣時間不同", "2026-12-15~16採樣", "見央行章"], ["商品運費", "SCFI 3,715.63點、BDI 3,223點、DDR5 52.50美元", "Brent 83.58、WTI 76.82美元（12/16盤中快照）", "見商品章日期", "見商品章"], ["庫存/backlog", "HBM售罄至2027~2029；NAND合約價2027Q1估跌0~5%", "DRAM交期18→15週降溫，兩極化", "最新一期", "見庫存章"], ["重大事件", "川習晶片與台灣段落僅中方紀要未經美方證實", "英國11月CPI年增3.6%低於預期3.7%；美國11月零售銷售21:30公布、實際值截稿未查得", "2026-12-16", "見新聞章"]]}, {"heading": "第1章、收盤、量能與漲跌家數", "rows": [["項目", "收盤", "漲跌", "成交值/量", "漲跌家數", "來源"], ["加權指數", "36,866.52 點", "+764.46（+2.12%）", "總計 8,955.45 億；一般股票 7,768.28 億、47.74 億股", "股票漲 715 家（漲停 30）、跌 281 家（跌停 0）、持平 79 家", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=MS&response=json）"], ["櫃買指數", "290.92 點", "+10.15（+3.62%）", "約 1,658～1,713 億（口徑不一，見摘要）", "上櫃漲跌家數官方彙總本次 API 失敗（HTTP 525），查無不補造", "櫃買中心（https://www.tpex.org.tw/openapi/v1/tpex_index）"], ["臺灣50指數", "34,365.90 點", "+634.62（+1.88%）", "—", "—", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["中型100指數", "28,386.19 點", "+959.12（+3.50%）", "中小型反彈強於權值", "—", "同上"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=MS&response=json"}, {"heading": "第2章、類股強弱極值（證交所類股指數，2026-12-16）", "rows": [["排名", "強勢類股", "漲跌%", "弱勢類股", "漲跌%", "來源"], ["1", "電子零組件", "+4.79%", "玻璃陶瓷", "-1.21%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["2", "電子通路", "+4.71%", "航運", "-1.00%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["3", "光電", "+4.55%", "食品", "-0.84%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["4", "電腦及週邊設備", "+4.51%", "貿易百貨", "-0.77%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["5", "電機機械", "+3.84%", "運動休閒", "-0.64%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["6", "塑膠", "+3.81%", "油電燃氣", "-0.61%", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}, {"heading": "第2章、類股強弱極值（證交所類股指數，2026-12-16）（表2）", "rows": [["項目", "漲跌%", "備註"], ["電子工業", "+2.49%", "半導體 +1.93%、通信網路 +2.15%、其他電子 +2.45%"], ["金融保險", "+0.30%", "明顯落後大盤，土洋在金融股正面對作（見七）"], ["未含電子", "+0.73%", "電子領軍、非電子跟漲有限"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}, {"heading": "第3章、權值股收盤（證交所每日收盤行情，2026-12-16）", "rows": [["代號名稱", "收盤（元）", "漲跌（元/%）", "成交量（張）", "成交值（億元）", "來源"], ["2330 台積電", "2,020.00", "+20.00 / +1.00%", "41,137", "821.6", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2317 鴻海", "212.00", "+6.00 / +2.91%", "51,137", "106.0", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2454 聯發科", "3,510.00", "+155.00 / +4.62%", "13,229", "448.5", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2308 台達電", "971.00", "+52.00 / +5.66%", "20,966", "194.3", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["3711 日月光投控", "492.00", "+9.50 / +1.97%", "27,294", "129.8", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2303 聯電", "82.60", "+2.90 / +3.64%", "98,730", "78.1", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2382 廣達", "264.00", "+5.50 / +2.13%", "13,838", "36.3", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2881 富邦金", "122.50", "+5.00 / +4.26%", "40,284", "48.0", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2882 國泰金", "90.80", "+0.20 / +0.22%", "39,374", "35.2", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2891 中信金", "54.60", "-0.70 / -1.27%", "192,581", "103.2", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2603 長榮", "243.50", "-3.50 / -1.42%", "15,621", "37.4", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2412 中華電", "173.50", "+1.00 / +0.58%", "20,746", "35.9", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["3008 大立光", "4,050.00", "+175.00 / +4.52%", "1,792", "70.1", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["6669 緯穎", "1,505.00", "+135.00 / +9.85%", "6,526", "94.2", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2345 智邦", "1,700.00", "+115.00 / +7.26%", "6,903", "111.8", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2887 台新新光金", "29.35", "+0.10 / +0.34%", "127,885", "36.8", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2883 凱基金", "26.90", "-0.05 / -0.19%", "126,055", "32.6", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2618 長榮航", "44.35", "+1.00 / +2.31%", "53,779", "23.7", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["2409 友達", "22.45", "+2.00 / +9.78%", "202,461", "42.8", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"], ["3481 群創", "31.60", "+2.55 / +8.78%", "133,128", "39.5", "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json"}, {"heading": "第4章、技術面篩選（Yahoo 日線程式篩選，樣本 70 檔權值/熱門股，非全市場）", "rows": [["型態", "代號名稱", "收盤", "今日漲跌%", "量比20日", "120日位置", "判讀"], ["底底高", "2412 中華電", "173.50", "+0.58%", "0.71", "98%", "三段低點 135.0<143.0<156.5"], ["底底高", "2618 長榮航", "44.35", "+2.31%", "1.21", "50%", "三段低點 39.2<41.2<42.0"], ["底底高", "2610 華航", "21.50", "+0.00%", "0.86", "34%", "三段低點 19.9<20.0<20.3"], ["底底高", "1216 統一", "77.40", "-1.28%", "0.81", "47%", "三段低點 72.5<72.6<74.2"], ["底底高", "3045 台灣大", "129.50", "-1.15%", "1.17", "77%", "三段低點 107.5<118.0<120.5"], ["底底高", "9933 中鼎", "53.00", "+2.51%", "0.47", "63%", "三段低點 35.6<40.3<41.9"], ["箱型突破", "2412 中華電", "173.50", "+0.58%", "0.71", "98%", "前20日區間 9.8%，突破前高 173.0；同時底底高"], ["低檔爆大量", "6753 龍德造船", "118.00", "+3.51%", "4.81", "29%", "收紅"], ["低檔爆大量", "8033 雷虎", "124.50", "-2.35%", "10.79", "12%", "爆量收黑，賣壓未止，慎防假訊號"], ["低檔爆大量", "2630 亞航", "30.65", "-4.81%", "13.62", "15%", "爆量收黑，賣壓未止，慎防假訊號"]], "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/2330.TW?range=6mo&interval=1d"}, {"heading": "第5章、台指期籌碼（結算日，2026-12-16）", "rows": [["身份別", "多方未平倉", "空方未平倉", "淨額", "較 12/15 變化", "當日交易淨額", "來源"], ["外資", "6,211 口", "105,782 口", "-99,571 口", "-6,142 口（多單 -7,346、空單 -1,204）", "-8,472 口（多 79,785/空 88,257）", "期交所（https://www.taifex.com.tw/cht/3/futContractsDate）"], ["投信", "98,642 口", "3,816 口", "+94,826 口", "+2,561 口", "+2,561 口（多 4,389/空 1,828）", "同上"], ["自營商", "3,123 口", "3,003 口", "+120 口", "-255 口", "-251 口（多 10,923/空 11,174）", "同上"], ["合計", "107,976 口", "112,601 口", "-4,625 口", "-3,836 口（昨 -789 口）", "-6,162 口", "程式驗算"]], "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"}, {"heading": "第5章、台指期籌碼（結算日，2026-12-16）（表2）", "rows": [["契約", "全市場未平倉（推算）", "三大法人淨額", "散戶淨額（推估）", "散戶多空比", "較 12/15", "來源"], ["小台 MTX", "約 27,984 口", "-4,164 口（外資 +141、自營商 -4,248、投信約 -57 推算）", "+4,164 口", "+14.88%", "昨 -3.50%（淨 -1,124 口），翻多 +18.38pp", "期交所推算（https://purplekiller.histock.tw/futchip）；群益期貨（https://www.capitalfutures.com.tw/zh-tw/financial/globalarticle?contentid=c26121600793&category=all）"], ["微台 TMF", "約 86,537 口", "-17,740 口（外資 +2,962、自營商 -20,702、投信 0 推算）", "+17,740 口", "+20.50%", "昨 +47.34%（淨 +47,781 口），收斂 -26.84pp", "同上"], ["合計換算", "小台/4、微台/20", "—", "約 +1,928 口大台等值", "—", "散戶由昨約 +2,108 口微降，但結構由微台轉小台追多", "程式驗算"]], "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"}, {"heading": "第5章、台指期籌碼（結算日，2026-12-16）（表3）", "rows": [["項目", "最新值", "變化", "日期/口徑", "來源"], ["股票期貨三大法人彙總", "查無 2026-12-16 彙總數字（期交所下載介面回「查無資料」，公開整理未刊）", "昨 12/15：外資淨空 261,394 口、投信淨多 5,691 口、自營商淨多 8,166 口，僅供對照、非今日值", "2026-12-16 查無", "期交所（https://www.taifex.com.tw/cht/3/futContractsDate）"], ["台積電期貨（1 月）夜盤", "2,031 元", "-2 元（vs 開盤參考價）", "2026-12-16 17:57 夜盤盤中", "工商時報期貨夜盤（https://www.ctee.com.tw/news/20261216701910-430202）"]], "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"}, {"heading": "第6章、三大法人現貨總額", "rows": [["法人別", "買進（億元）", "賣出（億元）", "買賣超（億元）", "昨 12/15 定案", "來源"], ["外資及陸資（不含外資自營）", "3,594.28", "3,593.73", "+0.56", "-89.77", "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"], ["投信", "367.47", "355.65", "+11.82", "-198.70", "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"], ["自營商（自行買賣）", "130.85", "137.97", "-7.12", "+7.19", "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"], ["自營商（避險）", "66.47", "25.61", "+40.86", "-1.86", "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"], ["自營商合計", "—", "—", "+33.75", "+5.33", "驗算"], ["三大法人合計（上市）", "4,159.08", "4,112.95", "+46.13", "-283.14", "證交所"], ["上櫃三大法人", "—", "—", "約 +70.1（外資約 +34.9、投信約 +5.7、自營商約 +29.6，定案整理口徑）", "—", "CubeLV 定案整理（https://cubelv.com/share/6728908af06fb16281298399/12-16-%E4%B8%89-%E5%8A%A0%E6%AC%8A%E6%BC%B2-2-12-%E4%B8%8A%E5%B8%82%E6%3%95%E4%BA%BA%E8%B2%B7%E8%B6%85-46-1-%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%8A%95%E4%BF%A1%E5%B0%8D%E4%BD%9C）；股數口徑見下"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json"}, {"heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）", "rows": [["代號名稱", "連買天數", "期間累計（張）", "今日買超（張）", "收盤（元）", "來源"], ["6579 研揚", "12 日", "+518", "+85", "—", "T86"], ["2368 金像電", "11 日", "+21,569", "+1,244", "—", "T86"], ["8046 南電", "11 日", "+20,447", "+1,013", "—", "T86"], ["2540 愛山林", "11 日", "+1,149", "+75", "—", "T86"], ["1522 堤維西", "11 日", "+957", "+37", "—", "T86"], ["1256 鮮活果汁-KY", "11 日", "+67", "+3", "—", "T86"], ["1526 日馳", "10 日", "+206", "+12", "—", "T86"], ["6698 旭暉應材", "10 日", "+182", "+31", "—", "T86"], ["6531 愛普*", "8 日", "+6,967", "+1,454", "—", "T86"], ["6805 富世達", "8 日", "+2,954", "+669", "—", "T86"], ["2023 燁輝", "8 日", "+1,927", "+47", "—", "T86"], ["2912 統一超", "8 日", "+1,881", "+272", "—", "T86"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"}, {"heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表2）", "rows": [["代號名稱", "連買天數", "期間累計（張）", "今日買超（張）", "收盤（元）", "來源"], ["3661 世芯-KY", "13 日", "+1,605", "+48", "—", "T86"], ["8112 至上", "12 日", "+7,702", "+996", "—", "T86"], ["2883 凱基金", "11 日", "+98,945", "+40,020", "26.90", "T86"], ["2395 研華", "11 日", "+5,356", "+542", "—", "T86"], ["2474 可成", "11 日", "+3,875", "+341", "—", "T86"], ["2603 長榮", "10 日", "+14,563", "+4,947", "243.50", "T86"], ["2049 上銀", "10 日", "+1,574", "+47", "—", "T86"], ["6446 藥華藥", "9 日", "+1,102", "+90", "—", "T86"], ["2887 台新新光金", "8 日", "+122,607", "+41,385", "29.35", "T86"], ["6285 啟碁", "8 日", "+12,510", "+2,792", "—", "T86"], ["2412 中華電", "8 日", "+8,799", "+3,666", "173.50", "T86"], ["6526 達發", "8 日", "+1,044", "+56", "—", "T86"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"}, {"heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表3）", "rows": [["法人", "買超前 5", "賣超前 5", "來源"], ["外資", "2409 友達 +33,379；2891 中信金 +28,269；2618 長榮航 +22,901；3481 群創 +19,993；2303 聯電 +17,684", "2887 台新新光金 -33,485；2883 凱基金 -32,188；2890 永豐金 -26,191；3702 大聯大 -13,972；2603 長榮 -7,961", "T86"], ["投信", "2887 台新新光金 +41,385；2883 凱基金 +40,020；3702 大聯大 +15,482；2610 華航 +8,024；2890 永豐金 +8,008", "2891 中信金 -47,762；2618 長榮航 -20,066；1402 遠東新 -12,764；6505 台塑化 -11,732；2845 遠東銀 -10,232", "T86"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"}, {"heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表4）", "rows": [["代號名稱", "外資（張）", "投信（張）", "合計（張）", "判讀", "來源"], ["2887 台新新光金", "-33,485", "+41,385", "+7,900", "投信接外資賣壓", "T86"], ["2883 凱基金", "-32,188", "+40,020", "+7,832", "投信接外資賣壓", "T86"], ["2891 中信金", "+28,269", "-47,762", "-19,494", "外資接投信賣壓", "T86"], ["2618 長榮航", "+22,901", "-20,066", "+2,835", "外資接投信賣壓", "T86"], ["3702 大聯大", "-13,972", "+15,482", "+1,510", "投信接外資賣壓", "T86"], ["1402 遠東新", "+11,257", "-12,764", "-1,507", "外資接投信賣壓", "T86"], ["6505 台塑化", "+10,060", "-11,732", "-1,672", "外資接投信賣壓", "T86"], ["2890 永豐金", "-26,191", "+8,008", "-18,183", "投信接外資賣壓", "T86"], ["3231 緯創", "+8,639", "-7,834", "+805", "外資接投信賣壓", "T86"], ["3036 文曄", "-7,826", "+7,221", "-605", "投信接外資賣壓", "T86"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"}, {"heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表5）", "rows": [["代號名稱", "外資（張）", "投信（張）", "合計（張）", "來源"], ["2409 友達", "+33,379", "+1", "+33,380", "T86"], ["3481 群創", "+19,993", "+29", "+20,022", "T86"], ["2317 鴻海", "+12,154", "+260", "+12,414", "T86"], ["1802 台玻", "+4,797", "+2,883", "+7,680", "T86"], ["2353 宏碁", "+2,508", "+2,608", "+5,117", "T86"], ["2337 旺宏", "+4,364", "+457", "+4,821", "T86"], ["2344 華邦電", "+3,102", "+101", "+3,203", "T86"], ["2812 台中銀", "+3,105", "+35", "+3,140", "T86"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"}, {"heading": "第8章、融資融券與借券", "rows": [["項目", "今日餘額", "前日餘額", "增減", "增減%", "日期", "來源"], ["上市融資（張）", "8,496,831", "8,462,188", "+34,643", "+0.41%", "2026-12-16", "證交所 MI_MARGN（https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json）"], ["上市融資金額", "4,196.47 億元", "4,180.46 億元", "+16.01 億元", "+0.38%", "2026-12-16", "同上"], ["上市融券（張）", "169,445", "203,620", "-34,175", "-16.78%", "2026-12-16", "同上"], ["上櫃融資（張）", "1,880,820", "1,887,851（推算）", "-7,031", "-0.37%", "2026-12-16", "CubeLV 定案整理（https://cubelv.com/share/6728908af06fb16281298399/12-16-%E4%B8%89-%E5%8A%A0%E6%AC%8A%E6%BC%B2-2-12-%E4%B8%8A%E5%B8%82%E6%3%95%E4%BA%BA%E8%B2%B7%E8%B6%85-46-1-%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%8A%95%E4%BF%A1%E5%B0%8D%E4%BD%9C）；櫃買中心（https://www.tpex.org.tw/openapi/v1/tpex_index）"], ["上櫃融資金額", "1,279.10 億元", "1,285.91 億元", "-6.81 億元", "-0.53%", "2026-12-16", "整理（https://purplekiller.histock.tw/futchip）（櫃買中心資料）"], ["上櫃融券（張）", "23,366", "25,132", "-1,766", "-7.03%", "2026-12-16", "同上"], ["整體借券餘額", "33,869,166 張（市值 29,775.42 億元）", "33,736,999 張", "+132,167 張", "+0.39%", "2026-12-15（最新一期，12/16 尚未公布）", "玉山證券轉證交所借券表（https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b9CA65588-7155-4A0A-94FE-3611D942EFD3%7d）"], ["借券賣出餘額", "查無 12/15、12/16 全市場彙總", "12/14 為 17,659,613 張（昨日報告口徑）", "—", "—", "查無不補造", "—"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json"}, {"heading": "第9章、業績三率三升、低本益比高殖利率、主力分點/千張大戶/0050 與 0056 分點", "rows": [["代號名稱", "殖利率", "本益比", "股價淨值比", "12/16 收盤"], ["2442 新美齊", "25.37%", "2.31", "0.54", "10.80"], ["5519 隆大", "21.84%", "12.00", "0.70", "17.40"], ["5225 東科-KY", "20.42%", "11.28", "0.86", "35.30"], ["2528 皇普", "17.70%", "8.87", "0.92", "16.95"], ["1432 大魯閣", "15.33%", "2.68", "1.08", "13.05"], ["6165 浪凡", "15.15%", "8.05", "1.76", "33.00"], ["4137 麗豐-KY", "13.91%", "9.52", "1.13", "71.90"], ["5706 鳳凰", "11.85%", "10.32", "1.76", "38.30"], ["2536 宏普", "11.27%", "3.99", "0.45", "17.75"], ["2614 東森", "11.27%", "6.78", "0.77", "10.65"], ["9946 三發地產", "11.17%", "2.61", "0.56", "12.35"], ["4915 致伸", "10.89%", "9.85", "0.95", "41.95"], ["2348 海悅", "10.70%", "9.26", "1.21", "51.40"], ["2542 興富發", "10.58%", "7.59", "1.53", "37.80"], ["2539 櫻花建", "10.35%", "8.84", "1.94", "27.05"], ["2731 雄獅", "10.32%", "8.54", "2.44", "124.00"], ["2496 卓越", "10.24%", "8.57", "1.11", "48.85"], ["4763 材料*-KY", "10.20%", "9.93", "1.49", "29.90"], ["9938 百和", "10.17%", "10.89", "0.66", "29.50"]], "sourceUrl": "https://purplekiller.histock.tw/revenue/quarter"}, {"heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）", "rows": [["指標", "數值", "日期/口徑", "來源"], ["加權指數", "36,866.52 點（+2.12%）", "2026-12-16 收盤", "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["大盤近四季本益比", "17.79 倍（12/11）；按指數比例換算 12/16 約 17.82 倍（推算，獲利分母不變假設）", "上市總市值÷近四季稅後淨利", "efrontrade 12/13（引 Goodinfo）（https://efrontrade.com/2026/12/taiex-2065-point-drop-2027-forward-pe.html）"], ["2026 預估本益比", "約 17.81 倍（36,866.52÷2,070 點獲利假設）", "假設值，非官方", "同上"], ["2027 預估本益比", "約 13.91 倍（36,866.52÷2,650 點，需獲利年增 28.02%）；野村口徑 11/30 為 14.2 倍（EPS 預估 2,905.7 元，不同分母）", "假設值，兩來源分母不同不可混算", "同上；Gate 轉野村投信（https://www.gate.com:443/zh-tw-us/news/detail/taiwan-stock-index-signals-potential-bottom-with-142x-forward-pe-ratio-on-17957712）"], ["機構口徑對照", "大都會投信稱回檔後本益比約 13 倍、低於均值 16 倍（12/15，預估口徑未揭露分母）", "與近四季 17.8 倍口徑不同，並列不取平均", "經濟日報 12/15（https://money.udn.com/money/story/5607/9941779）"], ["個股中位數（證交所 BWIBBU 12/16 自行計算）", "本益比中位數 14.48 倍（872 檔有效）、殖利率中位數 3.09%、股價淨值比中位數 1.34 倍", "上市個股截面中位數，非市值加權大盤值", "證交所 BWIBBU 12/16（https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261216&selectType=ALL&response=json）"], ["台積電 2330", "收 2,020 元、本益比 20.56 倍、殖利率 1.09%、股價淨值比 7.49 倍", "12/16 BWIBBU", "同上"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}, {"heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）（表2）", "rows": [["年份", "2016", "2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025"], ["年底本益比（倍）", "15.27", "15.08", "13.90", "19.52", "19.55", "13.76", "11.69", "20.63", "19.21", "21.98"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}, {"heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）（表3）", "rows": [["項目", "數值", "口徑/日期", "來源"], ["上市公司總市值", "120 兆 7,040.14 億元（12/11，指數 36,814.39）；按指數比例推算 12/16 約 120.87 兆元", "僅上市、不含上櫃；推算值標明", "中央社引證交所 12/11（https://www.cna.com.tw/news/afe/202612110262.aspx）"], ["上市市值對照點", "11/27 128.80 兆元、12/04 134.26 兆元", "證交所週統計", "中央社 12/04（https://www.cna.com.tw/news/afe/202612040215.aspx）"], ["GDP 分母（2026 預測）", "1 兆 869 億美元（主計總處 11/27 預測，成長 13.28%）；以 12/15 USD/TWD 33.118 換算約 36.00 兆元", "全年預測值，非已實現；匯率換算為本素材推算", "東森財經引主計總處（https://fnc.ebc.net.tw/fncnews/headline/223791）"], ["巴菲特指標（上市/2026 預測 GDP）", "約 335.8%（120.87÷36.00，推算）", "分子僅上市、分母為全體預測GDP，屬非標準混合口徑，完整上市櫃口徑約400~420%對照", "本素材計算，輸入如上"], ["巴菲特指標（上市櫃口徑對照）", "2026-05 初逼近 500%（歷史高）、12 月初約 400~420%（作者粗估，上市櫃約 143 兆元÷GDP 34~35 兆元）", "與上市-only 口徑不同，不可混算", "Vocus 巴菲特指標整理 12/12（https://vocus.cc/article/6b139ef7fd89780001305bfc）"], ["美國對照", "約 225%（2026Q3，Statista 口徑）；262%（2026-06 底，Fed Z.1 非金融企業市值/GDP）；295%（同日上市公司市值口徑）", "三口徑並列", "同上 Vocus；巴菲特指標說明（Fed Z.1）（https://buffettonlineschool.com.tw/buffett-indicator/）"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}, {"heading": "第11章、各產品庫存水位與 backlog 專欄", "rows": [["產品", "庫存水位", "上升/下降與幅度", "backlog/RPO/book-to-bill", "交期", "判讀", "資料日期/頻率", "來源"], ["DRAM", "三星/SK hynix 記憶體庫存 Q3 估 <10 天；PC 通路部分 >6 個月、手機通路約 2 個月（12/16 韓媒引業界）；Micron 存貨 103.72 億美元/129 天", "DDR5 16Gb 現貨 12/16 約 52.50~53.33 美元，近一週約 -6.5%、四週 -10.9%；DDR4 8Gb 現貨 39.80~40.143 美元，10 月底高點以來約 -14.3~15.4%、週均連 9 週跌；11 月 DDR4 8Gb 合約價 28 美元月增僅 +1.8%", "SK hynix LTA 鎖 2027-28 產能逾 50%、DRAM/HBM 需求至 2029 售罄；Micron RPO 約 1,340 億美元（全產品）", "18 週（11 月底）→15 週（12/14），平衡約 8 週", "上游原廠緊、下游通路去庫存；現貨跌與交期縮短互相驗證，邊際降溫", "現貨 12/15~12/16 日頻；TrendForce 週報 12/16；財報季頻", "TrendForce DRAM 週報 12/16（https://www.trendforce.com/research/download/RP261216WI）；韓媒 12/16（https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650061.html）；現貨彙整（https://iandeeptech.com/en/micron-stock-outlook-hbm-vs-conventional-dram-lta/）"], ["NAND", "通路/模組廠庫存過高拋售；SanDisk 存貨約 30.2 億美元；原廠因 eSSD 需求庫存低", "512Gb TLC 現貨 10.069 美元（12/07 採樣，單週 -20.46%、兩週約 -27%）；128Gb MLC 11 月合約價 28.2 美元月跌 8%，23 個月來首跌；TrendForce 估 2027Q1 合約價季跌 0~5%", "SanDisk RPO 889 億美元、長約涵蓋 FY27 約 50% bits；Kioxia CY2027 售罄；主要廠約半數 2027 產能已長約分配", "eSSD 16 週→12 週（12/07），預期 2027Q1 回 8 週", "消費去庫存、企業長約撐；價格壓力大於 DRAM", "現貨週頻 12/07、12/09 發布；展望 12/16", "TrendForce NAND 現貨 12/09（https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs）；韓媒 12/16 NAND 展望（https://www.joongangenews.com/news/articleView.html?idxno=571540）"], ["HBM", "單獨庫存天數未揭露（查無）", "查無統一序列；2027 混合價估由 1.67 美元/Gb 升至 3.70 美元/Gb（+122%，TrendForce 中點，次級彙整）", "SK hynix 至 2029 售罄；三星 2027 售罄；Micron CY2027 絕大部分已協議", "無統一週數，以售罄期間表達", "最緊缺，與通用 DRAM 分化", "2026Q3 季頻；價格展望 12/16 彙整", "TrendForce/法說彙整（https://insights.trendforce.com/p/weekly-radar-014）；HBM 價格彙整（https://iandeeptech.com/en/micron-stock-outlook-hbm-vs-conventional-dram-lta/）"], ["GPU/AI 伺服器", "NVIDIA 存貨 397.24 億美元（10/25）", "季增約 25.8%（新平台備貨）", "Dell AI backlog 1,323 億美元季增 39.3%、book-to-bill 約 2.74 倍（推算）；NVIDIA 供應承諾 3,900 億美元", "GPU 30~40 週（12/07）", "訂單強、交期邊際縮短；留意輝達暫停中國合規晶片出貨（12/15 路透）對中國 CSP 庫存的影響，TrendForce 12/16 指中國 CSP 伺服器記憶體庫存堆積", "季頻；交期週頻", "TrendForce B300 交期（https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens/）；TrendForce 12/16（https://www.trendforce.com/research/download/RP261216WI）"], ["PCB/CCL", "台光電 2383 Q3 存貨天數 64.3 天（推算）", "較 Q2 68.1 天減 3.8 天", "北美 PCB book-to-bill 3 個月 1.60、1 個月 1.54；1~10 月訂單年增 70.8%", "高層板 16~20 週以上", "庫存降+訂單升=缺貨漲價訊號", "2026-10 月頻", "IPC 北美 PCB（https://www.electronics.org/news-release/north-american-pcb-industry-posts-strong-year-over-year-growth-october）"], ["面板", "NB 品牌庫存過高、部分需至少兩季去化；週數未揭露", "Q4 採購季減：TV 7~8%、MNT 約 9.6%、NB 約 25% 以上", "未揭露，採購大減顯示訂單弱", "未揭露", "去庫存，NB 最弱", "2026-12-07", "TrendForce 面板 12/07（https://www.trendforce.com/news/2026/12/07/insights-early-december-panel-prices-tv-mnt-nb-prices-hold-steady-nb-demand-may-remain-weak-into-early-2027）"], ["鋼鐵", "中國 21 城五大鋼材社會庫存 779 萬噸（12/10）", "較 11/30 減 2.6%、連 6 旬降", "一般鋼材未揭露", "未查得", "減產支撐去庫存、需求弱", "12/10 旬頻", "SteelOrbis（https://www.steelorbis.com/steel-news/latest-news/stocks-of-main-finished-steel-products-in-china-down-26-in-early-december-1497572.htm）"], ["石化", "PVC 華東+華南社會庫存 81.13 萬噸（12/03）；EG 歷史低位", "PVC 月減 3.16%、年減 23.39%", "未揭露", "未揭露；PVC 開工率 60.17%", "低庫存+弱採購", "12/03~12/10 週頻", "同上鋼鐵/石化彙整（昨日底稿 [17]）"], ["銅", "三所合計 1,128,484 噸（COMEX 占 67%、SHFE 僅 40,060 噸）", "合計年增約 71%；SHFE 週增 33.52%", "ICSG 估 2026 盈餘 10.4 萬噸、2027 盈餘 36.8 萬噸", "未揭露", "總量高但區域緊（上海不足 1 天消費）", "LME 日頻至 12/15", "ING/LME 彙整（https://think.ing.com/articles/hold-commodities-outlook-2027-aluminium-supply-pressures-to-ease-in-2027）"], ["鋁", "LME 209,425 噸約全球 1 天需求；中國社會庫存 44.5 萬噸", "LME 近 30 天 -7.6%、較年初 -59%", "ING 估 2026 短缺約 100 萬噸、2027 盈餘約 60 萬噸", "現金升水 218 美元/噸", "實物最緊", "12/07~12/11", "ING 鋁展望（https://think.ing.com/articles/hold-commodities-outlook-2027-aluminium-supply-pressures-to-ease-in-2027）"], ["原油", "美國商業原油 424.6 百萬桶（低於 5 年均值 0.8%）；SPR 267.1 百萬桶", "美國週增 2.4 百萬桶連 5 增；IEA 11 月全球庫存減 38 百萬桶", "IEA 估 2026Q4~2027 轉盈餘", "不適用", "美國偏寬、全球緩衝薄；12/16 EIA 週報於台北深夜公布、本素材截稿前未取得，不補造", "EIA 週頻至 12/04；IEA 月頻", "IEA 12 月油市報告（https://www.iea.org/reports/oil-market-report-december-2026）"], ["天然氣", "美國工作氣 3,811 Bcf（高於 5 年均值 4.7%）；歐盟儲氣 57.5% 滿", "美國週減 23 Bcf；歐盟較 5 年均值低 19.6pp", "查無", "歐盟約 122 天 cover", "美寬歐緊", "EIA 週頻；GIE 日頻 12/13", "同上 IEA/EIA 彙整（昨日底稿 [19]）"], ["貨櫃運輸", "閒置運力約 28.7 萬 TEU 占船隊 0.8%；延誤綁住逾 8%", "準班率 46.6% 月減 3.7pp", "在手訂單 17.21 百萬 TEU=船隊 50.0%", "晚到平均 6.34 天", "短期緊、長期供給過剩風險；SCFI 12/11 3,715.63 點週漲 3.03% 與短期緊一致", "2026-12-08/10 月；SCFI 週頻 12/11", "SCFI 工商時報（https://www.ctee.com.tw/news/20261211701608-430503）；貨櫃 orderbook 見昨日底稿 [20]"], ["汽車", "美國新車庫存 298 萬輛、92 天（2026 最高）", "月增 2.1%、天數 89→92 天", "統一 RPO 查無；Tesla 庫存 11 天", "高價車 112 天最重", "整體供過於求、日系緊", "11 月月頻", "Cox Automotive（https://www.coxautoinc.com/insights/november-2026-new-vehicle-inventory/）"], ["消費電子", "Apple 存貨 145.4 億美元（零組件 104.5 億）；手機晶片庫存 153 天；PC 通路記憶體部分 >6 個月（12/16）", "Apple 存貨年增 154%、零組件年增 392%", "Apple 採購承諾 897 億美元；Arrow book-to-bill 遠高於 1、backlog 至 2027 年中", "MCU 部分 40~52 週", "預防性囤料、去庫存壓力在手機/PC", "Q3 季頻；通路 12/16", "韓媒 12/16 通路庫存（https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650061.html）；Apple 10-K 見昨日底稿 [20]"]], "sourceUrl": "https://www.trendforce.com/research/download/RP261216WI"}, {"heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）", "rows": [["項目", "2026-10", "2026-09", "變化", "燈號/判讀", "來源"], ["綜合判斷分數", "40 分", "41 分", "-1 分", "紅燈（38~45 分），自 2025-12 連 11 紅、史上最長", "東森財經 11/27（https://fnc.ebc.net.tw/fncnews/headline/223789）；鉅亨網（https://news.cnyes.com/news/id/6673800）"], ["領先指標（不含趨勢）", "104.64", "約 104.16（發布日序列值）", "+0.46%", "續升；建築開工、外銷訂單、員工淨進入率、股價上升，實質半導體設備進口等 3 項下滑", "同上"], ["同時指標（不含趨勢）", "105.66", "約 105.26", "+0.38%", "續升；實質海關出口、工業生產、加班工時帶動", "同上"], ["落後指標", "105.89", "105.07", "+0.82 點", "發布日序列（次級整理，源自國發會）", "Plutus 總經指標（國發會整理）（https://plutus-ui.pages.dev/macro/）"]], "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"}, {"heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）（表2）", "rows": [["構成項目", "10 月年增率/水準", "9 月", "燈號變化"], ["製造業營業氣候測驗點", "98.94 點", "101.79 點（上修值）", "黃紅→綠（-1 分，唯一減分項）"], ["機械及電機設備進口值年增率", "+114.8%", "+82.2%", "不變（紅燈區）"], ["工業生產指數年增率", "+30.5%", "+20.0%", "不變"], ["製造業銷售量指數年增率", "+22.4%", "+15.1%", "不變"], ["海關出口值年增率", "+67.9%", "+67.6%", "紅燈"], ["股價指數年增率", "+74.1%", "+86.0%", "紅燈（收斂）"], ["批發零售餐飲營業額年增率", "+36.1%", "+36.9%", "紅燈"], ["工業及服務業加班工時年增率", "+5.3%", "+5.8%", "黃紅燈"], ["貨幣總計數 M1B 年增率", "+7.0%", "+7.2%", "綠燈"]], "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"}, {"heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）（表3）", "rows": [["國家/地區", "製造業 PMI", "前月", "服務業 PMI", "前月", "判讀", "來源"], ["美國（ISM）", "55.4", "55.5", "55.8", "54.5", "雙擴張；服務新訂單 61.9 為 2021-12 以來最高，製造價格指數 70.2 仍高", "ISM 服務業 PR Newswire 12/03（https://tools.prnewswire.com:443/en-us/live/7802/release/20261203LA09630?filter=7802）"], ["中國（官方）", "49.4", "49.3", "非製造業 49.7（服務業分項 49.7）", "49.7（50.0）", "連 2 月收縮；高技術製造業 50.9 連 22 月擴張", "國家統計局 11/30（https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html）；中央社（https://www.cna.com.tw/news/acn/202611300024.aspx）"], ["日本（S&P Global 終值）", "53.6", "53.3", "50.9", "51.7", "製造強（半導體/電子）、服務放緩；綜合 51.7", "Reuters 服務業終值（https://www.reuters.com/markets/asia/japans-services-expansion-slows-six-month-low-november-pmi-shows-2026-12-03/）"], ["歐元區（HCOB 初值）", "52.9", "52.7", "51.2", "51.4", "綜合 51.7 連 5 月擴張；德國綜合 55.0、法國 46.2 分化", "FXStreet HCOB 初值（https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-arrives-higher-than-expected-at-529-in-november-202611230904）"]], "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"}, {"heading": "第13章、亞股（2026-12-16 收盤）", "rows": [["指數", "收盤", "漲跌", "採樣口徑", "原文連結"], ["日經225", "58,033.11點", "-165.10點（-0.28%）", "12/16收盤，盤中一度跌近1,400點", "優分析（https://admin.uanalyze.com.tw/articles/1730263844）；Money&Banking（https://en.moneyandbanking.co.th/2026/294706/）"], ["韓國KOSPI", "5,039.69點", "+29.65點（+0.59%）", "12/16收盤，三星電子+1.34%、SK海力士+1.82%，外資賣超約9,385億韓元", "優分析（https://admin.uanalyze.com.tw/articles/1730263844）"], ["香港恆生", "21,956.81點", "-169.55點（-0.77%）", "12/16收盤", "Money&Banking（https://en.moneyandbanking.co.th/2026/294706/）；finanzen.ch（https://www.finanzen.ch/nachrichten/aktien/asian-shares-mostly-lower-as-ai-worries-persist-1036843494）"], ["上證綜指", "3,622.14點", "-5.43點（-0.15%）", "12/16收盤", "鉅亨網（https://news.cnyes.com/news/id/6694799）"], ["深證成指", "10,806.19點", "+34.32點（+0.32%）", "12/16收盤；創業板指2,359.21點（+1.29%）", "鉅亨網（https://news.cnyes.com/news/id/6694799）；群益期貨（https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26121600726）"], ["滬深300（參考）", "查無點位", "+3.88點（+0.10%）", "12/16收盤，來源僅給漲跌", "etoday（https://www.etoday.co.kr/news/view/2661845）"], ["澳洲S&P/ASX 200", "8,721.80點", "-1.32%", "12/16收盤，連四跌，銀行股拖累", "finanzen.ch（https://www.finanzen.ch/nachrichten/aktien/asian-shares-mostly-lower-as-ai-worries-persist-1036843494）"], ["台股加權（略列）", "36,866.52點", "+764.46點（+2.12%）", "12/16收盤，盤中低34,847.88點V轉", "優分析（https://admin.uanalyze.com.tw/articles/1730263844）；自由財經（https://ec.ltn.com.tw/article/breakingnews/5674856）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/1730263844"}, {"heading": "第14章、歐股（2026-12-16 盤中）", "rows": [["指數", "點位", "漲跌", "採樣口徑", "原文連結"], ["STOXX Europe 600", "630.42點", "-0.68%", "12/16 10:47 UTC（台北18:47）快照，較12/15收盤634.71點", "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）"], ["德國DAX", "24,933.86點", "-0.83%", "同上10:47 UTC；12:16歐洲午盤彙整約-0.8%（無點位）", "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）；investingLive（https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/）"], ["英國FTSE 100", "10,532.74點", "-0.68%", "同上10:47 UTC", "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）"], ["法國CAC 40", "8,039.72點", "-1.04%", "同上10:47 UTC；12:16歐洲午盤彙整約-1.0%（無點位）", "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）；investingLive（https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/）"]], "sourceUrl": "https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/"}, {"heading": "第15章、美股、費半、VIX、美元與台幣", "rows": [["項目", "最新值", "漲跌", "採樣口徑", "原文連結"], ["道瓊工業", "47,713.51點", "-786.04點（-1.62%）", "12/15收盤，連五跌、2026年轉負", "SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）；Samuel & Co（https://www.samuelandcotrading.com/morning-market-brief-16-december-2026-uk-inflation-last-word-boe/）"], ["標普500", "6,893.46點", "-91.12點（-1.30%）", "12/15收盤，連兩日收在7,000點下", "Samuel & Co（https://www.samuelandcotrading.com/morning-market-brief-16-december-2026-uk-inflation-last-word-boe/）"], ["那斯達克綜合", "23,106.43點", "-202.32點（-0.87%）", "12/15收盤，2026年轉負", "TradeTank（https://tradetank66.substack.com/p/daily-global-macro-morning-note-7fe）"], ["費城半導體SOX", "8,840.19點", "-45.89點（-0.52%）", "12/15收盤，盤中曾漲約2.7%後翻黑", "ODaily（https://www.odaily.news/en/post/5214451）"], ["道瓊期貨", "查無點位（12:50 UTC）", "+0.19%", "12/16盤前12:50 UTC（台北20:50）", "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）"], ["標普500期貨", "查無點位（12:50 UTC）；07:22美東約7,000點", "+0.72%（12:50 UTC）；+0.58%（07:22美東）", "12/16盤前，兩時點分列", "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）；SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"], ["那斯達克100期貨", "查無點位（12:50 UTC）；07:22美東26,315點", "+1.46%（12:50 UTC）；+1.15%（07:22美東）", "12/16盤前，晶片股領漲", "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）；SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"], ["SOX盤前", "SOX指數本身盤前點位查無；代理ETF SOXQ 72.44美元", "SOXQ +4.02%", "12/16 08:19美東（台北21:19）SOXQ盤前，僅為代理、非SOX指數", "Finnhub SOXQ（https://finnhub.io/?q=%22SOXQ%22）"], ["VIX", "25.40（12/15收盤）；24.49（盤前）", "收盤+3.21%；盤前-3.58%", "盤前為12/16 07:22美東", "SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"], ["美元指數DXY", "106.31", "+0.55%", "12/16盤前快照（來源未註精確時區時刻），21個月高點附近；12/15收盤105.81", "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"], ["USD/TWD新台幣", "33.098元", "升2分（台幣升值0.06%）", "12/16台北外匯收盤，開33.13、高33.086、低33.19，台北及元太總成交22.985億美元", "中央社（https://www.cna.com.tw/news/aie/202612160280.aspx）；中央銀行（https://www.cbc.gov.tw/tw/lp-645-1.html）"]], "sourceUrl": "https://swingfolio.com/daily/us/2026-12-16/morning"}, {"heading": "第16章、相關公司今日動向", "rows": [["公司", "價格／事件", "漲跌／細節", "採樣口徑", "原文連結"], ["台積電ADR（TSM）", "317.41美元收盤；盤前327.24美元", "收盤-1.79%（前收323.20美元）；盤前+3.10%", "12/15收盤；12/16 08:20美東盤前", "Finnhub TSM（https://finnhub.io/?q=%22TSM%22）"], ["輝達（NVDA）", "119.22美元收盤；盤前121.40美元", "收盤-3.56%（前收123.62美元，年內低點附近）；盤前+1.83%", "12/15收盤；12/16 08:20美東盤前", "Finnhub NVDA（https://finnhub.io/?q=%22NVDA%22）"], ["輝達中國出貨", "暫停可合法售中晶片出貨", "涵蓋L20、RTX Pro 5000、RTX Pro 6000D等四款；取消12月RTX Pro 5500小量出貨與256卡機架系統（聚合算力恐逾出口限制）；原因與期限未明、公司未公開回應；商務部長Lutnick 12/17參院銀行委員會作證", "Reuters引兩名知情人士，12/15報導、12/16刊出", "The Hindu（Reuters）（https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece）"], ["甲骨文（ORCL）", "108.32美元收盤；盤前110.94美元", "收盤+9.86%（前收98.60美元）；盤前+2.42%", "12/15收盤（財報12/14盤後）；12/16 08:20美東盤前，退款揭露在12/15收盤後", "Finnhub ORCL（https://finnhub.io/?q=%22ORCL%22）"], ["甲骨文退款133億美元", "退還客戶預付款約133億美元", "短期負債65億＋長期68億＝133億美元；因美國11月新出口規則限制中國企業經第三國遠端使用先進AI晶片，部分合約取消；133億僅為受影響合約總值一小部分（客戶預付預留產能款）；公司稱已以合規新約替換部分產能、部分條件更佳，CFO稱已彌補全部價值差額；RPO自6,640億降至6,380億美元（11月底）；退款額高於FY2027上半雲端基礎設施淨預收款119億美元；FY2027資本支出估900–950億美元", "12/15收盤後SEC申報揭露，FT 12/16報導", "Times of India（https://timesofindia.indiatimes.com/technology/technology-news/oracle-to-refund-13-3-billion-after-us-tightens-rules-on-chinese-ai-labs-using-nvidia-chips-abroad-asked-if-chinese-firms-use-oracles-gpus-co-founder-larry-ellison-told-us-lawmakers-i-dont-know-the-/articleshow/136792254.cms）；Makkler（https://makkler.com/labs/news/c/oracle-to-refund-13-3-billion-in-customer-advances-after-us-rule-jx47k7）"], ["其他AI／晶片盤前", "AMD、美光、博通、英特爾、Marvell、Anthropic上漲", "盤前彙整：AMD +2.91%至427.91美元、美光+3.62%至770.16美元、博通+2.04%至357.10美元、英特爾+2.96%至52.84美元、Marvell +3.45%至154.30美元、Anthropic +3.98%至134.36美元（時點未註明，與08:20美東Finnhub快照不同源，不混算）；12:50 UTC另一彙整AMD +5.38%、Arm +5.22%、NVDA +1.79%", "12/16盤前兩彙整分列", "TTM Financial（https://ttm.financial/news/1199029129）；investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）"], ["意法半導體／亞馬遜", "供應雷射晶片多年期合約", "意法半導體歐股盤中約+5.6%，合約含認股權證、亞馬遜可提高持股；金額僅稱數十億美元級（multibillion）、精確值查無", "12/16公布", "TTM Financial（https://ttm.financial/news/1199029129）；Buy-Side Briefings（https://buy-side-briefings.vercel.app/briefings/markets/2026-12-16-morning）"]], "sourceUrl": "https://finnhub.io/?q=%22TSM%22"}, {"heading": "第17章、美債殖利率（最新）", "rows": [["年期", "殖利率", "變化", "採樣口徑", "原文連結"], ["2年", "4.677%", "-1.4bp", "12/16盤中12:07快照（來源未註時區）；12/15收盤約4.683%", "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）；Morningstar／Dow Jones（https://www.morningstar.com/news/dow-jones/202612161928/us-futures-rebound-as-investor-sentiment-remains-mixed）"], ["10年", "4.843%", "+0.4bp", "同上12:07快照；12/15收盤4.839%（Yahoo快照）／4.8372%（盤末快照），差0.18bp為採樣時點不同", "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"], ["30年", "5.245%", "+0.2bp", "同上12:07快照；12/15收盤5.243%", "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"]], "sourceUrl": "https://orderflowfutures.com/en/sessions/nq/2026-12-16"}, {"heading": "第18章、商品與運費", "rows": [["項目", "最新值", "變化", "採樣口徑", "原文連結"], ["SCFI上海出口集裝箱運價指數", "3,715.63點", "週漲109.19點（+3.03%），連三週漲", "2026-12-11週頻（最新一期，週五公布）；歐洲線4,707美元/FEU（+15.9%）、地中海6,639美元/FEU（+9.5%）、美西5,899美元/FEU（-3.2%）、美東8,115美元/FEU（+0.2%）", "朝鮮日報英文版（https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/）；FacoHub（https://facohub.com/news/faco/206408）"], ["BDI波羅的海乾散貨指數", "3,223點", "-16點（-0.5%）", "2026-12-15日頻（12/16倫敦約13:00 GMT公布值查無，採最新已查得12/15）；BCI 5,078點、BPI 2,374點、BSI 1,950點", "FXBus（https://www.fxbus.com/en/news/20261215225713921587.html）；OilPriceAPI（https://www.oilpriceapi.com/freight-api）"], ["Brent原油", "83.58美元/桶", "+1.52%", "12/16 12:27 UTC同源快照；12/15收盤81.92美元（-3.37%）", "Darvas（http://darvas.app/markets/commodities）"], ["WTI原油", "76.82美元/桶", "+1.49%", "同上12:27 UTC；12/15收盤76.08美元（-1.86%）", "Darvas（http://darvas.app/markets/commodities）"], ["航空燃油（IATA全球平均）", "130.86美元/桶", "週跌9.5%（前週144.61美元/桶）", "截至2026-12-11當週週頻（最新一期）；亞太與大洋洲127.14美元/桶", "Travel Market News（https://travelmarketnews.com/cathay-pacific-fuel-surcharge-cut-16-december-2026）；Gate（https://www.gate.com:443/news/detail/global-aviation-fuel-prices-drop-nearly-10-this-week-to-13086barrel-26282240）"], ["DDR5 16Gb現貨", "52.50美元", "本週均價53.27美元、週跌5.1%；較11/19高點60.67美元跌13.5%", "2026-12-16 DRAMeXchange現貨（晶片，非模組）", "MemWatcher（https://memwatcher.com/briefs/week-2026-51）；朝鮮日報英文版（https://www.chosun.com/english/industry-en/2026/12/16/C4U6OEL2WVDO5GYALO32DLT4RY/）"], ["NAND 512Gb TLC晶圓現貨", "10.069美元", "單週-20.46%（前週12.659美元、-8.18%）", "2026-12-07當週週頻（最新已查得，12/16當日值查無，不補造）", "VLSI.kr（https://www.vlsi.kr/en/nand-spot-collapse-20pct-en/）"], ["黃金", "3,656.24美元/盎司", "-1.28%", "12/16 12:27 UTC同源快照（現貨口徑）；12/15期貨收盤3,719.30美元（+0.80%），口徑不同不可直接相減", "Darvas（http://darvas.app/markets/commodities）"], ["白銀", "42.161美元/盎司", "-1.43%", "同上12:27 UTC", "Darvas（http://darvas.app/markets/commodities）"], ["鉑金", "1,284.37美元/盎司", "-1.61%", "同上12:27 UTC", "Darvas（http://darvas.app/markets/commodities）"], ["鈀金", "876.90美元/盎司", "-2.08%", "同上12:27 UTC，貴金屬中最弱", "Darvas（http://darvas.app/markets/commodities）"], ["銅", "11,690.60美元/噸（約5.302美元/磅）", "+0.58%", "同上12:27 UTC", "Darvas（http://darvas.app/markets/commodities）"], ["鋁", "2,682.24美元/噸", "+0.60%", "同上12:27 UTC", "Darvas（http://darvas.app/markets/commodities）"]], "sourceUrl": "https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/"}, {"heading": "第19章、各主要央行升／降息機率（精確值保留小數，不四捨五入）", "rows": [["央行／會議", "升息機率（精確值）", "不變／降息", "來源性質與採樣", "原文連結"], ["Fed下次（2027-01-27，升1碼至4.25%–4.50%）", "82.0%", "不變18.0%、降息查無（兩者合計100.0%）", "期貨定價：30天聯邦基金期貨依CME FedWatch方法推算，2026-12-16 11:34 UTC（台北19:34）；Reuters同日報導約82%（整數），12/15為82.7%、12/16 09:11 UTC另一彙整80.4%，時點不同分列不混用", "KairoTick（https://kairotick.com/markets/fed-rate-probability.html）；Reuters（https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/）；BTCC彙整CME（https://www.btcc.site/en-US/academy/strategy-analysis/us-core-ppi）"], ["ECB（2026-12-17，存款利率2.50%升至2.75%）", "95.0%", "不變5.0%、降息0.0%", "市場定價：€STR OIS期貨隱含利率2.74%（+24.3bp），2026-12-16 12:09 UTC；12/15另一源93.2%、12/16 00:00另一源100.0%，快照差異大，採最新12:09 UTC值且不宣稱100%", "CondorEdge（https://condoredge.com/central-banks/ecbwatch）；CentralBank.watch（https://centralbank.watch/european-central-bank/）；RateProbability（https://rateprobability.com/ecb）"], ["日本央行BOJ（2026-12-18，1.25%升至1.50%）", "96.8%", "不變／降息精確值查無", "市場定價（來源未註明OIS或期貨細項），2026-12-15報導；12/14 OIS約96%、12/12預測市場Polymarket 99.65%為不同市場與日期，不混用；Reuters調查70位經濟學家全數預期升1碼（調查，非機率）", "XInvestNews（https://xinvestnews.com/news/usd-jpy-near-162-as-boj-hike-expectations-leave-rate-gap-intact/）；Korra（https://www.korra.finance/posts/boj-week-the-yen-the-rupiah-the-10-year-2026-12-15）；Chronopin（https://www.chronopin.com/pin/22166/bank-of-japan-priced-at-99-to-raise-rate-to-1-5-on-december-18）"], ["英國央行（2026-12-17，Bank Rate 4.00%升至4.25%）", "77.17%", "不變22.83%、降息0.00%（合計100.00%）", "市場定價：隱含變動+19.65bp，2026-12-16 11:08:53 UTC（台北19:08，英國11月CPI公布後）；Reuters引LSEG約78%（整數）、CPI公布前近90%", "MorfeusPro（https://morfeuspro.com/tools/forex/bank-of-england-meeting-dates）；Global Banking & Finance（Reuters）（https://www.globalbankingandfinance.com/sterling-slips-november-inflation-data-dampens-boe-rate-hike/）"], ["台灣央行（2026-12-17，重貼現率2.00%）", "期貨／市場定價精確機率查無", "調查占比：升半碼至2.125%為63.6%、升1碼9.1%、不變近三成（工商時報金融業者問卷，12/14報導，樣本數未揭露）；彭博調查29位經濟學家18位預期升半碼、11位不變（人數占比非市場機率，不換算成機率宣稱）", "調查（非期貨、非市場定價）", "數位時代引工商時報（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；經濟日報引彭博（https://money.udn.com/money/story/5599/9943273）；鉅亨網（https://news.cnyes.com/news/id/6694929）"]], "sourceUrl": "https://kairotick.com/markets/fed-rate-probability.html"}, {"heading": "第20章、近半年序列可用來源說明（供趨勢圖）", "rows": [["序列", "可用來源", "頻率／區間說明", "連結"], ["美股指數、SOX、VIX、DXY、美債10／30年、貴金屬、油、銅、TSM／NVDA／ORCL等個股", "Yahoo Finance chart API日線（逐代號替換，range=6mo、interval=1d）；本機2026-12-16 07:30早報series.json已含上述序列約127–130筆（2026-06-16至12-15）", "日頻，依實際交易日日期軸繪製；12/16盤前值為快照、非日線收盤，圖上須另標採樣時點", "Yahoo Finance chart API範例（https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d）"], ["亞歐指數（日經、KOSPI、恆生、上證、深證、ASX、STOXX 600、DAX、FTSE、CAC）", "Yahoo Finance chart API日線（指數代號逐一替換）或各交易所歷史收盤", "日頻；歐股12/16為盤中值，入圖須標盤中採樣時刻、不可當收盤", "Yahoo Finance chart API範例（https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d）"], ["SCFI", "上海航交所週頻公布，經新聞彙整回溯", "週頻（週五），採樣不連續，依實際公布日期軸、不可等距假裝日頻；最新2026-12-11為3,715.63點", "朝鮮日報英文版（https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/）"], ["BDI", "Baltic Exchange日頻（倫敦工作日約13:00 GMT公布），Trading Economics／Hellenic Shipping News彙整", "日頻（工作日）；最新已查得2026-12-15為3,223點", "Trading Economics BDI（https://tradingeconomics.com/commodity/baltic）；FXBus（https://www.fxbus.com/en/news/20261215225713921587.html）"], ["航空燃油", "IATA Jet Fuel Price Monitor（與S&P Global Platts）", "週頻，最新截至2026-12-11當週全球130.86美元/桶；近半年逐週值須回IATA週報回溯，缺週不可補造", "Travel Market News引IATA（https://travelmarketnews.com/cathay-pacific-fuel-surcharge-cut-16-december-2026）"], ["DDR5／NAND現貨", "DRAMeXchange（TrendForce）現貨，免費公開僅當日快照、歷史多為付費；MemWatcher週彙整可回溯週均價", "DDR5晶片日／週頻（12/16為52.50美元）；NAND晶圓週頻（12/07當週10.069美元）；兩者規格與頻率不同，分圖或標明", "MemWatcher（https://memwatcher.com/briefs/week-2026-51）；VLSI.kr（https://www.vlsi.kr/en/nand-spot-collapse-20pct-en/）"], ["鋁", "Yahoo Finance ALI=F日線", "日頻；本表12/16 12:27 UTC現貨快照2,682.24美元/噸與期貨日線口徑不同，入圖擇一口徑並標明", "Darvas（http://darvas.app/markets/commodities）"], ["央行升息機率", "Fed：CME FedWatch／聯邦基金期貨；ECB／英國：€STR／SONIA OIS定價彙整站；BOJ：OIS與預測市場；台灣：僅調查、無市場定價序列", "各源方法與採樣時刻不同，近半年序列須逐點標來源與日期，不可把調查占比與期貨機率接成同一條線", "KairoTick Fed（https://kairotick.com/markets/fed-rate-probability.html）；CondorEdge ECB（https://condoredge.com/central-banks/ecbwatch）；MorfeusPro BoE（https://morfeuspro.com/tools/forex/bank-of-england-meeting-dates）"], ["USD/TWD", "中央銀行銀行間收盤匯率（台北外匯經紀）", "日頻（工作日16:00–17:00公布）；12/16為33.098元", "中央銀行（https://www.cbc.gov.tw/tw/lp-645-1.html）"]], "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d"}, {"heading": "第21章、各國重要經濟新聞", "rows": [["事件", "日期／時間口徑", "重點數字與判讀", "原文連結"], ["台股收盤 V 型反轉定版", "2026-12-16 13:30 收盤", "加權指數收 36,866.52 點、漲 764.46 點（+2.12%，定版；14:07快照36,873.06點/+771.00點非定版），前收 36,102.06 點，成交 8,164.84 億元（收盤稿口徑；證交所上市成交總計定版8,955.45億元、一般股票7,768.28億元，口徑不同見第1章）；盤中低 34,847.88 點，收盤較低點回升 2,018.64 點。台積電（2330）收 2,020 元、漲 1.00%。單日振幅逾 2,000 點，波動風險仍高", "優分析收盤稿（https://admin.uanalyze.com.tw/articles/5811763805）；工商時報（http://www.ctee.com.tw/news/20261216701189-430201）"], ["台積電德州 2 奈米廠拍板", "2026-12-16 09:13 公布（德州州長 12/15 宣布）", "選定德州布拉左斯郡（Brazos County）建半導體園區，投資 226 億美元（約新台幣 7,485 億元）建 1 座 2 奈米廠，獲德州補助共約 2.6 億美元（州長辦公室稱逾 2.61 億美元），第一階段 2,099 個工作機會。經濟部長龔明鑫表示最先進製程與最大產能留在台灣，2030 年前 1.6／1.4 奈米只在台灣生產", "中央社（https://www.cna.com.tw/news/afe/202612160031.aspx）；中央社經長回應（https://www.cna.com.tw/news/afe/202612160051.aspx）"], ["央行理監事會前夕：升息半碼預期過半", "決議日 2026-12-17；調查／預估為 12/14～12/15 報導", "工商時報金融業者問卷：63.6% 預期升息半碼（0.125 個百分點，重貼現率 2%→2.125%）、9.1% 升息 1 碼、近 3 成連 11 凍。背景：11 月 CPI 年增 2.53%、連 7 個月逾 2%；2026 年 GDP 預估上修至 13.28%。國泰金估可能升息半碼。此為預期、非決議", "數位時代（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；中央社（https://www.cna.com.tw/news/afe/202612150210.aspx）"], ["00713 成分股大換血（今日公布）", "2026-12-16 公布、12/17 起生效、8 個交易日過渡期", "特選高股息低波動指數 15 進 15 出，踢掉國泰金（2882）、聯電（2303）等，買進長榮（2603）、緯創（3231）等；00713 第 4 季預估配 1.25 元、12/21 除息、2027/01/11 發放。完整 15 進 15 出名單以臺灣指數公司公告為準，本表僅列報導點名者", "今周刊（https://www.businesstoday.com.tw/article/category/183013/post/202612160089/）"], ["經濟展望：出口明年估破兆美元", "2026-12-16 論壇", "經濟部長龔明鑫稱今年 GDP 成長上修至 13.28%、出口今年估逾 9,000 億美元、明年破兆美元；主計總處估明年成長約 6.5%。屬官方展望發言、非已實現數據", "今周刊（https://www.businesstoday.com.tw/article/category/183025/post/202612160065/）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"}, {"heading": "第21章、各國重要經濟新聞（表2）", "rows": [["事件", "日期／時間口徑", "重點數字與判讀", "原文連結"], ["新華社稱川普願向中國出口更多晶片（未經美方證實）", "新華社 2026-12-16 12:07 發布；晚宴為美國邁阿密 12/15 晚間", "中方紀要稱川普表示美國願向中國出口更多晶片、雙方同意晶片領域合作互利共贏；未列公司、產品、數量、許可或時程，截至檢查時點未查得美方對應聲明確認。與輝達暫停四款合規 AI 晶片輸陸方向相反，是否恢復出貨未見說明", "工商時報引新華社（https://www.ctee.com.tw/news/20261216701244-430801）；ChipDispatch（https://chipdispatch.com/articles/trump-tells-xi-us-open-to-exporting-more-chips-to-china）"], ["新華社稱川普不支持台灣領導人想法與舉動（未經美方證實）", "新華社 2026-12-16 12:07 發布；讀賣新聞 13:57 配信", "中方紀要稱習近平闡述台灣問題立場，川普表示美方對台政策不變、不支持台灣地區領導人的想法和舉動；共同社引中國外交部同樣說法。僅中方紀要與中國外交部說法，未查得美方確認、未查得台灣官方回應，不可單憑此定論政策已改變", "工商時報引新華社（https://www.ctee.com.tw/news/20261216701244-430801）；共同社經岩手日報（https://www.iwate-np.co.jp/article/kyodo/2026/12/16/1665623）"], ["美國 11 月零售銷售：21:30 公布時點，實際值未查得可信來源", "排定 2026-12-16 21:30 台北時間（美東 08:30）公布，即本版截稿時點", "市場預期月增 0.0%（前值 +0.2%）、扣除汽車月減 0.1%（前值 +0.6%）、控制組預期約 +0.4%。檢查時點僅查得預期與排程，未查得 Census／Reuters 等可信實際值，不列實際值、不補造；次封須補實際值。另 CNBC/NRF Retail Monitor（卡交易口徑、非 Census）11 月總銷售（除汽車與加油站）月增 0.19%、年增 3.4%，不可與 Census 混用", "Morningstar 引 Dow Jones 預期（https://www.morningstar.com/news/dow-jones/202612154759/retail-sales-on-tap-data-week-ahead）；ForexPulse 排程（https://www.forexpulse.io/calendar/us-retail-sales-mom/2026-12-16）；NRF Monitor 彙整（https://brand-innovators.com/retail-sales-562-8-billion-nrf/）"], ["美國 11 月 PPI：核心月增 0.4% 超預期（更正口徑）", "BLS 2026-12-15 21:30 台北時間公布", "最終需求月減 0.1%、年增 5.7%；核心（除食品能源）月增 0.4%、年增 4.9%，除食品能源貿易服務口徑同為月增 0.4%。商品月減 1.4%（汽油月跌 15.6%），服務月增 0.5%。核心偏強，1 月再升息預期不易消退。註：12/15 21:30 版曾寫核心月增 0.2%，以 0.4% 為準更正", "BLS 官方（https://www.bls.gov/news.release/ppi.nr0.htm）；FXStreet 引 BLS（https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335）"], ["紐約 Fed 總裁威廉斯鷹派談話", "美東 2026-12-15 13:15 演講（台北 12/16 約 02:15）", "稱經濟成長強勁、就業穩固，通膨趨勢尚未朝期望方向，「明年進一步緊縮政策立場很可能適當」，未說明時點幅度；預估通膨明年降至 2.5%、2029 年才回 2%。為 Fed 上週升息至 4.00%～4.25% 後其公開談話", "Reuters 經 Kitco（https://www.kitco.com/news/off-the-wire/2026-12-15/feds-williams-says-some-further-tightening-us-monetary-policy-likely）；Bloomberg Law（https://news.bloomberglaw.com/banking-law/feds-williams-says-more-tightening-needed-to-curb-inflation）"], ["甲骨文退還 133 億美元客戶預付款", "美國 2026-12-15 盤後申報 Form 10-Q（季度截至 11/30）", "因應美國 11 月監管規定，部分客戶預付款退還：65 億美元列其他流動負債＋68 億美元列其他非流動負債＝133 億美元；未揭露客戶名稱與退款時程。FT 指源於限制中國總部企業海外取得先進晶片；遠端存取規則許可期限至 2027-02-17", "SEC Form 10-Q 原文（https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm）；TECHi（https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/）"], ["川普公開力挺黃仁勳", "美國 2026-12-15 記者會，台北 12/16 09:34 報導", "稱黃仁勳晶片研發領先競爭對手 10 年、警告勿將其逼向中國；屬政治表態，未改變出口許可", "鉅亨網（https://news.cnyes.com/news/id/6694874）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"}, {"heading": "第21章、各國重要經濟新聞（表3）", "rows": [["事件", "日期／時間口徑", "重點數字與判讀", "原文連結"], ["11 月工業生產年增 4.6%、零售年增 0.5%、固投年減 8.9%", "國家統計局 2026-12-15 公布（11 月數據）", "工業生產 +4.6%（10 月 +4.8%、市場預期約 +5.0%），高技術製造 +18.3%；零售銷售 +0.5%（10 月 +0.4%、預期約 +0.7%～0.8%，汽車銷售年減 20.5% 為主要拖累，除汽車零售 +2.8%）；1～11 月固定資產投資年減 8.9%（1～10 月 -8.1%），房地產投資 -22.1%、製造業投資 -3.7%、基礎設施 -6.0%。內需弱、外需與高技術製造支撐", "ING（https://think.ing.com/articles/china-november-data/）；人民日報英文版引統計局（https://peoplesdaily.pdnews.cn/china/er/30053775496）"], ["11 月 CPI 年增 0.6%、製造業 PMI 49.4（最新一期，今日無新公布）", "CPI 2026-12-09 公布；PMI 11 月值 49.4", "通膨低位、製造業 PMI 仍在榮枯線下；下一個官方 PMI 為 12/31 公布 12 月值（見月曆）", "Admiral Markets（https://admiralmarkets.com/analytics/traders-blog/china-inflation-november-2026-cpi-ppi）；NBS 日程彙整（https://www.structurex-indicator.com/guides/china-pmi-and-cpi-release-dates/）"], ["美中關稅休戰到期日", "2027-01-10（是否延長未正式宣布）", "葛里爾先前稱 G20 不預期延長、同時稱有信心到期前延長，說法並存；以正式宣布為準", "工商時報（https://www.ctee.com.tw/news/20261216701244-430801）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"}, {"heading": "第21章、各國重要經濟新聞（表4）", "rows": [["事件", "日期／時間口徑", "重點數字與判讀", "原文連結"], ["11 月貿易逆差擴大至 1.22 兆日圓", "財務省 2026-12-16 公布（11 月初步值）", "出口年增 11.5% 至約 10.8 兆日圓（預期 +15.1%、10 月 +20.5%），連 15 個月成長但量減 1.3%；進口年增 27.5% 至約 12.4 兆日圓（預期 +25.7%），原油進口值年增 84%。逆差 1.22 兆日圓、連 7 個月逆差（部分來源稱連 8 個月，口徑不一併列註明），高於預期 6,021 億日圓。半導體製造設備出口 +29.9%、電子零組件含半導體 +47.2%", "日經亞洲（https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november）；Reuters 經 WDSM（https://wdsm710.com/2026/12/15/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance/）"], ["日本央行決議前夕：市場預期升息至 1.50%", "會議 2026-12-17～12/18，決議 12/18", "現行政策利率 1.25%，市場普遍預期升息 1 碼至 1.50%（1995 年以來高位）；12 月短觀大型製造業景氣判斷指數 +27、1991 年以來最高。屬預期、非決議；11 月全國 CPI 於 12/18 上午（日本時間）先公布", "CNBC TV18（https://www.cnbctv18.com/economy/japans-trade-deficit-widens-as-rise-in-fuel-imports-take-a-toll-ahead-of-boj-decision-20055231.htm）；ADM 週報（https://www.admis.com/macroeconomics-the-week-ahead-14-18-december-2026/）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"}, {"heading": "第21章、各國重要經濟新聞（表5）", "rows": [["事件", "日期／時間口徑", "重點數字與判讀", "原文連結"], ["英國 11 月 CPI 年增 3.6% 低於預期", "ONS 2026-12-16 15:01 台北時間公布（倫敦 07:01）", "CPI 年增 3.6%（10 月 3.6%、預期 3.7%）、月減 0.3%；核心年增 2.8%（預期 2.9%）；服務年增 3.7%。略偏鴿但仍遠高於英國央行 2% 目標，為 12/17 英國央行決議前最後重大通膨數據", "ONS 官方（https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026）；FXStreet（https://www.fxstreet.com/news/breaking-united-kingdom-cpi-inflation-stays-unchanged-at-36-yoy-in-november-misses-estimates-202612160701）"], ["歐元區 12 月 PMI 初值全面低於預期", "2026-12-16 17:00 台北時間公布（09:00 GMT，初值）", "綜合 PMI 51.3（11 月終值 51.9、預期 52.0），6 個月低；製造業 52.1（預期 52.9）、服務業 50.9（預期 51.5）。德國綜合 53.1（11 月 55.9）、法國綜合 46.0 續收縮。S&P Global 稱成長放緩加通膨降溫將緩和再升息預期；ECB 12/17 決議市場預期升息 1 碼至存款利率 2.75%", "Reuters（https://www.reuters.com/markets/europe/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi-2026-12-16/）；FXStreet（https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903）"], ["英國央行／ECB 決議前夕預期", "決議日 2026-12-17", "市場預期英國央行升息 1 碼至 4.25%（可能 5 比 4 險過）、ECB 升息 1 碼至存款利率 2.75%（今年第 3 次）。屬預期、非決議", "ADM 週報（https://www.admis.com/macroeconomics-the-week-ahead-14-18-december-2026/）；Raymond James（https://www.raymondjames.uk.com/insights/commentary/the-week-ahead-in-markets-and-economics）"]], "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"}, {"heading": "第22章、提前一個月重要日子月曆（2026-12-17～2027-01-16，逐日）", "rows": [["日期", "事件", "細節／口徑", "原文連結"], ["2026-12-17（四）", "台灣央行理監事會；ECB、英國央行利率決議；00929 等除息；創新板法說；美光財報（美股盤後）", "台灣市場預期升息半碼占 63.6%（見 A1）；英國央行預期升至 4.25%、ECB 存款利率預期升至 2.75%。除息：00929 配 0.38 元、00712 配 0.195 元、00998A 配 0.38 元（股息入帳 00929 為 2027/01/14）。創新板法說首場 7835 永悅健康-創、4582 聚恆-創、7631 聚賢研發-創。00713 成分調整自本日起生效、8 個交易日過渡（見 A1）。新股：8058 耐特初上市掛牌（單一彙整來源，待證交所公告核實）。美國初領失業金、費城 Fed 製造業指數同日公布。美光 FY2027 Q1 財報美股盤後公布、法說台北 12/18 05:30，財測營收 615 億美元±15 億美元", "數位時代（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）；工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；美光財報排程（https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026）"], ["2026-12-18（五）", "美股四巫日；日本央行決議＋日本 11 月 CPI；FTSE／臺灣指數系列調整收盤後生效（0050／0056 換股）；00918、00728 除息；英國 11 月零售銷售", "四巫日：股指期貨、股指選擇權、個股選擇權加 CME 個股期貨同日到期（部分來源稱三巫日，同一天），台北 22:30 開盤結算、12/19 05:00 收盤結算。日本 CPI 上午先公布、央行決議市場預期升至 1.50%。0050 納 1301 台塑、刪 2449 京元電子；0056 納 6669 緯穎、6213 聯茂、3706 神達、6505 台塑化、5269 祥碩，刪 2454 聯發科、2105 正新、3711 日月光投控、2880 華南金、2886 兆豐金；12/21 起適用新名單（細節見表後）。除息：00918 配 1.55 元、00728 配 2.706 元。創新板法說續辦（巨鎧精密-創、雲象科技-創、嘉雨思-創等，場次以證交所公告為準）", "四巫日說明（https://admiralmarkets.com/education/articles/fundamental-analysys/triple-witching-18-december-2026-nasdaq-100-anthropic）；聯合報換股（https://money.udn.com/money/story/5618/9920733）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"], ["2026-12-19（六）", "週末休市", "查無已確認重大事件（四巫日收盤結算為台北 12/19 05:00，屬 12/18 美股時段，見上列）", "—"], ["2026-12-20（日）", "週末休市", "查無已確認重大事件", "—"], ["2026-12-21（一）", "0050／0056 新成分適用首日；0056 過渡期第 1 段；00713 除息；創新板法說；彬台線上法說", "0056 過渡期 12/21、22、23、24、28 共 5 個交易日分段調整權重。00713 配 1.25 元除息（最後買進 12/18、2027/01/11 發放）。創新板：專題演講、4590 富田-創、7823 奧義賽博-KY創；3379 彬台 15:00 線上法說", "聯合報換股（https://money.udn.com/money/story/5618/9920733）；00713 除息（https://money.udn.com/money/story/5618/9911644）；工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）"], ["2026-12-22（二）", "0056 過渡期第 2 段；創新板法說；新股上市", "創新板：7812 稜研科技-創、7730 暉盛-創、6645 金萬林-創。7874 禾碩康-KY 初上市掛牌（承銷價 115 元，單一彙整來源，待證交所公告核實）", "工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；新股彙整（https://timefeed.ai/en/calendars/cmqdwf7g4001aqiwt5daq1eyh）"], ["2026-12-23（三）", "0056 過渡期第 3 段；美國 11 月 PCE＋Q3 GDP 第三估＋耐久財訂單；山太士上櫃前業績發表會", "美國數據美東 08:30（台北 21:30）公布，PCE 為 Fed 偏好通膨指標。3595 山太士 14:30 上櫃前業績發表會（非法說定版，掛牌日未查得確定日期）", "美國數據日程（https://wallstreetlesson.com/economic-calendar）；山太士公告（https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b626581F4-AA7D-4B68-AF3F-525594768976%7d）"], ["2026-12-24（四）", "0056 過渡期第 4 段；美股提前收盤；歐股半日／休市；台股正常交易", "美股聖誕夜美東 13:00 提前收盤（台北 12/25 02:00）；倫敦、Euronext 半日，法蘭克福 Xetra 休市；台股未查得休市公告、正常交易；東京正常交易", "Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"], ["2026-12-25（五）", "台股休市（行憲紀念日）；美股、歐股休市（聖誕節）", "台股連休 12/25～12/27；東京正常交易（聖誕節非日本休市日）。期交所同日休市", "工商時報證交所公告（https://www.ctee.com.tw/news/20261211701742-430201）；期交所公告（https://www.taifex.com.tw/enl/eng11/announcement）"], ["2026-12-26（六）", "週末休市", "查無已確認重大事件", "—"], ["2026-12-27（日）", "週末休市", "查無已確認重大事件", "—"], ["2026-12-28（一）", "0056 過渡期完成（第 5 段）；創新板法說末場；倫敦休市（Boxing Day 補假）", "創新板：6951 青新-創、鈺寶-創。倫敦證交所休市，美股與歐陸、台股、東京正常交易", "工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"], ["2026-12-29（二）", "新股上櫃掛牌（3 檔）", "7881 科明、6599 普達系統、7762 吉晟生初上櫃掛牌（單一彙整來源，承銷價分別 50 元、25.5 元暫定、36.4 元，待櫃買中心公告核實）。其餘查無已確認重大結算／休市事件", "新股彙整（https://timefeed.ai/en/calendars/cmqdwf7g4001aqiwt5daq1eyh）"], ["2026-12-30（三）", "FOMC 會議紀要（12/8～12/9 會議）；東京 2026 年最後交易日", "紀要美東 14:00（台北 12/31 03:00）公布。東京大納會、正常時段。台股年末交易日，留意結帳與法人作帳（市場慣例、非已排定事件）", "FOMC 紀要日程（https://wallstreetlesson.com/economic-calendar）；東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）"], ["2026-12-31（四）", "中國 12 月官方 PMI；東京休市（年末）；歐股半日／休市；美股正常交易；台股 2026 年最後交易日", "中國 PMI 北京 09:30 公布（台北同時間）。倫敦、Euronext 半日，Xetra 休市；美股除夕正常時段（債市提前收盤）。台指期下一個月合約結算在 2027-01-20、區間外", "中國 PMI 日程（https://www.structurex-indicator.com/guides/china-pmi-and-cpi-release-dates/）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"], ["2027-01-01（五）", "台、美、日、歐全面休市（元旦）", "台股開國紀念日休市，2027 年首個交易日 1/04；美股、倫敦、歐陸、東京均休市。中國 RatingDog 製造業 PMI 有彙整來源列本日公布，未查得官方確認，僅註記待核實", "工商時報（https://www.ctee.com.tw/news/20261211701742-430201）；Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）"], ["2027-01-02（六）", "週末休市（東京年末年始休市至 1/03）", "查無已確認重大事件", "東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）"], ["2027-01-03（日）", "週末休市", "查無已確認重大事件", "—"], ["2027-01-04（一）", "台、美、日、歐 2027 年首個交易日；美國 12 月 ISM 製造業 PMI", "ISM 美東 10:00（台北 23:00）公布，日期依 ISM 首個營業日慣例、彙整來源標示待 ISM 官方日曆確認", "美國數據日程（https://wallstreetlesson.com/economic-calendar）"], ["2027-01-05（二）", "美國 11 月 JOLTS 職缺", "美東 10:00（台北 23:00）公布，BLS 官方排程", "BLS 2027 年 1 月排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）"], ["2027-01-06（三）", "美國 12 月 ADP 就業、ISM 服務業 PMI；歐元區 12 月 HICP 初值（彙整來源）", "ADP 美東 08:15（台北 21:15）。歐元區通膨初值日期以 Eurostat 公告為準", "美國數據日程（https://wallstreetlesson.com/economic-calendar）；歐洲數據彙整（http://Traderinput.com/terminal/macro/releases/）"], ["2027-01-07（四）", "美國初領失業金、11 月貿易帳；台灣 12 月 CPI（推估時點）", "美國數據美東 08:30（台北 21:30）。台灣 CPI 依主計總處「次月第 5 個工作日」慣例約在本日前後，未查得 2027 年確定公布日，標示待公告、不列確定日期", "美國數據彙整（http://Traderinput.com/terminal/macro/calendar/）；主計總處公布慣例（https://eng.stat.gov.tw/News_NoticeCalendar_Content_EN_temp.aspx?MetaI_D=166&year=2025&n=4011）"], ["2027-01-08（五）", "美國 12 月非農就業報告；台灣 12 月及全年進出口統計", "非農美東 08:30（台北 21:30），BLS 官方排程。台灣財政部 16:00 公布 12 月出口（財政部先估 876 億～912 億美元、年增 40%～46%）", "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；財政部出口預估彙整（https://n.yam.com/Article/20261209839091）"], ["2027-01-09（六）", "中國 12 月 CPI／PPI（預估時點）", "依 NBS 約每月 9 日 09:30 北京時間慣例推估，2027 年官方日曆尚未公布，標示待確認；週六公布屬中國慣例", "中國 CPI 日程彙整（https://www.financecalendar.com/china-cpi/）"], ["2027-01-10（日）", "美中關稅休戰到期（非交易日）", "是否延長未正式宣布，見 A3", "工商時報（https://www.ctee.com.tw/news/20261216701244-430801）"], ["2027-01-11（一）", "東京休市（成人之日）；ETF 配息發放", "00981A 配息發放（每單位 0.47 元，12/16 除息）、00713 配息發放（每單位 1.25 元，12/21 除息）。註：昨日版曾列 00981A 每單位 0.16 元，經查證更正為 0.47 元", "東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）；00981A 配息彙整（https://wantrich.chinatimes.com/search/復華台灣科技優息/1）；00713 除息（https://money.udn.com/money/story/5618/9911644）"], ["2027-01-12（二）", "查無已確認重大事件", "未查得已公布之央行決議、MSCI／FTSE 調整、新股上市櫃或法說會確定日期；美國 CPI 為 1/13（部分彙整誤列 1/12，以 BLS 官方 1/13 為準）", "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）"], ["2027-01-13（三）", "美國 12 月 CPI；00919、00918 配息發放", "CPI 美東 08:30（台北 21:30），BLS 官方排程。00919 每單位 1.25 元、00918 每單位 1.55 元發放", "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"], ["2027-01-14（四）", "美國 12 月 PPI；00929 配息發放", "PPI 美東 08:30（台北 21:30），BLS 官方排程。00929 每單位 0.38 元發放", "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"], ["2027-01-15（五）", "美國 12 月零售銷售、進出口物價指數", "美東 08:30（台北 21:30）公布；零售銷售日期經彙整來源列示，以 Census 公告為準；進出口物價為 BLS 官方排程", "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；零售銷售排程彙整（http://Traderinput.com/terminal/macro/releases/）"], ["2027-01-16（六）", "週末休市；月曆區間截止", "查無已確認重大事件。區間外預告：1/18 美股 MLK 日休市、東京成人之日已列 1/11；1/20 台指期 1 月合約結算；1/26～1/27 FOMC 會議、1/27 決議；2/09 MSCI 季度審核公布、3/01 生效", "Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）；MSCI 官方審核日期（https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf）"]], "sourceUrl": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"}, {"heading": "第22章、提前一個月重要日子月曆（2026-12-17～2027-01-16，逐日）（表2）", "rows": [["項目", "調整方式與本期狀態", "原文連結"], ["MSCI 季度指數審核", "每年 2、5、8、11 月審核，公布後約 3 週、於生效日前一營業日收盤後實施，被動基金通常在生效前一交易日尾盤集中調整。本區間（12/17～1/16）無 MSCI 公布或生效日：2026 年 11 月審核已於 12/01 生效，下一次為 2027-02-09 公布、2027-03-01 生效。追蹤 MSCI 台灣指數的 ETF（如 00878 追蹤 MSCI 台灣 ESG 永續高股息精選 30 指數，12/01 已生效：納第一金、永豐金、群聯，刪中租-KY、長榮）依 MSCI 時程調整，與 FTSE 系列不同日", "MSCI 官方審核日期（https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf）；00878 換股彙整（https://www.ffrich.com/etf/etf-rebalance-0050-0056-00878-2026-12/）"], ["FTSE Russell／臺灣指數系列（0050、0056、0051、0052 所追蹤）", "富時羅素與臺灣指數公司合編，季審核以審核基準日市值、流動性等篩選；本期 2026-12-04 公告、以 11/23 資料為基準，12/18 收盤後生效、12/21 起適用新名單。候補名單自公告日起生效，成分股在下次定審前被刪除時依序遞補。被動買賣盤集中在 12/18 尾盤，尾盤量價易放大", "聯合報（https://money.udn.com/money/story/5618/9920733）；Newtalk（https://newtalk.tw/news/view/2026-12-04/1075488）"], ["0050（臺灣 50 指數）", "1 進 1 出：納入 1301 台塑、刪除 2449 京元電子；候補依序 3661 世芯-KY、2801 彰銀、1326 台化、2207 和泰車、2379 瑞昱。無過渡期，12/18 收盤後一次生效；追蹤同一指數的 006208 同步調整。京元電子同步轉入臺灣中型 100 指數", "TVBS（https://news.tvbs.com.tw/money/4060839）；Newtalk（https://newtalk.tw/news/view/2026-12-04/1075488）"], ["0056（臺灣高股息指數）", "5 進 5 出：納入 6669 緯穎、6213 聯茂、3706 神達、6505 台塑化、5269 祥碩；刪除 2454 聯發科、2105 正新、3711 日月光投控、2880 華南金、2886 兆豐金。以預估股息殖利率選股，本次電子權重升至約 60%。設 5 個交易日過渡期：12/21、22、23、24、28 逐日以過渡權重分段調整，避免單日全數換股衝擊；被動買賣因此分散在該 5 日、非僅 12/18 尾盤", "財訊彙整（https://money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2453520002&PU=0009）；聯合報（https://udn.com/news/amp/story/123006/9921716）"], ["其他同批 FTSE 系列", "0051（中型 100）4 進 4 出：納 2466 冠西電、3406 玉晶光、2449 京元電子、2855 統一證，刪 2467 志聖、1301 台塑、7610 聯友金屬-創、6949 沛爾*-創。0052（資訊科技）2 進 1 出：納冠西電、玉晶光，刪志聖。同為 12/18 收盤後生效", "聯合報（https://money.udn.com/money/story/5618/9920733）"], ["00713（特選高股息低波動，非 FTSE 系列）", "臺灣指數公司特選指數，12/16 公布 15 進 15 出、12/17 起生效、8 個交易日過渡期逐日調整權重，與 0056 的 5 日過渡不同；完整名單以指數公司公告為準", "今周刊（https://www.businesstoday.com.tw/article/category/183013/post/202612160089/）"], ["期貨結算", "台指期 12 月合約已於 2026-12-16 結算；下一個月合約結算日為 2027-01-20（每月第 3 個週三），不在本區間內，區間內無台指期月結算。美股四巫日為 12/18（見月曆）", "四巫日說明（https://admiralmarkets.com/education/articles/fundamental-analysys/triple-witching-18-december-2026-nasdaq-100-anthropic）"]], "sourceUrl": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"}, {"heading": "第23章、產業趨勢與未來市場展望（短中長線情境）", "rows": [["情境/期間", "假設數字", "受惠", "承壓", "驗證指標", "來源"], ["短線（1~3 個月）：AI 長約撐、消費去庫存", "NAND 合約價 2027Q1 季跌 0~5%；DRAM 合約漲幅收斂；Fed 2027-01 升息機率約 82%（期貨推算，12/15 採樣）", "HBM、PCB/CCL、AI 伺服器供應鏈", "NAND 通路、面板 NB、汽車、營建高殖利率股", "1 月記憶體合約價、美光財報、12/17 台灣央行/ECB/BOJ 決議、0050/0056 12/18 換股", "TrendForce 12/16（https://www.trendforce.com/research/download/RP261216WI）；昨日底稿升息機率章"], ["中線（3~12 個月）：獲利兌現與否決定估值", "2027 上市獲利年增 28%（2,650 點）→預估本益比 13.9 倍；下修一成→15.5 倍；主計總處估 2027 GDP 成長 6.51%、出口 1.1135 兆美元", "台積電/先進封裝、載板、電力設備", "通用記憶體、中國曝險高者（中國 PMI 49.4 收縮）", "月營收、景氣燈號是否退出紅燈、製造業營業氣候測驗點、中國 PMI", "主計總處預測彙整（https://ec.ltn.com.tw/article/breakingnews/5655520）；efrontrade（https://efrontrade.com/2026/12/taiex-2065-point-drop-2027-forward-pe.html）"], ["長線（1~3 年）：AI 資本支出與集中度風險", "美國四大 CSP 2026/2027 AI 資本支出估 7,990 億/1.14 兆美元（Bloomberg 統計轉述）；巴菲特指標上市櫃口徑約 400%+", "半導體設備、HBM、散熱/電源", "高估值權值股（台積電股價淨值比 7.49 倍）、地緣與出口管制曝險", "CSP 資本支出指引、HBM 售罄期間是否縮短、巴菲特指標與燈號背離", "經濟日報 12/15（https://money.udn.com/money/story/5607/9941779）；Vocus 巴菲特指標（https://vocus.cc/article/6b139ef7fd89780001305bfc）"]], "sourceUrl": "https://www.trendforce.com/research/download/RP261216WI"}, {"heading": "第24章、正在研發的新技術", "rows": [["日期", "技術／發表者", "內容重點", "研發階段", "與台股供應鏈關聯判讀", "原文連結"], ["2026-12-16", "STMicroelectronics「ST Lumiere」光互連平台", "整合 InP 雷射、矽光子、BiCMOS、eNVM 四項技術，並取得 Almae 的 InP／雷射技術授權、研發人才與既有產能，目標解決 AI 基礎設施銅互連瓶頸、轉向光互連", "平台發表／產能擴充規劃期，尚非已量產出貨證明", "光通訊、矽光子、CPO、雷射與高速連接器供應鏈受惠方向；台廠若切入光引擎封測、基板與散熱，屬中長線題材", "GlobeNewswire 轉載原文（https://idc.chase.com/newspublic/story?article=359a3629796e402b&controller=newspublic&action=search&module=default）"], ["2026-12-15", "Simplexity Robotics（智簡動力）iX 輪臂具身 AI 機器人", "24 個主動自由度（不含手）、模組化力控雙臂、可選 NVIDIA Thor 端側算力、1,700Wh 雙電池熱插拔；公司稱超市前置倉分揀每台每小時最高 450 件、準確率逾 98%", "產品發表／已在特定場域部署宣稱階段，規模量產與營收未查證", "機器人關節、力感測、伺服馬達、邊緣 AI 模組、電池與電源管理供應鏈；屬應用驗證期，訂單能見度需另查", "AI NewsCove 報導（https://ainewscove.com/news/18734/）"], ["2026-12-12", "PsiQuantum × GlobalFoundries 矽光子量子運算合作擴大", "合作延長並擴大三年，PsiQuantum 預期至 2029 年底累計投入約 3.6 億美元，於紐約州先進廠區開發／製造大規模容錯量子電腦用光子與電子積體電路", "研發製造合作／中間測試系統階段，容錯量子電腦未量產", "矽光子晶圓代工、光子封裝、測試與低溫／控制電子供應鏈；台灣以封測、光通訊零組件間接受惠為主，時程長", "SEMICON GLOBAL 報導（https://semiconglobal.org/articles/three-year-expansion-advances-silicon-photonics-for-quantum-computing-mxkb3hyj）"], ["2026-12-12", "Beacon Photonics 矽整合雷射平台", "完成 2,000 萬美元種子輪，將稀土光增益整合進低損耗矽光子電路，目標量子運算、AI 基礎設施光鏈路、國防與感測；稱已與商用矽晶圓代工廠合作並取得早期客戶合約", "種子輪／由研發轉向初期商業生產準備期", "矽光子、雷射光源、晶圓代工與光封裝鏈；若光源整合成功，將壓縮傳統光模組組裝價值、提升晶圓級封裝重要性", "SEMICON GLOBAL 報導（https://semiconglobal.org/articles/beacon-shifts-silicon-laser-platform-toward-production-after-20-million-round-mxkb3fde）"], ["2026-12-10", "Micron 車規 LPDDR6 送樣", "宣稱率先出貨已驗證樣品的車規 LPDDR6，採 1γ 節點，系統記憶體頻寬逾 2 TB/s、較同級 LPDDR5X 約高 80%，供 ADAS、robotaxi、車載 AI 與實體 AI／機器人平台評估", "合格樣品送樣／客戶平台評估期，尚未等同車廠量產導入", "記憶體、車用電子、AI 邊緣運算與先進封裝測試鏈；台廠記憶體與模組、車用供應鏈需觀察規格採用與價格週期", "GlobeNewswire／TradingView 原文（https://www.tradingview.com/news/globenewswire:9f0b9ac57094b:0-micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/）"], ["2026-12-10", "Synopsys Sentaurus II AI 半導體設計平台", "結合 TCAD、Ansys 多物理模擬、physics-AI 替代模型與 agentic workflows，支援新元件架構、3D 堆疊與 HBM 整合；公司稱設計空間探索可擴大最高 100 倍（公司自報比較）", "早期存取客戶階段，首批功能預計 2027 年初一般可用", "EDA、IP、HBM／3D IC 設計與驗證鏈；有助台廠先進製程與先進封裝設計效率，但 EDA 授權成本與出口管制為變數", "PolicyNow 報導（https://www.policynow.org/technology-and-innovation/synopsys-ai-powered-chip-design-platform）"], ["2026-12-09", "Rapidus DREAM 2nm 數位孿生製造平台", "於 SEMICON Japan 發表 Digital Reinvention Engine for Autonomous Manufacturing，結合數位孿生、AI 與製程模擬，在實際晶圓廠導入前評估流程變更；報導指可能使用 NVIDIA AI／Omniverse，但 Rapidus 官方公告未明載 NVIDIA", "平台發表／廠區基礎設施建置期，模擬精度與節省效益未公開查證", "半導體設備、廠務自動化、AI 模擬軟體與 2nm 競局；對台積電等先進製程為競爭監測項，短期不直接形成台廠訂單", "Igor's Lab 報導（https://www.igorslab.de/en/rapidus-dream-japan-digital-factory-twins-nvidia-2nm-chip-manufacturing/）"]], "sourceUrl": "https://idc.chase.com/newspublic/story?article=359a3629796e402b&controller=newspublic&action=search&module=default"}, {"heading": "第25章、新的學術論文（2026-12-09～2026-12-16）", "rows": [["日期", "論文（期刊／平台）", "重點", "DOI／arXiv ID（已查出版頁）", "與台股供應鏈關聯判讀", "原文連結"], ["2026-12-16", "Learning charges without a global solver（Nature Computational Science）", "ByteDance Seed 提出機器學習勢能方法，不解全域方程組即可指派原子電荷，利於熔鹽與電池介面等電荷重分布顯著的系統模擬", "DOI：10.1038/s43588-026-01083-w", "AI for Science、材料／電池研發軟體；有助縮短電池與半導體材料模擬週期，台灣材料與電池廠可評估導入", "Nature 出版頁（https://www.nature.com/articles/s43588-026-01083-w）"], ["2026-12-15", "Where the Interconnect Time Goes in MoE Decode — from System-on-Wafer to Scale-Out Clusters（arXiv）", "以 boundness 歸因 MoE 解碼時間至運算、記憶體、網路傳輸／延遲與同步；指出複製共享專家、dispatch 方式與投機解碼為 fabric 尺寸設計槓桿", "arXiv:2612.24012（無期刊 DOI，以 arXiv ID 標示）", "AI 伺服器互連、交換器、光通訊、晶圓級系統與先進封裝；支持互連頻寬／延遲仍為 AI 叢集關鍵瓶頸的供應鏈邏輯", "arXiv 出版頁（https://arxiv.org/abs/2612.24012v1）"], ["2026-12-15", "Context-aware battery lifetime prediction across heterogeneous aging scenarios（arXiv）", "MetaLife 情境感知框架，於 707 顆電芯、8 個公開資料集驗證，整體 MAPE 14.9%（對照最佳模型 16.1%），訓練時間由數小時降至約一分鐘", "arXiv:2612.23565（無期刊 DOI，以 arXiv ID 標示）", "電池電芯研發、BMS、儲能與電動車供應鏈；早期壽命預測可降低測試成本，利於台廠電池／儲能產品開發", "arXiv 出版頁（https://arxiv.org/abs/2612.23565v1）"], ["2026-12-14", "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones（arXiv）", "在 Snapdragon 8 Elite 手機上全端側運行 MiniCPM-o 4.5 全雙工全模態推論；自適應視覺處理降低並行 CPU 解碼延遲 28.8%，protocol-aware 執行減少每 SPEAK 單位 CPU forwards 52.0%", "arXiv:2612.21977（無期刊 DOI，以 arXiv ID 標示）", "手機 SoC、NPU、記憶體、散熱與端側 AI 軟體鏈；端側多模態若普及，拉動高階手機晶片與 LPDDR 規格升級", "arXiv 出版頁（https://arxiv.org/abs/2612.21977v1）"], ["2026-12-13", "Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries（Nature Communications）", "相變電解液受衝擊時動態調整力學性質，衝擊測試顯示電壓降最低、溫升最小，目標相容既有液態電解液產線並提升安全性", "DOI：10.1038/s41467-026-80963-1", "電池材料、電解液、儲能與電動車安全鏈；若可量產導入，對台灣電池材料與儲能系統為安全差異化方向", "Nature Communications 出版頁（https://www.nature.com/articles/s41467-026-80963-1）"], ["2026-12-12", "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors（arXiv；註明已投稿 IEEE Transactions on Electron Devices）", "石墨烯離子 ECRAM 人工突觸元件的物理式緊湊電路模型，於 Keysight ADS 實作並以兩種離子聚合物膜厚元件量測驗證", "arXiv:2612.19609（無期刊 DOI，以 arXiv ID 標示）", "神經形態運算、存算一體、EDA 模型與新興記憶體；屬早期元件／模型階段，台灣半導體研發可長期追蹤", "arXiv 出版頁（https://arxiv.org/abs/2612.19609v1）"], ["2026-12-12", "Extracellular Electron Transfer Coupled with Thiosulfate Metabolism Enables Selective Lithium Leaching from Spent Lithium-Ion Battery（Environmental Science & Technology）", "硫代硫酸鹽增強 S. oneidensis MR-1 對廢 NCM622 的選擇性鋰生物浸出：5 天鋰浸出由 7.00% 升至 71.37%、Ni/Co/Mn 浸出低於 3.2%，優化條件達 96.87%", "DOI：10.1021/acs.est.6c14810", "電池回收、鋰資源、環保製程與生技供應鏈；台灣電池回收與材料廠可評估低能耗選擇性回收路線，惟實驗室規模至量產仍待驗證", "ACS 出版頁（https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c14810/5492986/Extracellular-Electron-Transfer-Coupled-with）"]], "sourceUrl": "https://www.nature.com/articles/s43588-026-01083-w"}, {"heading": "第26章、判讀摘要", "rows": [["主軸", "本週訊號", "對台股供應鏈的含意"], ["光互連／矽光子", "ST Lumiere、Beacon 矽整合雷射、PsiQuantum 矽光子合作同週出現，MoE 論文亦指出互連為解碼瓶頸", "光通訊、CPO、矽光子封測與高速連接為中長線主軸，須分辨平台發表與實際訂單"], ["記憶體／端側 AI", "Micron LPDDR6 送樣與手機全模態端側推論論文呼應", "高頻寬低功耗記憶體、手機／車用 SoC、散熱與電源管理規格升級"], ["電池安全與回收", "相變電解液、MetaLife 壽命預測、選擇性鋰生物浸出三篇同週", "電池材料、儲能、回收鏈由產能競賽轉向安全、壽命預測與資源回收差異化"], ["製造與設計 AI", "Synopsys Sentaurus II、Rapidus DREAM", "EDA 與智慧製造軟體價值提升；先進製程競爭由節點擴及設計／製造模擬能力"]]}, {"heading": "第27章、台指期夜盤（2027 年 1 月合約）", "rows": [["時間", "報價", "漲跌（vs 日盤結算 36,914）", "備註", "來源"], ["15:00 開盤", "36,896 點", "-18 點", "夜盤開盤價", "CubeLV（https://cubelv.com/share/6d10b2a59cd7d19eb622c2c7/12-16-%E4%B8%89-%E5%A4%9C%E7%9B%A4%E5%8F%B0%E6%8C%87%E6%9C%9F%E7%95%B6%E6%B2%96%E7%AD%96%E7%95%A5-%E6%97%A5%E7%9B%A4%E5%A4%A7%E6%BC%B2764%E9%BB%9E%E6%94%B636-867-%E5%A4%9C%E7%9B%A437）"], ["17:36", "37,014 點", "+100 點", "夜盤高 37,073、低 36,853", "同上"], ["17:49", "36,979 點", "+65 點", "小台 36,988（+74）、微台 36,979（+65）", "工商時報（https://www.ctee.com.tw/news/20261216701910-430202）"], ["晚間（時間未標）", "36,989 點", "+75 點", "一度挑戰 37,000", "工商時報（https://www.ctee.com.tw/news/20261216701468-430202）"], ["約 21:30", "查無可驗證報價", "—", "不以 17:49 價冒充 21:30 價", "—"]], "sourceUrl": "https://cubelv.com/share/6d10b2a59cd7d19eb622c2c7/12-16-%E4%B8%89-%E5%A4%9C%E7%9B%A4%E5%8F%B0%E6%8C%87%E6%9C%9F%E7%95%B6%E6%B2%96%E7%AD%96%E7%95%A5-%E6%97%A5%E7%9B%A4%E5%A4%A7%E6%BC%B2764%E9%BB%9E%E6%94%B636-867-%E5%A4%9C%E7%9B%A437"}, {"heading": "附錄：主要來源", "rows": [["出處", "連結"], ["證交所 MI_INDEX 類股/大盤", "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"], ["證交所 BFI82U 三大法人金額", "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"], ["證交所 T86 三大法人買賣超（逐日回溯）", "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json（https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json）"], ["證交所 MI_MARGN 信用交易", "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json（https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json）"], ["櫃買中心 tpex_index", "https://www.tpex.org.tw/openapi/v1/tpex_index（https://www.tpex.org.tw/openapi/v1/tpex_index）"], ["櫃買中心 tpex_3insti", "https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading（https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading）"], ["期交所三大法人期貨契約", "https://www.taifex.com.tw/cht/3/futContractsDate（https://www.taifex.com.tw/cht/3/futContractsDate）"], ["期交所期貨每日行情", "https://www.taifex.com.tw/cht/3/futDailyMarketReport（https://www.taifex.com.tw/cht/3/futDailyMarketReport）"]], "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"}]}], "sections": [{"heading": "歷史報告 PDF 與圖表包存檔（Drive 公開連結）", "rows": [["時間", "報告", "連結"], ["2026-12-18 03:14", "2026-12-18_0307_重大突發速報.pdf", "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"], ["2026-12-17 20:10", "2026-12-17_2007_重大突發速報.pdf", "https://drive.google.com/file/d/1Mzv13X2buISQNXbehHkLGt_brtKTB5Yu/view?usp=drivesdk"], ["2026-12-17 19:10", "2026-12-17_1907_重大突發速報.pdf", "https://drive.google.com/file/d/1QpxYO_nvhUcAJWUIhpQ5hOpJ0jecuHXP/view?usp=drivesdk"], ["2026-12-17 18:11", "2026-12-17_1807_重大突發速報.pdf", "https://drive.google.com/file/d/1mIjYmTv7mG9RKisjSSHY184r0PxBU6HS/view?usp=drivesdk"], ["2026-12-17 15:11", "2026-12-17_1507_重大突發速報.pdf", "https://drive.google.com/file/d/1vTuaxy1jRCCdarj0_Wg35oBp697LzmMI/view?usp=drivesdk"], ["2026-12-17 12:09", "2026-12-17_1207_重大突發速報.pdf", "https://drive.google.com/file/d/1bWJS5RTvaY68hf0uWS8TKc6BnLqzcPt0/view?usp=drivesdk"], ["2026-12-17 21:30", "2026-12-17_2130_台股與全球市場完整版產業報告.pdf", "https://drive.google.com/file/d/11H-z_VEiZFuHnGbqffGMI5GyjGQnsOj1/view?usp=drivesdk"], ["2026-12-17 21:30", "charts-2026-12-17-2130.zip", "https://drive.google.com/file/d/1WkG2s-C20YTtoFt0faBgOClqAVO-3xK6/view?usp=drivesdk"], ["2026-12-17 09:11", "2026-12-17_0907_重大突發速報.pdf", "https://drive.google.com/file/d/10qsVU83-eg6UVYJ0sgRHsL06Dat-Tbt-/view?usp=drivesdk"], ["2026-12-17 07:34", "charts-2026-12-17-0730.zip", "https://drive.google.com/file/d/1stpgOpzpb702FY0IPitbJU-n-oaBPR41/view?usp=drivesdk"], ["2026-12-17 07:34", "2026-12-17_0730_全球財經早報.pdf", "https://drive.google.com/file/d/1dWxuAcgo-HhI92I2fAIujFYaCUNbWlnB/view?usp=drivesdk"], ["2026-12-17 05:10", "2026-12-17_0507_重大突發速報.pdf", "https://drive.google.com/file/d/1oyV9GtIX9Ofu3_Zb6-OIGEQNNzyZ3P-L/view?usp=drivesdk"], ["2026-12-17 03:09", "2026-12-17_0307_重大突發速報.pdf", "https://drive.google.com/file/d/17Ep5-BzZbfYMZX_oPz5xHjVpSyGSF8io/view?usp=drivesdk"], ["2026-12-17 02:07", "2026-12-17_0207_重大突發速報.pdf", "https://drive.google.com/file/d/1SUQ3mkUQIcy2bNvaobsHAeTWq7ADiq6Y/view?usp=drivesdk"], ["2026-12-16 23:17", "charts-2026-12-16-2130.zip", "https://drive.google.com/file/d/1twbuEfk7yq-XfU07DuJFoHkEVrlAOo2m/view?usp=drivesdk"], ["2026-12-16 23:17", "2026-12-16_2130_台股與全球市場完整版產業報告.pdf", "https://drive.google.com/file/d/1oXFud8PnqB8HpchuO3mNMtNxaeqa3BfQ/view?usp=drivesdk"], ["2026-12-16 22:16", "2026-12-16_2207_重大突發速報.pdf", "https://drive.google.com/file/d/1tAvicCkQ1Y-wsEYK9sQ_MrN_81T10Jo-/view?usp=drivesdk"], ["2026-12-16 15:10", "2026-12-16_1507_重大財經速報.pdf", "https://drive.google.com/file/d/1qvsCJOQ0xDw9R1qzN0t7MHs2gH22Kpbm/view?usp=drivesdk"], ["2026-12-16 14:10", "2026-12-16_1407_重大財經速報.pdf", "https://drive.google.com/file/d/1Vx0FBMllFpzceloYVLNsdnOrPAlXFhIM/view?usp=drivesdk"], ["2026-12-16 13:11", "2026-12-16_1307_重大財經速報.pdf", "https://drive.google.com/file/d/1jzIfdgIHiwPdWkGPr4r3eubEX3Y1kB-r/view?usp=drivesdk"], ["2026-12-16 12:10", "2026-12-16_1207_重大財經速報.pdf", "https://drive.google.com/file/d/1FCRo9k9KECR6hzT4qZ0c_5ad4eXxXnHS/view?usp=drivesdk"], ["2026-12-16 11:12", "2026-12-16_1007_重大財經速報.pdf", "https://drive.google.com/file/d/1zRVo-Uubsepme4-FfPX6S7MLEuCf2AdK/view?usp=drivesdk"], ["2026-12-16 08:23", "charts-2026-12-15-2130.zip", "https://drive.google.com/file/d/18pme0d-u1xxnADQ-oC-Z2ftCXZ1NmFmo/view?usp=drivesdk"], ["2026-12-16 08:23", "2026-12-15_2130_台股與全球市場完整版產業報告.pdf", "https://drive.google.com/file/d/1bGhX7AlRJ4MCtiY3p6YkLoM4J85XnhpO/view?usp=drivesdk"], ["2026-12-16 08:22", "charts-2026-12-16-0730.zip", "https://drive.google.com/file/d/1gVIX2JKF3ntHRY4cxMbBCqcJe70MTBoS/view?usp=drivesdk"], ["2026-12-16 08:22", "2026-12-16_0730_全球財經早報.pdf", "https://drive.google.com/file/d/1l6E50aPLDkfecua_JdegJBs587uvdCdK/view?usp=drivesdk"], ["2026-12-16 08:22", "2026-12-16_0607_重大財經速報.pdf", "https://drive.google.com/file/d/1H3fUr2dTdvEqUZbisD4R5_nsM8ecCfph/view?usp=drivesdk"]], "sourceUrl": "https://drive.google.com/"}]}
+{
+ "title": "站內報告",
+ "updatedAt": "2026-12-21 18:30",
+ "reports": [
+  {
+   "id": "evening-20261221-1830",
+   "title": "探吉晚報（2026-12-21 18:30）",
+   "time": "2026-12-21 18:30",
+   "desc": "加權39,520.69點（+2.82%）全類股皆漲，三大法人買超602.88億元，外資台指期淨空107,488口土洋極度對作。",
+   "pdf": "https://drive.google.com/file/d/1BpKK5K1oTTWHNnAOwmD-92qQfFw-C9KI/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
+  {
+   "id": "flash-20261221-1307",
+   "title": "重大突發速報（2026-12-21 13:07）",
+   "time": "2026-12-21 13:07",
+   "desc": "沙烏地領導聯軍證實胡塞攻擊吉贊工業港碼頭，損壞傷亡未公布；東西方輸油管泵站與吉達港宣稱未證實。",
+   "pdf": "https://drive.google.com/file/d/1hNbsi3EeomhwJvV3rwK64dAEjY2OqP7y/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261221-1007",
+   "title": "重大突發速報（2026-12-21 10:07）",
+   "time": "2026-12-21 10:07",
+   "desc": "UKMTO官方警告256-26／257-26證實荷姆茲海峽散貨船與油輪分別遭不明投射物擊中起火；油輪火勢已撲滅、無傷亡通報，散貨船船員狀況未公布，攻擊者未明。",
+   "pdf": "https://drive.google.com/file/d/1VMzC7cRzpLjvyrlCjRsQ3Z_5B2CK3N8R/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "morning-20261221-0730",
+   "title": "探吉晨報（2026-12-21 07:30）",
+   "time": "2026-12-21 07:30",
+   "desc": "美股連三漲、費半守萬點；台指期夜盤39,571點正價差1,133.62點，外資期現貨極度背離；日本央行升息至1.50%生效，今日0050／0056新成分適用。",
+   "pdf": "https://drive.google.com/file/d/1axcfWo6IKVsmYN6mFtqiW59IMKIJQc_B/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
+  {
+   "id": "flash-20261221-0107",
+   "title": "重大突發速報（2026-12-21 01:07）",
+   "time": "2026-12-21 01:07",
+   "desc": "伊拉克官方證實巴斯拉兩艘油輪遭無人機擊中、無人傷亡；沙烏地領導聯軍證實吉達Khazeen天然氣設施遭無人機攻擊、損壞未公布；伊朗車輛爆炸2死、暗殺說法未獲官方證實。",
+   "pdf": "https://drive.google.com/file/d/1FkD1x4B8i4u0bw_O-g7HBR4xxr1PMqNx/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261220-0107",
+   "title": "重大突發速報（2026-12-20 01:07）",
+   "time": "2026-12-20 01:07",
+   "desc": "伊朗宣稱荷姆茲再增兩艘油輪爆炸起火、12/19累計四艘（未獨立證實）；胡塞宣稱攻擊吉贊三座電站（沙方未證實）；烏克蘭稱襲擊伊爾斯基煉油廠。",
+   "pdf": "https://drive.google.com/file/d/11XWI7x_VChhAhtiuDxM3g0PdIvY84i8M/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261219-0607",
+   "title": "重大突發速報（2026-12-19 06:07）",
+   "time": "2026-12-19 06:07",
+   "desc": "胡塞宣稱攻擊沙烏地能源設施，沙方僅證實吉贊配電站；伊朗宣稱荷姆茲油輪觸雷未獨立證實。",
+   "pdf": "https://drive.google.com/file/d/1iUhnB-U8hbIPcPJgBp6-J_Q4waDo8KXO/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261219-0407",
+   "title": "重大突發速報（2026-12-19 04:07）",
+   "time": "2026-12-19 04:07",
+   "desc": "羅馬尼亞黑海領海三艘商船遭無人機擊中。",
+   "pdf": "https://drive.google.com/file/d/1RLRl-EvFYELtd0Wl-1oTBw48npilmZN2/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-2207",
+   "title": "重大突發速報（2026-12-18 22:07）",
+   "time": "2026-12-18 22:07",
+   "desc": "北海道東方外海／千島群島規模7.2強震（後精算7.4），無海嘯災害疑慮。",
+   "pdf": "https://drive.google.com/file/d/1NeKhmBusjQmGHTmmhoGwo_NSU2l7p3jE/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-1807",
+   "title": "重大突發速報（2026-12-18 18:07）",
+   "time": "2026-12-18 18:07",
+   "desc": "荷姆茲反艦飛彈宣稱未獨立證實；克里米亞大橋攻擊獲俄方證實；印尼強震無海嘯威脅。",
+   "pdf": "https://drive.google.com/file/d/1bc0TVGXRoo3apE6FjqKkcpyS5sjcpBcJ/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "flash-20261218-1207",
+   "title": "重大突發速報（2026-12-18 12:07）",
+   "time": "2026-12-18 12:07",
+   "desc": "克里米亞大橋傳遭烏克蘭攻擊（當時未官方證實，18:07獲俄方證實）。",
+   "pdf": "https://drive.google.com/file/d/11w_dkZDIu7AU3sII7iSfT6HYQwFchwJK/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
+  {
+   "id": "evening-20261218",
+   "title": "探吉晚報（2026-12-18 18:30）",
+   "time": "2026-12-18 18:30",
+   "desc": "台股收盤與換股流量、台指期籌碼、法人分點、庫存與全球重點（輕量版）。",
+   "pdf": "https://drive.google.com/file/d/1MfvSBtP-vqeqJRJpIck_scgvAO6MAB_9/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
+  {
+   "id": "morning-20261218",
+   "title": "探吉晨報（2026-12-18 07:30）",
+   "time": "2026-12-18 07:30",
+   "desc": "美股12/17收盤與台股連動、美光財報、三央行決議、庫存與景氣重點。",
+   "pdf": "https://drive.google.com/file/d/1xR1P8KcfyRSu8QOs_h6JVCFxu4pAyg9g/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
+  {
+   "id": "flash-20261218-0307",
+   "title": "重大突發速報（2026-12-18 03:07）",
+   "time": "2026-12-18 03:07",
+   "desc": "沙烏地攔截兩架朝利雅德胡塞無人機；路透稱伊朗24小時擊中至少八艘油輪創2月以來單日最高。站內表格閱讀，PDF為備份。",
+   "pdf": "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk",
+   "sections": [
+    {
+     "heading": "2026-12-18 03:07 國外：沙烏地攔截兩架朝利雅德地區胡塞無人機；路透稱伊朗24小時擊中至少八艘油輪創2月以來單日最高",
+     "rows": [
+      [
+       "事件",
+       "時間（台灣時間）",
+       "影響方向",
+       "相關族群個股",
+       "來源"
+      ],
+      [
+       "沙烏地聯軍攔截並摧毀兩架胡塞朝利雅德地區無人機，損壞傷亡未公布；路透稱伊朗24小時擊中至少八艘油輪、六艘載原油，為2月以來單日最高（彙總歸因，不重複計數）；伊朗擊落美軍無人機僅為宣稱、未獨立證實",
+       "2026-12-18 00:38至00:44通報；路透2026-12-17 22:50公布",
+       "中東衝突擴及首都地區，油價與航運保險風險溢價維持高檔",
+       "航運、石化、航空",
+       "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"
+      ]
+     ],
+     "sourceUrl": "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"
+    },
+    {
+     "heading": "後續關注",
+     "rows": [
+      [
+       "事件",
+       "時間（台灣時間）",
+       "來源"
+      ],
+      [
+       "沙烏地攔截無人機：攔截地點、損壞傷亡、胡塞方面是否宣稱犯案、沙烏地是否回擊",
+       "待公布",
+       "速報出處注2"
+      ],
+      [
+       "八艘油輪彙總：各船名單與歸因證據、荷姆茲通行與轉運是否受阻、油價與保險費率反應（行情為延遲／盤後資料）",
+       "2026-12-18 07:30探吉晨報彙整",
+       "速報出處注5"
+      ],
+      [
+       "伊朗擊落無人機宣稱：美方回應與殘骸證據",
+       "待公布",
+       "速報出處注8"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "evening-20261217",
+   "title": "探吉晚報（2026-12-17 21:30）",
+   "time": "2026-12-17 21:30",
+   "desc": "台股12/17收盤38,267.23點、籌碼法人分點、庫存、估值與產業展望完整整理（29章）。",
+   "pdf": "https://drive.google.com/file/d/11H-z_VEiZFuHnGbqffGMI5GyjGQnsOj1/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
+  {
+   "id": "morning-20261217",
+   "title": "探吉晨報（2026-12-17 07:30）",
+   "time": "2026-12-17 07:30",
+   "desc": "美股12/16收盤與台股連動、全球重大財經、庫存與景氣重點。",
+   "pdf": "https://drive.google.com/file/d/1dWxuAcgo-HhI92I2fAIujFYaCUNbWlnB/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
+  {
+   "id": "full-20261216",
+   "title": "台股與全球市場完整版（2026-12-16 21:30）",
+   "time": "2026-12-16 21:30",
+   "desc": "台股12/16收盤36,866.52點完整版產業報告，站內表格閱讀。",
+   "pdf": "https://drive.google.com/file/d/1oXFud8PnqB8HpchuO3mNMtNxaeqa3BfQ/view?usp=drivesdk",
+   "sections": [
+    {
+     "heading": "重點摘要",
+     "rows": [
+      [
+       "項目",
+       "最新值",
+       "變化/口徑",
+       "日期",
+       "來源"
+      ],
+      [
+       "加權指數",
+       "36,866.52點",
+       "+764.46點（+2.12%），盤中低34,847.88、高36,947.41，上市成交總計8,955.45億元",
+       "2026-12-16收盤定版",
+       "證交所，見第一章"
+      ],
+      [
+       "櫃買指數",
+       "290.92點",
+       "+10.15點（+3.62%）",
+       "2026-12-16收盤",
+       "櫃買，見第一章"
+      ],
+      [
+       "三大法人現貨（上市）",
+       "買超46.13億元",
+       "外資+0.56億、投信+11.82億、自營商+33.75億",
+       "2026-12-16定案",
+       "證交所，見法人章"
+      ],
+      [
+       "台指期法人",
+       "外資淨空99,571口、投信淨多94,826口",
+       "差4,745口極度對作；12月合約結算價36,834點，1月合約接手",
+       "2026-12-16未平倉",
+       "期交所，見台指期章"
+      ],
+      [
+       "散戶多空比推估",
+       "小台+14.88%、微台+20.50%",
+       "小台由昨-3.50%翻多、微台由+47.34%收斂",
+       "2026-12-16",
+       "期交所推算，見台指期章"
+      ],
+      [
+       "融資融券（上市）",
+       "融資4,196.47億元、融券169,445張",
+       "融資+16.01億、融券-34,175張（-16.78%）",
+       "2026-12-16",
+       "證交所，見融資章"
+      ],
+      [
+       "景氣燈號",
+       "40分紅燈",
+       "較9月41分減1分，連11個月紅燈；領先104.64、同時105.66",
+       "2026-10資料，11/27發布",
+       "國發會，見景氣章"
+      ],
+      [
+       "本益比/巴菲特指標",
+       "本益比約17.82倍；巴菲特335.8%（上市市值/全體GDP非標準混合口徑推算）",
+       "十年年底平均17.06倍、約第50百分位；上市櫃口徑約400~420%",
+       "2026-12-16推算",
+       "見估值章"
+      ],
+      [
+       "全球股市",
+       "日經-0.28%、KOSPI+0.59%、恆生-0.77%",
+       "美股12/15道瓊-1.62%、標普-1.30%、費半-0.52%；12/16盤前期貨反彈",
+       "2026-12-16",
+       "見全球章"
+      ],
+      [
+       "升息機率",
+       "Fed 82.0%、ECB 95.0%、BOJ 96.8%、英國77.17%",
+       "台灣無市場定價機率；口徑與採樣時間不同",
+       "2026-12-15~16採樣",
+       "見央行章"
+      ],
+      [
+       "商品運費",
+       "SCFI 3,715.63點、BDI 3,223點、DDR5 52.50美元",
+       "Brent 83.58、WTI 76.82美元（12/16盤中快照）",
+       "見商品章日期",
+       "見商品章"
+      ],
+      [
+       "庫存/backlog",
+       "HBM售罄至2027~2029；NAND合約價2027Q1估跌0~5%",
+       "DRAM交期18→15週降溫，兩極化",
+       "最新一期",
+       "見庫存章"
+      ],
+      [
+       "重大事件",
+       "川習晶片與台灣段落僅中方紀要未經美方證實",
+       "英國11月CPI年增3.6%低於預期3.7%；美國11月零售銷售21:30公布、實際值截稿未查得",
+       "2026-12-16",
+       "見新聞章"
+      ]
+     ]
+    },
+    {
+     "heading": "第1章、收盤、量能與漲跌家數",
+     "rows": [
+      [
+       "項目",
+       "收盤",
+       "漲跌",
+       "成交值/量",
+       "漲跌家數",
+       "來源"
+      ],
+      [
+       "加權指數",
+       "36,866.52 點",
+       "+764.46（+2.12%）",
+       "總計 8,955.45 億；一般股票 7,768.28 億、47.74 億股",
+       "股票漲 715 家（漲停 30）、跌 281 家（跌停 0）、持平 79 家",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=MS&response=json）"
+      ],
+      [
+       "櫃買指數",
+       "290.92 點",
+       "+10.15（+3.62%）",
+       "約 1,658～1,713 億（口徑不一，見摘要）",
+       "上櫃漲跌家數官方彙總本次 API 失敗（HTTP 525），查無不補造",
+       "櫃買中心（https://www.tpex.org.tw/openapi/v1/tpex_index）"
+      ],
+      [
+       "臺灣50指數",
+       "34,365.90 點",
+       "+634.62（+1.88%）",
+       "—",
+       "—",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "中型100指數",
+       "28,386.19 點",
+       "+959.12（+3.50%）",
+       "中小型反彈強於權值",
+       "—",
+       "同上"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=MS&response=json"
+    },
+    {
+     "heading": "第2章、類股強弱極值（證交所類股指數，2026-12-16）",
+     "rows": [
+      [
+       "排名",
+       "強勢類股",
+       "漲跌%",
+       "弱勢類股",
+       "漲跌%",
+       "來源"
+      ],
+      [
+       "1",
+       "電子零組件",
+       "+4.79%",
+       "玻璃陶瓷",
+       "-1.21%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "2",
+       "電子通路",
+       "+4.71%",
+       "航運",
+       "-1.00%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "3",
+       "光電",
+       "+4.55%",
+       "食品",
+       "-0.84%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "4",
+       "電腦及週邊設備",
+       "+4.51%",
+       "貿易百貨",
+       "-0.77%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "5",
+       "電機機械",
+       "+3.84%",
+       "運動休閒",
+       "-0.64%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "6",
+       "塑膠",
+       "+3.81%",
+       "油電燃氣",
+       "-0.61%",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    },
+    {
+     "heading": "第2章、類股強弱極值（證交所類股指數，2026-12-16）（表2）",
+     "rows": [
+      [
+       "項目",
+       "漲跌%",
+       "備註"
+      ],
+      [
+       "電子工業",
+       "+2.49%",
+       "半導體 +1.93%、通信網路 +2.15%、其他電子 +2.45%"
+      ],
+      [
+       "金融保險",
+       "+0.30%",
+       "明顯落後大盤，土洋在金融股正面對作（見七）"
+      ],
+      [
+       "未含電子",
+       "+0.73%",
+       "電子領軍、非電子跟漲有限"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    },
+    {
+     "heading": "第3章、權值股收盤（證交所每日收盤行情，2026-12-16）",
+     "rows": [
+      [
+       "代號名稱",
+       "收盤（元）",
+       "漲跌（元/%）",
+       "成交量（張）",
+       "成交值（億元）",
+       "來源"
+      ],
+      [
+       "2330 台積電",
+       "2,020.00",
+       "+20.00 / +1.00%",
+       "41,137",
+       "821.6",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2317 鴻海",
+       "212.00",
+       "+6.00 / +2.91%",
+       "51,137",
+       "106.0",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2454 聯發科",
+       "3,510.00",
+       "+155.00 / +4.62%",
+       "13,229",
+       "448.5",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2308 台達電",
+       "971.00",
+       "+52.00 / +5.66%",
+       "20,966",
+       "194.3",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "3711 日月光投控",
+       "492.00",
+       "+9.50 / +1.97%",
+       "27,294",
+       "129.8",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2303 聯電",
+       "82.60",
+       "+2.90 / +3.64%",
+       "98,730",
+       "78.1",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2382 廣達",
+       "264.00",
+       "+5.50 / +2.13%",
+       "13,838",
+       "36.3",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2881 富邦金",
+       "122.50",
+       "+5.00 / +4.26%",
+       "40,284",
+       "48.0",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2882 國泰金",
+       "90.80",
+       "+0.20 / +0.22%",
+       "39,374",
+       "35.2",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2891 中信金",
+       "54.60",
+       "-0.70 / -1.27%",
+       "192,581",
+       "103.2",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2603 長榮",
+       "243.50",
+       "-3.50 / -1.42%",
+       "15,621",
+       "37.4",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2412 中華電",
+       "173.50",
+       "+1.00 / +0.58%",
+       "20,746",
+       "35.9",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "3008 大立光",
+       "4,050.00",
+       "+175.00 / +4.52%",
+       "1,792",
+       "70.1",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "6669 緯穎",
+       "1,505.00",
+       "+135.00 / +9.85%",
+       "6,526",
+       "94.2",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2345 智邦",
+       "1,700.00",
+       "+115.00 / +7.26%",
+       "6,903",
+       "111.8",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2887 台新新光金",
+       "29.35",
+       "+0.10 / +0.34%",
+       "127,885",
+       "36.8",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2883 凱基金",
+       "26.90",
+       "-0.05 / -0.19%",
+       "126,055",
+       "32.6",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2618 長榮航",
+       "44.35",
+       "+1.00 / +2.31%",
+       "53,779",
+       "23.7",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "2409 友達",
+       "22.45",
+       "+2.00 / +9.78%",
+       "202,461",
+       "42.8",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ],
+      [
+       "3481 群創",
+       "31.60",
+       "+2.55 / +8.78%",
+       "133,128",
+       "39.5",
+       "證交所（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json）"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第4章、技術面篩選（Yahoo 日線程式篩選，樣本 70 檔權值/熱門股，非全市場）",
+     "rows": [
+      [
+       "型態",
+       "代號名稱",
+       "收盤",
+       "今日漲跌%",
+       "量比20日",
+       "120日位置",
+       "判讀"
+      ],
+      [
+       "底底高",
+       "2412 中華電",
+       "173.50",
+       "+0.58%",
+       "0.71",
+       "98%",
+       "三段低點 135.0<143.0<156.5"
+      ],
+      [
+       "底底高",
+       "2618 長榮航",
+       "44.35",
+       "+2.31%",
+       "1.21",
+       "50%",
+       "三段低點 39.2<41.2<42.0"
+      ],
+      [
+       "底底高",
+       "2610 華航",
+       "21.50",
+       "+0.00%",
+       "0.86",
+       "34%",
+       "三段低點 19.9<20.0<20.3"
+      ],
+      [
+       "底底高",
+       "1216 統一",
+       "77.40",
+       "-1.28%",
+       "0.81",
+       "47%",
+       "三段低點 72.5<72.6<74.2"
+      ],
+      [
+       "底底高",
+       "3045 台灣大",
+       "129.50",
+       "-1.15%",
+       "1.17",
+       "77%",
+       "三段低點 107.5<118.0<120.5"
+      ],
+      [
+       "底底高",
+       "9933 中鼎",
+       "53.00",
+       "+2.51%",
+       "0.47",
+       "63%",
+       "三段低點 35.6<40.3<41.9"
+      ],
+      [
+       "箱型突破",
+       "2412 中華電",
+       "173.50",
+       "+0.58%",
+       "0.71",
+       "98%",
+       "前20日區間 9.8%，突破前高 173.0；同時底底高"
+      ],
+      [
+       "低檔爆大量",
+       "6753 龍德造船",
+       "118.00",
+       "+3.51%",
+       "4.81",
+       "29%",
+       "收紅"
+      ],
+      [
+       "低檔爆大量",
+       "8033 雷虎",
+       "124.50",
+       "-2.35%",
+       "10.79",
+       "12%",
+       "爆量收黑，賣壓未止，慎防假訊號"
+      ],
+      [
+       "低檔爆大量",
+       "2630 亞航",
+       "30.65",
+       "-4.81%",
+       "13.62",
+       "15%",
+       "爆量收黑，賣壓未止，慎防假訊號"
+      ]
+     ],
+     "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/2330.TW?range=6mo&interval=1d"
+    },
+    {
+     "heading": "第5章、台指期籌碼（結算日，2026-12-16）",
+     "rows": [
+      [
+       "身份別",
+       "多方未平倉",
+       "空方未平倉",
+       "淨額",
+       "較 12/15 變化",
+       "當日交易淨額",
+       "來源"
+      ],
+      [
+       "外資",
+       "6,211 口",
+       "105,782 口",
+       "-99,571 口",
+       "-6,142 口（多單 -7,346、空單 -1,204）",
+       "-8,472 口（多 79,785/空 88,257）",
+       "期交所（https://www.taifex.com.tw/cht/3/futContractsDate）"
+      ],
+      [
+       "投信",
+       "98,642 口",
+       "3,816 口",
+       "+94,826 口",
+       "+2,561 口",
+       "+2,561 口（多 4,389/空 1,828）",
+       "同上"
+      ],
+      [
+       "自營商",
+       "3,123 口",
+       "3,003 口",
+       "+120 口",
+       "-255 口",
+       "-251 口（多 10,923/空 11,174）",
+       "同上"
+      ],
+      [
+       "合計",
+       "107,976 口",
+       "112,601 口",
+       "-4,625 口",
+       "-3,836 口（昨 -789 口）",
+       "-6,162 口",
+       "程式驗算"
+      ]
+     ],
+     "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"
+    },
+    {
+     "heading": "第5章、台指期籌碼（結算日，2026-12-16）（表2）",
+     "rows": [
+      [
+       "契約",
+       "全市場未平倉（推算）",
+       "三大法人淨額",
+       "散戶淨額（推估）",
+       "散戶多空比",
+       "較 12/15",
+       "來源"
+      ],
+      [
+       "小台 MTX",
+       "約 27,984 口",
+       "-4,164 口（外資 +141、自營商 -4,248、投信約 -57 推算）",
+       "+4,164 口",
+       "+14.88%",
+       "昨 -3.50%（淨 -1,124 口），翻多 +18.38pp",
+       "期交所推算（https://purplekiller.histock.tw/futchip）；群益期貨（https://www.capitalfutures.com.tw/zh-tw/financial/globalarticle?contentid=c26121600793&category=all）"
+      ],
+      [
+       "微台 TMF",
+       "約 86,537 口",
+       "-17,740 口（外資 +2,962、自營商 -20,702、投信 0 推算）",
+       "+17,740 口",
+       "+20.50%",
+       "昨 +47.34%（淨 +47,781 口），收斂 -26.84pp",
+       "同上"
+      ],
+      [
+       "合計換算",
+       "小台/4、微台/20",
+       "—",
+       "約 +1,928 口大台等值",
+       "—",
+       "散戶由昨約 +2,108 口微降，但結構由微台轉小台追多",
+       "程式驗算"
+      ]
+     ],
+     "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"
+    },
+    {
+     "heading": "第5章、台指期籌碼（結算日，2026-12-16）（表3）",
+     "rows": [
+      [
+       "項目",
+       "最新值",
+       "變化",
+       "日期/口徑",
+       "來源"
+      ],
+      [
+       "股票期貨三大法人彙總",
+       "查無 2026-12-16 彙總數字（期交所下載介面回「查無資料」，公開整理未刊）",
+       "昨 12/15：外資淨空 261,394 口、投信淨多 5,691 口、自營商淨多 8,166 口，僅供對照、非今日值",
+       "2026-12-16 查無",
+       "期交所（https://www.taifex.com.tw/cht/3/futContractsDate）"
+      ],
+      [
+       "台積電期貨（1 月）夜盤",
+       "2,031 元",
+       "-2 元（vs 開盤參考價）",
+       "2026-12-16 17:57 夜盤盤中",
+       "工商時報期貨夜盤（https://www.ctee.com.tw/news/20261216701910-430202）"
+      ]
+     ],
+     "sourceUrl": "https://www.taifex.com.tw/cht/3/futDailyMarketReport"
+    },
+    {
+     "heading": "第6章、三大法人現貨總額",
+     "rows": [
+      [
+       "法人別",
+       "買進（億元）",
+       "賣出（億元）",
+       "買賣超（億元）",
+       "昨 12/15 定案",
+       "來源"
+      ],
+      [
+       "外資及陸資（不含外資自營）",
+       "3,594.28",
+       "3,593.73",
+       "+0.56",
+       "-89.77",
+       "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"
+      ],
+      [
+       "投信",
+       "367.47",
+       "355.65",
+       "+11.82",
+       "-198.70",
+       "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"
+      ],
+      [
+       "自營商（自行買賣）",
+       "130.85",
+       "137.97",
+       "-7.12",
+       "+7.19",
+       "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"
+      ],
+      [
+       "自營商（避險）",
+       "66.47",
+       "25.61",
+       "+40.86",
+       "-1.86",
+       "證交所 BFI82U（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"
+      ],
+      [
+       "自營商合計",
+       "—",
+       "—",
+       "+33.75",
+       "+5.33",
+       "驗算"
+      ],
+      [
+       "三大法人合計（上市）",
+       "4,159.08",
+       "4,112.95",
+       "+46.13",
+       "-283.14",
+       "證交所"
+      ],
+      [
+       "上櫃三大法人",
+       "—",
+       "—",
+       "約 +70.1（外資約 +34.9、投信約 +5.7、自營商約 +29.6，定案整理口徑）",
+       "—",
+       "CubeLV 定案整理（https://cubelv.com/share/6728908af06fb16281298399/12-16-%E4%B8%89-%E5%8A%A0%E6%AC%8A%E6%BC%B2-2-12-%E4%B8%8A%E5%B8%82%E6%3%95%E4%BA%BA%E8%B2%B7%E8%B6%85-46-1-%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%8A%95%E4%BF%A1%E5%B0%8D%E4%BD%9C）；股數口徑見下"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json"
+    },
+    {
+     "heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）",
+     "rows": [
+      [
+       "代號名稱",
+       "連買天數",
+       "期間累計（張）",
+       "今日買超（張）",
+       "收盤（元）",
+       "來源"
+      ],
+      [
+       "6579 研揚",
+       "12 日",
+       "+518",
+       "+85",
+       "—",
+       "T86"
+      ],
+      [
+       "2368 金像電",
+       "11 日",
+       "+21,569",
+       "+1,244",
+       "—",
+       "T86"
+      ],
+      [
+       "8046 南電",
+       "11 日",
+       "+20,447",
+       "+1,013",
+       "—",
+       "T86"
+      ],
+      [
+       "2540 愛山林",
+       "11 日",
+       "+1,149",
+       "+75",
+       "—",
+       "T86"
+      ],
+      [
+       "1522 堤維西",
+       "11 日",
+       "+957",
+       "+37",
+       "—",
+       "T86"
+      ],
+      [
+       "1256 鮮活果汁-KY",
+       "11 日",
+       "+67",
+       "+3",
+       "—",
+       "T86"
+      ],
+      [
+       "1526 日馳",
+       "10 日",
+       "+206",
+       "+12",
+       "—",
+       "T86"
+      ],
+      [
+       "6698 旭暉應材",
+       "10 日",
+       "+182",
+       "+31",
+       "—",
+       "T86"
+      ],
+      [
+       "6531 愛普*",
+       "8 日",
+       "+6,967",
+       "+1,454",
+       "—",
+       "T86"
+      ],
+      [
+       "6805 富世達",
+       "8 日",
+       "+2,954",
+       "+669",
+       "—",
+       "T86"
+      ],
+      [
+       "2023 燁輝",
+       "8 日",
+       "+1,927",
+       "+47",
+       "—",
+       "T86"
+      ],
+      [
+       "2912 統一超",
+       "8 日",
+       "+1,881",
+       "+272",
+       "—",
+       "T86"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表2）",
+     "rows": [
+      [
+       "代號名稱",
+       "連買天數",
+       "期間累計（張）",
+       "今日買超（張）",
+       "收盤（元）",
+       "來源"
+      ],
+      [
+       "3661 世芯-KY",
+       "13 日",
+       "+1,605",
+       "+48",
+       "—",
+       "T86"
+      ],
+      [
+       "8112 至上",
+       "12 日",
+       "+7,702",
+       "+996",
+       "—",
+       "T86"
+      ],
+      [
+       "2883 凱基金",
+       "11 日",
+       "+98,945",
+       "+40,020",
+       "26.90",
+       "T86"
+      ],
+      [
+       "2395 研華",
+       "11 日",
+       "+5,356",
+       "+542",
+       "—",
+       "T86"
+      ],
+      [
+       "2474 可成",
+       "11 日",
+       "+3,875",
+       "+341",
+       "—",
+       "T86"
+      ],
+      [
+       "2603 長榮",
+       "10 日",
+       "+14,563",
+       "+4,947",
+       "243.50",
+       "T86"
+      ],
+      [
+       "2049 上銀",
+       "10 日",
+       "+1,574",
+       "+47",
+       "—",
+       "T86"
+      ],
+      [
+       "6446 藥華藥",
+       "9 日",
+       "+1,102",
+       "+90",
+       "—",
+       "T86"
+      ],
+      [
+       "2887 台新新光金",
+       "8 日",
+       "+122,607",
+       "+41,385",
+       "29.35",
+       "T86"
+      ],
+      [
+       "6285 啟碁",
+       "8 日",
+       "+12,510",
+       "+2,792",
+       "—",
+       "T86"
+      ],
+      [
+       "2412 中華電",
+       "8 日",
+       "+8,799",
+       "+3,666",
+       "173.50",
+       "T86"
+      ],
+      [
+       "6526 達發",
+       "8 日",
+       "+1,044",
+       "+56",
+       "—",
+       "T86"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表3）",
+     "rows": [
+      [
+       "法人",
+       "買超前 5",
+       "賣超前 5",
+       "來源"
+      ],
+      [
+       "外資",
+       "2409 友達 +33,379；2891 中信金 +28,269；2618 長榮航 +22,901；3481 群創 +19,993；2303 聯電 +17,684",
+       "2887 台新新光金 -33,485；2883 凱基金 -32,188；2890 永豐金 -26,191；3702 大聯大 -13,972；2603 長榮 -7,961",
+       "T86"
+      ],
+      [
+       "投信",
+       "2887 台新新光金 +41,385；2883 凱基金 +40,020；3702 大聯大 +15,482；2610 華航 +8,024；2890 永豐金 +8,008",
+       "2891 中信金 -47,762；2618 長榮航 -20,066；1402 遠東新 -12,764；6505 台塑化 -11,732；2845 遠東銀 -10,232",
+       "T86"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表4）",
+     "rows": [
+      [
+       "代號名稱",
+       "外資（張）",
+       "投信（張）",
+       "合計（張）",
+       "判讀",
+       "來源"
+      ],
+      [
+       "2887 台新新光金",
+       "-33,485",
+       "+41,385",
+       "+7,900",
+       "投信接外資賣壓",
+       "T86"
+      ],
+      [
+       "2883 凱基金",
+       "-32,188",
+       "+40,020",
+       "+7,832",
+       "投信接外資賣壓",
+       "T86"
+      ],
+      [
+       "2891 中信金",
+       "+28,269",
+       "-47,762",
+       "-19,494",
+       "外資接投信賣壓",
+       "T86"
+      ],
+      [
+       "2618 長榮航",
+       "+22,901",
+       "-20,066",
+       "+2,835",
+       "外資接投信賣壓",
+       "T86"
+      ],
+      [
+       "3702 大聯大",
+       "-13,972",
+       "+15,482",
+       "+1,510",
+       "投信接外資賣壓",
+       "T86"
+      ],
+      [
+       "1402 遠東新",
+       "+11,257",
+       "-12,764",
+       "-1,507",
+       "外資接投信賣壓",
+       "T86"
+      ],
+      [
+       "6505 台塑化",
+       "+10,060",
+       "-11,732",
+       "-1,672",
+       "外資接投信賣壓",
+       "T86"
+      ],
+      [
+       "2890 永豐金",
+       "-26,191",
+       "+8,008",
+       "-18,183",
+       "投信接外資賣壓",
+       "T86"
+      ],
+      [
+       "3231 緯創",
+       "+8,639",
+       "-7,834",
+       "+805",
+       "外資接投信賣壓",
+       "T86"
+      ],
+      [
+       "3036 文曄",
+       "-7,826",
+       "+7,221",
+       "-605",
+       "投信接外資賣壓",
+       "T86"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第7章、個股法人連買、極值、土洋對作與同買（上市 T86）（表5）",
+     "rows": [
+      [
+       "代號名稱",
+       "外資（張）",
+       "投信（張）",
+       "合計（張）",
+       "來源"
+      ],
+      [
+       "2409 友達",
+       "+33,379",
+       "+1",
+       "+33,380",
+       "T86"
+      ],
+      [
+       "3481 群創",
+       "+19,993",
+       "+29",
+       "+20,022",
+       "T86"
+      ],
+      [
+       "2317 鴻海",
+       "+12,154",
+       "+260",
+       "+12,414",
+       "T86"
+      ],
+      [
+       "1802 台玻",
+       "+4,797",
+       "+2,883",
+       "+7,680",
+       "T86"
+      ],
+      [
+       "2353 宏碁",
+       "+2,508",
+       "+2,608",
+       "+5,117",
+       "T86"
+      ],
+      [
+       "2337 旺宏",
+       "+4,364",
+       "+457",
+       "+4,821",
+       "T86"
+      ],
+      [
+       "2344 華邦電",
+       "+3,102",
+       "+101",
+       "+3,203",
+       "T86"
+      ],
+      [
+       "2812 台中銀",
+       "+3,105",
+       "+35",
+       "+3,140",
+       "T86"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json"
+    },
+    {
+     "heading": "第8章、融資融券與借券",
+     "rows": [
+      [
+       "項目",
+       "今日餘額",
+       "前日餘額",
+       "增減",
+       "增減%",
+       "日期",
+       "來源"
+      ],
+      [
+       "上市融資（張）",
+       "8,496,831",
+       "8,462,188",
+       "+34,643",
+       "+0.41%",
+       "2026-12-16",
+       "證交所 MI_MARGN（https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json）"
+      ],
+      [
+       "上市融資金額",
+       "4,196.47 億元",
+       "4,180.46 億元",
+       "+16.01 億元",
+       "+0.38%",
+       "2026-12-16",
+       "同上"
+      ],
+      [
+       "上市融券（張）",
+       "169,445",
+       "203,620",
+       "-34,175",
+       "-16.78%",
+       "2026-12-16",
+       "同上"
+      ],
+      [
+       "上櫃融資（張）",
+       "1,880,820",
+       "1,887,851（推算）",
+       "-7,031",
+       "-0.37%",
+       "2026-12-16",
+       "CubeLV 定案整理（https://cubelv.com/share/6728908af06fb16281298399/12-16-%E4%B8%89-%E5%8A%A0%E6%AC%8A%E6%BC%B2-2-12-%E4%B8%8A%E5%B8%82%E6%3%95%E4%BA%BA%E8%B2%B7%E8%B6%85-46-1-%E5%84%84%E5%85%83-%E5%A4%96%E8%B3%87%E6%8A%95%E4%BF%A1%E5%B0%8D%E4%BD%9C）；櫃買中心（https://www.tpex.org.tw/openapi/v1/tpex_index）"
+      ],
+      [
+       "上櫃融資金額",
+       "1,279.10 億元",
+       "1,285.91 億元",
+       "-6.81 億元",
+       "-0.53%",
+       "2026-12-16",
+       "整理（https://purplekiller.histock.tw/futchip）（櫃買中心資料）"
+      ],
+      [
+       "上櫃融券（張）",
+       "23,366",
+       "25,132",
+       "-1,766",
+       "-7.03%",
+       "2026-12-16",
+       "同上"
+      ],
+      [
+       "整體借券餘額",
+       "33,869,166 張（市值 29,775.42 億元）",
+       "33,736,999 張",
+       "+132,167 張",
+       "+0.39%",
+       "2026-12-15（最新一期，12/16 尚未公布）",
+       "玉山證券轉證交所借券表（https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b9CA65588-7155-4A0A-94FE-3611D942EFD3%7d）"
+      ],
+      [
+       "借券賣出餘額",
+       "查無 12/15、12/16 全市場彙總",
+       "12/14 為 17,659,613 張（昨日報告口徑）",
+       "—",
+       "—",
+       "查無不補造",
+       "—"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json"
+    },
+    {
+     "heading": "第9章、業績三率三升、低本益比高殖利率、主力分點/千張大戶/0050 與 0056 分點",
+     "rows": [
+      [
+       "代號名稱",
+       "殖利率",
+       "本益比",
+       "股價淨值比",
+       "12/16 收盤"
+      ],
+      [
+       "2442 新美齊",
+       "25.37%",
+       "2.31",
+       "0.54",
+       "10.80"
+      ],
+      [
+       "5519 隆大",
+       "21.84%",
+       "12.00",
+       "0.70",
+       "17.40"
+      ],
+      [
+       "5225 東科-KY",
+       "20.42%",
+       "11.28",
+       "0.86",
+       "35.30"
+      ],
+      [
+       "2528 皇普",
+       "17.70%",
+       "8.87",
+       "0.92",
+       "16.95"
+      ],
+      [
+       "1432 大魯閣",
+       "15.33%",
+       "2.68",
+       "1.08",
+       "13.05"
+      ],
+      [
+       "6165 浪凡",
+       "15.15%",
+       "8.05",
+       "1.76",
+       "33.00"
+      ],
+      [
+       "4137 麗豐-KY",
+       "13.91%",
+       "9.52",
+       "1.13",
+       "71.90"
+      ],
+      [
+       "5706 鳳凰",
+       "11.85%",
+       "10.32",
+       "1.76",
+       "38.30"
+      ],
+      [
+       "2536 宏普",
+       "11.27%",
+       "3.99",
+       "0.45",
+       "17.75"
+      ],
+      [
+       "2614 東森",
+       "11.27%",
+       "6.78",
+       "0.77",
+       "10.65"
+      ],
+      [
+       "9946 三發地產",
+       "11.17%",
+       "2.61",
+       "0.56",
+       "12.35"
+      ],
+      [
+       "4915 致伸",
+       "10.89%",
+       "9.85",
+       "0.95",
+       "41.95"
+      ],
+      [
+       "2348 海悅",
+       "10.70%",
+       "9.26",
+       "1.21",
+       "51.40"
+      ],
+      [
+       "2542 興富發",
+       "10.58%",
+       "7.59",
+       "1.53",
+       "37.80"
+      ],
+      [
+       "2539 櫻花建",
+       "10.35%",
+       "8.84",
+       "1.94",
+       "27.05"
+      ],
+      [
+       "2731 雄獅",
+       "10.32%",
+       "8.54",
+       "2.44",
+       "124.00"
+      ],
+      [
+       "2496 卓越",
+       "10.24%",
+       "8.57",
+       "1.11",
+       "48.85"
+      ],
+      [
+       "4763 材料*-KY",
+       "10.20%",
+       "9.93",
+       "1.49",
+       "29.90"
+      ],
+      [
+       "9938 百和",
+       "10.17%",
+       "10.89",
+       "0.66",
+       "29.50"
+      ]
+     ],
+     "sourceUrl": "https://purplekiller.histock.tw/revenue/quarter"
+    },
+    {
+     "heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）",
+     "rows": [
+      [
+       "指標",
+       "數值",
+       "日期/口徑",
+       "來源"
+      ],
+      [
+       "加權指數",
+       "36,866.52 點（+2.12%）",
+       "2026-12-16 收盤",
+       "證交所 MI_INDEX（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "大盤近四季本益比",
+       "17.79 倍（12/11）；按指數比例換算 12/16 約 17.82 倍（推算，獲利分母不變假設）",
+       "上市總市值÷近四季稅後淨利",
+       "efrontrade 12/13（引 Goodinfo）（https://efrontrade.com/2026/12/taiex-2065-point-drop-2027-forward-pe.html）"
+      ],
+      [
+       "2026 預估本益比",
+       "約 17.81 倍（36,866.52÷2,070 點獲利假設）",
+       "假設值，非官方",
+       "同上"
+      ],
+      [
+       "2027 預估本益比",
+       "約 13.91 倍（36,866.52÷2,650 點，需獲利年增 28.02%）；野村口徑 11/30 為 14.2 倍（EPS 預估 2,905.7 元，不同分母）",
+       "假設值，兩來源分母不同不可混算",
+       "同上；Gate 轉野村投信（https://www.gate.com:443/zh-tw-us/news/detail/taiwan-stock-index-signals-potential-bottom-with-142x-forward-pe-ratio-on-17957712）"
+      ],
+      [
+       "機構口徑對照",
+       "大都會投信稱回檔後本益比約 13 倍、低於均值 16 倍（12/15，預估口徑未揭露分母）",
+       "與近四季 17.8 倍口徑不同，並列不取平均",
+       "經濟日報 12/15（https://money.udn.com/money/story/5607/9941779）"
+      ],
+      [
+       "個股中位數（證交所 BWIBBU 12/16 自行計算）",
+       "本益比中位數 14.48 倍（872 檔有效）、殖利率中位數 3.09%、股價淨值比中位數 1.34 倍",
+       "上市個股截面中位數，非市值加權大盤值",
+       "證交所 BWIBBU 12/16（https://www.twse.com.tw/rwd/zh/afterTrading/BWIBBU_d?date=20261216&selectType=ALL&response=json）"
+      ],
+      [
+       "台積電 2330",
+       "收 2,020 元、本益比 20.56 倍、殖利率 1.09%、股價淨值比 7.49 倍",
+       "12/16 BWIBBU",
+       "同上"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    },
+    {
+     "heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）（表2）",
+     "rows": [
+      [
+       "年份",
+       "2016",
+       "2017",
+       "2018",
+       "2019",
+       "2020",
+       "2021",
+       "2022",
+       "2023",
+       "2024",
+       "2025"
+      ],
+      [
+       "年底本益比（倍）",
+       "15.27",
+       "15.08",
+       "13.90",
+       "19.52",
+       "19.55",
+       "13.76",
+       "11.69",
+       "20.63",
+       "19.21",
+       "21.98"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    },
+    {
+     "heading": "第10章、台股本益比河流圖與巴菲特指標（2026-12-16 新增後第一封，規格落實）（表3）",
+     "rows": [
+      [
+       "項目",
+       "數值",
+       "口徑/日期",
+       "來源"
+      ],
+      [
+       "上市公司總市值",
+       "120 兆 7,040.14 億元（12/11，指數 36,814.39）；按指數比例推算 12/16 約 120.87 兆元",
+       "僅上市、不含上櫃；推算值標明",
+       "中央社引證交所 12/11（https://www.cna.com.tw/news/afe/202612110262.aspx）"
+      ],
+      [
+       "上市市值對照點",
+       "11/27 128.80 兆元、12/04 134.26 兆元",
+       "證交所週統計",
+       "中央社 12/04（https://www.cna.com.tw/news/afe/202612040215.aspx）"
+      ],
+      [
+       "GDP 分母（2026 預測）",
+       "1 兆 869 億美元（主計總處 11/27 預測，成長 13.28%）；以 12/15 USD/TWD 33.118 換算約 36.00 兆元",
+       "全年預測值，非已實現；匯率換算為本素材推算",
+       "東森財經引主計總處（https://fnc.ebc.net.tw/fncnews/headline/223791）"
+      ],
+      [
+       "巴菲特指標（上市/2026 預測 GDP）",
+       "約 335.8%（120.87÷36.00，推算）",
+       "分子僅上市、分母為全體預測GDP，屬非標準混合口徑，完整上市櫃口徑約400~420%對照",
+       "本素材計算，輸入如上"
+      ],
+      [
+       "巴菲特指標（上市櫃口徑對照）",
+       "2026-05 初逼近 500%（歷史高）、12 月初約 400~420%（作者粗估，上市櫃約 143 兆元÷GDP 34~35 兆元）",
+       "與上市-only 口徑不同，不可混算",
+       "Vocus 巴菲特指標整理 12/12（https://vocus.cc/article/6b139ef7fd89780001305bfc）"
+      ],
+      [
+       "美國對照",
+       "約 225%（2026Q3，Statista 口徑）；262%（2026-06 底，Fed Z.1 非金融企業市值/GDP）；295%（同日上市公司市值口徑）",
+       "三口徑並列",
+       "同上 Vocus；巴菲特指標說明（Fed Z.1）（https://buffettonlineschool.com.tw/buffett-indicator/）"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    },
+    {
+     "heading": "第11章、各產品庫存水位與 backlog 專欄",
+     "rows": [
+      [
+       "產品",
+       "庫存水位",
+       "上升/下降與幅度",
+       "backlog/RPO/book-to-bill",
+       "交期",
+       "判讀",
+       "資料日期/頻率",
+       "來源"
+      ],
+      [
+       "DRAM",
+       "三星/SK hynix 記憶體庫存 Q3 估 <10 天；PC 通路部分 >6 個月、手機通路約 2 個月（12/16 韓媒引業界）；Micron 存貨 103.72 億美元/129 天",
+       "DDR5 16Gb 現貨 12/16 約 52.50~53.33 美元，近一週約 -6.5%、四週 -10.9%；DDR4 8Gb 現貨 39.80~40.143 美元，10 月底高點以來約 -14.3~15.4%、週均連 9 週跌；11 月 DDR4 8Gb 合約價 28 美元月增僅 +1.8%",
+       "SK hynix LTA 鎖 2027-28 產能逾 50%、DRAM/HBM 需求至 2029 售罄；Micron RPO 約 1,340 億美元（全產品）",
+       "18 週（11 月底）→15 週（12/14），平衡約 8 週",
+       "上游原廠緊、下游通路去庫存；現貨跌與交期縮短互相驗證，邊際降溫",
+       "現貨 12/15~12/16 日頻；TrendForce 週報 12/16；財報季頻",
+       "TrendForce DRAM 週報 12/16（https://www.trendforce.com/research/download/RP261216WI）；韓媒 12/16（https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650061.html）；現貨彙整（https://iandeeptech.com/en/micron-stock-outlook-hbm-vs-conventional-dram-lta/）"
+      ],
+      [
+       "NAND",
+       "通路/模組廠庫存過高拋售；SanDisk 存貨約 30.2 億美元；原廠因 eSSD 需求庫存低",
+       "512Gb TLC 現貨 10.069 美元（12/07 採樣，單週 -20.46%、兩週約 -27%）；128Gb MLC 11 月合約價 28.2 美元月跌 8%，23 個月來首跌；TrendForce 估 2027Q1 合約價季跌 0~5%",
+       "SanDisk RPO 889 億美元、長約涵蓋 FY27 約 50% bits；Kioxia CY2027 售罄；主要廠約半數 2027 產能已長約分配",
+       "eSSD 16 週→12 週（12/07），預期 2027Q1 回 8 週",
+       "消費去庫存、企業長約撐；價格壓力大於 DRAM",
+       "現貨週頻 12/07、12/09 發布；展望 12/16",
+       "TrendForce NAND 現貨 12/09（https://www.trendforce.com/news/2026/12/09/insights-memory-spot-price-update-512gb-tlc-nand-wafer-spot-prices-tumble-20-46-amid-inventory-sell-offs）；韓媒 12/16 NAND 展望（https://www.joongangenews.com/news/articleView.html?idxno=571540）"
+      ],
+      [
+       "HBM",
+       "單獨庫存天數未揭露（查無）",
+       "查無統一序列；2027 混合價估由 1.67 美元/Gb 升至 3.70 美元/Gb（+122%，TrendForce 中點，次級彙整）",
+       "SK hynix 至 2029 售罄；三星 2027 售罄；Micron CY2027 絕大部分已協議",
+       "無統一週數，以售罄期間表達",
+       "最緊缺，與通用 DRAM 分化",
+       "2026Q3 季頻；價格展望 12/16 彙整",
+       "TrendForce/法說彙整（https://insights.trendforce.com/p/weekly-radar-014）；HBM 價格彙整（https://iandeeptech.com/en/micron-stock-outlook-hbm-vs-conventional-dram-lta/）"
+      ],
+      [
+       "GPU/AI 伺服器",
+       "NVIDIA 存貨 397.24 億美元（10/25）",
+       "季增約 25.8%（新平台備貨）",
+       "Dell AI backlog 1,323 億美元季增 39.3%、book-to-bill 約 2.74 倍（推算）；NVIDIA 供應承諾 3,900 億美元",
+       "GPU 30~40 週（12/07）",
+       "訂單強、交期邊際縮短；留意輝達暫停中國合規晶片出貨（12/15 路透）對中國 CSP 庫存的影響，TrendForce 12/16 指中國 CSP 伺服器記憶體庫存堆積",
+       "季頻；交期週頻",
+       "TrendForce B300 交期（https://www.trendforce.com/news/2026/11/25/news-nvidia-b300-lead-times-reportedly-hit-40-weeks-rtx-60-may-face-delays-as-memory-supply-tightens/）；TrendForce 12/16（https://www.trendforce.com/research/download/RP261216WI）"
+      ],
+      [
+       "PCB/CCL",
+       "台光電 2383 Q3 存貨天數 64.3 天（推算）",
+       "較 Q2 68.1 天減 3.8 天",
+       "北美 PCB book-to-bill 3 個月 1.60、1 個月 1.54；1~10 月訂單年增 70.8%",
+       "高層板 16~20 週以上",
+       "庫存降+訂單升=缺貨漲價訊號",
+       "2026-10 月頻",
+       "IPC 北美 PCB（https://www.electronics.org/news-release/north-american-pcb-industry-posts-strong-year-over-year-growth-october）"
+      ],
+      [
+       "面板",
+       "NB 品牌庫存過高、部分需至少兩季去化；週數未揭露",
+       "Q4 採購季減：TV 7~8%、MNT 約 9.6%、NB 約 25% 以上",
+       "未揭露，採購大減顯示訂單弱",
+       "未揭露",
+       "去庫存，NB 最弱",
+       "2026-12-07",
+       "TrendForce 面板 12/07（https://www.trendforce.com/news/2026/12/07/insights-early-december-panel-prices-tv-mnt-nb-prices-hold-steady-nb-demand-may-remain-weak-into-early-2027）"
+      ],
+      [
+       "鋼鐵",
+       "中國 21 城五大鋼材社會庫存 779 萬噸（12/10）",
+       "較 11/30 減 2.6%、連 6 旬降",
+       "一般鋼材未揭露",
+       "未查得",
+       "減產支撐去庫存、需求弱",
+       "12/10 旬頻",
+       "SteelOrbis（https://www.steelorbis.com/steel-news/latest-news/stocks-of-main-finished-steel-products-in-china-down-26-in-early-december-1497572.htm）"
+      ],
+      [
+       "石化",
+       "PVC 華東+華南社會庫存 81.13 萬噸（12/03）；EG 歷史低位",
+       "PVC 月減 3.16%、年減 23.39%",
+       "未揭露",
+       "未揭露；PVC 開工率 60.17%",
+       "低庫存+弱採購",
+       "12/03~12/10 週頻",
+       "同上鋼鐵/石化彙整（昨日底稿 [17]）"
+      ],
+      [
+       "銅",
+       "三所合計 1,128,484 噸（COMEX 占 67%、SHFE 僅 40,060 噸）",
+       "合計年增約 71%；SHFE 週增 33.52%",
+       "ICSG 估 2026 盈餘 10.4 萬噸、2027 盈餘 36.8 萬噸",
+       "未揭露",
+       "總量高但區域緊（上海不足 1 天消費）",
+       "LME 日頻至 12/15",
+       "ING/LME 彙整（https://think.ing.com/articles/hold-commodities-outlook-2027-aluminium-supply-pressures-to-ease-in-2027）"
+      ],
+      [
+       "鋁",
+       "LME 209,425 噸約全球 1 天需求；中國社會庫存 44.5 萬噸",
+       "LME 近 30 天 -7.6%、較年初 -59%",
+       "ING 估 2026 短缺約 100 萬噸、2027 盈餘約 60 萬噸",
+       "現金升水 218 美元/噸",
+       "實物最緊",
+       "12/07~12/11",
+       "ING 鋁展望（https://think.ing.com/articles/hold-commodities-outlook-2027-aluminium-supply-pressures-to-ease-in-2027）"
+      ],
+      [
+       "原油",
+       "美國商業原油 424.6 百萬桶（低於 5 年均值 0.8%）；SPR 267.1 百萬桶",
+       "美國週增 2.4 百萬桶連 5 增；IEA 11 月全球庫存減 38 百萬桶",
+       "IEA 估 2026Q4~2027 轉盈餘",
+       "不適用",
+       "美國偏寬、全球緩衝薄；12/16 EIA 週報於台北深夜公布、本素材截稿前未取得，不補造",
+       "EIA 週頻至 12/04；IEA 月頻",
+       "IEA 12 月油市報告（https://www.iea.org/reports/oil-market-report-december-2026）"
+      ],
+      [
+       "天然氣",
+       "美國工作氣 3,811 Bcf（高於 5 年均值 4.7%）；歐盟儲氣 57.5% 滿",
+       "美國週減 23 Bcf；歐盟較 5 年均值低 19.6pp",
+       "查無",
+       "歐盟約 122 天 cover",
+       "美寬歐緊",
+       "EIA 週頻；GIE 日頻 12/13",
+       "同上 IEA/EIA 彙整（昨日底稿 [19]）"
+      ],
+      [
+       "貨櫃運輸",
+       "閒置運力約 28.7 萬 TEU 占船隊 0.8%；延誤綁住逾 8%",
+       "準班率 46.6% 月減 3.7pp",
+       "在手訂單 17.21 百萬 TEU=船隊 50.0%",
+       "晚到平均 6.34 天",
+       "短期緊、長期供給過剩風險；SCFI 12/11 3,715.63 點週漲 3.03% 與短期緊一致",
+       "2026-12-08/10 月；SCFI 週頻 12/11",
+       "SCFI 工商時報（https://www.ctee.com.tw/news/20261211701608-430503）；貨櫃 orderbook 見昨日底稿 [20]"
+      ],
+      [
+       "汽車",
+       "美國新車庫存 298 萬輛、92 天（2026 最高）",
+       "月增 2.1%、天數 89→92 天",
+       "統一 RPO 查無；Tesla 庫存 11 天",
+       "高價車 112 天最重",
+       "整體供過於求、日系緊",
+       "11 月月頻",
+       "Cox Automotive（https://www.coxautoinc.com/insights/november-2026-new-vehicle-inventory/）"
+      ],
+      [
+       "消費電子",
+       "Apple 存貨 145.4 億美元（零組件 104.5 億）；手機晶片庫存 153 天；PC 通路記憶體部分 >6 個月（12/16）",
+       "Apple 存貨年增 154%、零組件年增 392%",
+       "Apple 採購承諾 897 億美元；Arrow book-to-bill 遠高於 1、backlog 至 2027 年中",
+       "MCU 部分 40~52 週",
+       "預防性囤料、去庫存壓力在手機/PC",
+       "Q3 季頻；通路 12/16",
+       "韓媒 12/16 通路庫存（https://biz.newdaily.co.kr/site/data/html/2026/12/16/2026121650061.html）；Apple 10-K 見昨日底稿 [20]"
+      ]
+     ],
+     "sourceUrl": "https://www.trendforce.com/research/download/RP261216WI"
+    },
+    {
+     "heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）",
+     "rows": [
+      [
+       "項目",
+       "2026-10",
+       "2026-09",
+       "變化",
+       "燈號/判讀",
+       "來源"
+      ],
+      [
+       "綜合判斷分數",
+       "40 分",
+       "41 分",
+       "-1 分",
+       "紅燈（38~45 分），自 2025-12 連 11 紅、史上最長",
+       "東森財經 11/27（https://fnc.ebc.net.tw/fncnews/headline/223789）；鉅亨網（https://news.cnyes.com/news/id/6673800）"
+      ],
+      [
+       "領先指標（不含趨勢）",
+       "104.64",
+       "約 104.16（發布日序列值）",
+       "+0.46%",
+       "續升；建築開工、外銷訂單、員工淨進入率、股價上升，實質半導體設備進口等 3 項下滑",
+       "同上"
+      ],
+      [
+       "同時指標（不含趨勢）",
+       "105.66",
+       "約 105.26",
+       "+0.38%",
+       "續升；實質海關出口、工業生產、加班工時帶動",
+       "同上"
+      ],
+      [
+       "落後指標",
+       "105.89",
+       "105.07",
+       "+0.82 點",
+       "發布日序列（次級整理，源自國發會）",
+       "Plutus 總經指標（國發會整理）（https://plutus-ui.pages.dev/macro/）"
+      ]
+     ],
+     "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"
+    },
+    {
+     "heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）（表2）",
+     "rows": [
+      [
+       "構成項目",
+       "10 月年增率/水準",
+       "9 月",
+       "燈號變化"
+      ],
+      [
+       "製造業營業氣候測驗點",
+       "98.94 點",
+       "101.79 點（上修值）",
+       "黃紅→綠（-1 分，唯一減分項）"
+      ],
+      [
+       "機械及電機設備進口值年增率",
+       "+114.8%",
+       "+82.2%",
+       "不變（紅燈區）"
+      ],
+      [
+       "工業生產指數年增率",
+       "+30.5%",
+       "+20.0%",
+       "不變"
+      ],
+      [
+       "製造業銷售量指數年增率",
+       "+22.4%",
+       "+15.1%",
+       "不變"
+      ],
+      [
+       "海關出口值年增率",
+       "+67.9%",
+       "+67.6%",
+       "紅燈"
+      ],
+      [
+       "股價指數年增率",
+       "+74.1%",
+       "+86.0%",
+       "紅燈（收斂）"
+      ],
+      [
+       "批發零售餐飲營業額年增率",
+       "+36.1%",
+       "+36.9%",
+       "紅燈"
+      ],
+      [
+       "工業及服務業加班工時年增率",
+       "+5.3%",
+       "+5.8%",
+       "黃紅燈"
+      ],
+      [
+       "貨幣總計數 M1B 年增率",
+       "+7.0%",
+       "+7.2%",
+       "綠燈"
+      ]
+     ],
+     "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"
+    },
+    {
+     "heading": "第12章、景氣燈號與趨勢專欄（2026-12-16 新增後第一封，規格落實）（表3）",
+     "rows": [
+      [
+       "國家/地區",
+       "製造業 PMI",
+       "前月",
+       "服務業 PMI",
+       "前月",
+       "判讀",
+       "來源"
+      ],
+      [
+       "美國（ISM）",
+       "55.4",
+       "55.5",
+       "55.8",
+       "54.5",
+       "雙擴張；服務新訂單 61.9 為 2021-12 以來最高，製造價格指數 70.2 仍高",
+       "ISM 服務業 PR Newswire 12/03（https://tools.prnewswire.com:443/en-us/live/7802/release/20261203LA09630?filter=7802）"
+      ],
+      [
+       "中國（官方）",
+       "49.4",
+       "49.3",
+       "非製造業 49.7（服務業分項 49.7）",
+       "49.7（50.0）",
+       "連 2 月收縮；高技術製造業 50.9 連 22 月擴張",
+       "國家統計局 11/30（https://www.stats.gov.cn/sj/sjjd/202611/t20261130_1965954.html）；中央社（https://www.cna.com.tw/news/acn/202611300024.aspx）"
+      ],
+      [
+       "日本（S&P Global 終值）",
+       "53.6",
+       "53.3",
+       "50.9",
+       "51.7",
+       "製造強（半導體/電子）、服務放緩；綜合 51.7",
+       "Reuters 服務業終值（https://www.reuters.com/markets/asia/japans-services-expansion-slows-six-month-low-november-pmi-shows-2026-12-03/）"
+      ],
+      [
+       "歐元區（HCOB 初值）",
+       "52.9",
+       "52.7",
+       "51.2",
+       "51.4",
+       "綜合 51.7 連 5 月擴張；德國綜合 55.0、法國 46.2 分化",
+       "FXStreet HCOB 初值（https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-arrives-higher-than-expected-at-529-in-november-202611230904）"
+      ]
+     ],
+     "sourceUrl": "https://fnc.ebc.net.tw/fncnews/headline/223789"
+    },
+    {
+     "heading": "第13章、亞股（2026-12-16 收盤）",
+     "rows": [
+      [
+       "指數",
+       "收盤",
+       "漲跌",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "日經225",
+       "58,033.11點",
+       "-165.10點（-0.28%）",
+       "12/16收盤，盤中一度跌近1,400點",
+       "優分析（https://admin.uanalyze.com.tw/articles/1730263844）；Money&Banking（https://en.moneyandbanking.co.th/2026/294706/）"
+      ],
+      [
+       "韓國KOSPI",
+       "5,039.69點",
+       "+29.65點（+0.59%）",
+       "12/16收盤，三星電子+1.34%、SK海力士+1.82%，外資賣超約9,385億韓元",
+       "優分析（https://admin.uanalyze.com.tw/articles/1730263844）"
+      ],
+      [
+       "香港恆生",
+       "21,956.81點",
+       "-169.55點（-0.77%）",
+       "12/16收盤",
+       "Money&Banking（https://en.moneyandbanking.co.th/2026/294706/）；finanzen.ch（https://www.finanzen.ch/nachrichten/aktien/asian-shares-mostly-lower-as-ai-worries-persist-1036843494）"
+      ],
+      [
+       "上證綜指",
+       "3,622.14點",
+       "-5.43點（-0.15%）",
+       "12/16收盤",
+       "鉅亨網（https://news.cnyes.com/news/id/6694799）"
+      ],
+      [
+       "深證成指",
+       "10,806.19點",
+       "+34.32點（+0.32%）",
+       "12/16收盤；創業板指2,359.21點（+1.29%）",
+       "鉅亨網（https://news.cnyes.com/news/id/6694799）；群益期貨（https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26121600726）"
+      ],
+      [
+       "滬深300（參考）",
+       "查無點位",
+       "+3.88點（+0.10%）",
+       "12/16收盤，來源僅給漲跌",
+       "etoday（https://www.etoday.co.kr/news/view/2661845）"
+      ],
+      [
+       "澳洲S&P/ASX 200",
+       "8,721.80點",
+       "-1.32%",
+       "12/16收盤，連四跌，銀行股拖累",
+       "finanzen.ch（https://www.finanzen.ch/nachrichten/aktien/asian-shares-mostly-lower-as-ai-worries-persist-1036843494）"
+      ],
+      [
+       "台股加權（略列）",
+       "36,866.52點",
+       "+764.46點（+2.12%）",
+       "12/16收盤，盤中低34,847.88點V轉",
+       "優分析（https://admin.uanalyze.com.tw/articles/1730263844）；自由財經（https://ec.ltn.com.tw/article/breakingnews/5674856）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/1730263844"
+    },
+    {
+     "heading": "第14章、歐股（2026-12-16 盤中）",
+     "rows": [
+      [
+       "指數",
+       "點位",
+       "漲跌",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "STOXX Europe 600",
+       "630.42點",
+       "-0.68%",
+       "12/16 10:47 UTC（台北18:47）快照，較12/15收盤634.71點",
+       "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）"
+      ],
+      [
+       "德國DAX",
+       "24,933.86點",
+       "-0.83%",
+       "同上10:47 UTC；12:16歐洲午盤彙整約-0.8%（無點位）",
+       "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）；investingLive（https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/）"
+      ],
+      [
+       "英國FTSE 100",
+       "10,532.74點",
+       "-0.68%",
+       "同上10:47 UTC",
+       "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）"
+      ],
+      [
+       "法國CAC 40",
+       "8,039.72點",
+       "-1.04%",
+       "同上10:47 UTC；12:16歐洲午盤彙整約-1.0%（無點位）",
+       "Cave of X（https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/）；investingLive（https://investinglive.com/news/investinglive-european-session-wrap-dollar-keeps-climbing-as-stocks-stay-on-shaky-ground/）"
+      ]
+     ],
+     "sourceUrl": "https://blog.caveofx.com/a-surprise-decline-in-european-economic-data-and-anticipation-of-us-retail-sales-figures/"
+    },
+    {
+     "heading": "第15章、美股、費半、VIX、美元與台幣",
+     "rows": [
+      [
+       "項目",
+       "最新值",
+       "漲跌",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "道瓊工業",
+       "47,713.51點",
+       "-786.04點（-1.62%）",
+       "12/15收盤，連五跌、2026年轉負",
+       "SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）；Samuel & Co（https://www.samuelandcotrading.com/morning-market-brief-16-december-2026-uk-inflation-last-word-boe/）"
+      ],
+      [
+       "標普500",
+       "6,893.46點",
+       "-91.12點（-1.30%）",
+       "12/15收盤，連兩日收在7,000點下",
+       "Samuel & Co（https://www.samuelandcotrading.com/morning-market-brief-16-december-2026-uk-inflation-last-word-boe/）"
+      ],
+      [
+       "那斯達克綜合",
+       "23,106.43點",
+       "-202.32點（-0.87%）",
+       "12/15收盤，2026年轉負",
+       "TradeTank（https://tradetank66.substack.com/p/daily-global-macro-morning-note-7fe）"
+      ],
+      [
+       "費城半導體SOX",
+       "8,840.19點",
+       "-45.89點（-0.52%）",
+       "12/15收盤，盤中曾漲約2.7%後翻黑",
+       "ODaily（https://www.odaily.news/en/post/5214451）"
+      ],
+      [
+       "道瓊期貨",
+       "查無點位（12:50 UTC）",
+       "+0.19%",
+       "12/16盤前12:50 UTC（台北20:50）",
+       "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）"
+      ],
+      [
+       "標普500期貨",
+       "查無點位（12:50 UTC）；07:22美東約7,000點",
+       "+0.72%（12:50 UTC）；+0.58%（07:22美東）",
+       "12/16盤前，兩時點分列",
+       "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）；SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"
+      ],
+      [
+       "那斯達克100期貨",
+       "查無點位（12:50 UTC）；07:22美東26,315點",
+       "+1.46%（12:50 UTC）；+1.15%（07:22美東）",
+       "12/16盤前，晶片股領漲",
+       "investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）；SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"
+      ],
+      [
+       "SOX盤前",
+       "SOX指數本身盤前點位查無；代理ETF SOXQ 72.44美元",
+       "SOXQ +4.02%",
+       "12/16 08:19美東（台北21:19）SOXQ盤前，僅為代理、非SOX指數",
+       "Finnhub SOXQ（https://finnhub.io/?q=%22SOXQ%22）"
+      ],
+      [
+       "VIX",
+       "25.40（12/15收盤）；24.49（盤前）",
+       "收盤+3.21%；盤前-3.58%",
+       "盤前為12/16 07:22美東",
+       "SwingFolio（https://swingfolio.com/daily/us/2026-12-16/morning）"
+      ],
+      [
+       "美元指數DXY",
+       "106.31",
+       "+0.55%",
+       "12/16盤前快照（來源未註精確時區時刻），21個月高點附近；12/15收盤105.81",
+       "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"
+      ],
+      [
+       "USD/TWD新台幣",
+       "33.098元",
+       "升2分（台幣升值0.06%）",
+       "12/16台北外匯收盤，開33.13、高33.086、低33.19，台北及元太總成交22.985億美元",
+       "中央社（https://www.cna.com.tw/news/aie/202612160280.aspx）；中央銀行（https://www.cbc.gov.tw/tw/lp-645-1.html）"
+      ]
+     ],
+     "sourceUrl": "https://swingfolio.com/daily/us/2026-12-16/morning"
+    },
+    {
+     "heading": "第16章、相關公司今日動向",
+     "rows": [
+      [
+       "公司",
+       "價格／事件",
+       "漲跌／細節",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "台積電ADR（TSM）",
+       "317.41美元收盤；盤前327.24美元",
+       "收盤-1.79%（前收323.20美元）；盤前+3.10%",
+       "12/15收盤；12/16 08:20美東盤前",
+       "Finnhub TSM（https://finnhub.io/?q=%22TSM%22）"
+      ],
+      [
+       "輝達（NVDA）",
+       "119.22美元收盤；盤前121.40美元",
+       "收盤-3.56%（前收123.62美元，年內低點附近）；盤前+1.83%",
+       "12/15收盤；12/16 08:20美東盤前",
+       "Finnhub NVDA（https://finnhub.io/?q=%22NVDA%22）"
+      ],
+      [
+       "輝達中國出貨",
+       "暫停可合法售中晶片出貨",
+       "涵蓋L20、RTX Pro 5000、RTX Pro 6000D等四款；取消12月RTX Pro 5500小量出貨與256卡機架系統（聚合算力恐逾出口限制）；原因與期限未明、公司未公開回應；商務部長Lutnick 12/17參院銀行委員會作證",
+       "Reuters引兩名知情人士，12/15報導、12/16刊出",
+       "The Hindu（Reuters）（https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece）"
+      ],
+      [
+       "甲骨文（ORCL）",
+       "108.32美元收盤；盤前110.94美元",
+       "收盤+9.86%（前收98.60美元）；盤前+2.42%",
+       "12/15收盤（財報12/14盤後）；12/16 08:20美東盤前，退款揭露在12/15收盤後",
+       "Finnhub ORCL（https://finnhub.io/?q=%22ORCL%22）"
+      ],
+      [
+       "甲骨文退款133億美元",
+       "退還客戶預付款約133億美元",
+       "短期負債65億＋長期68億＝133億美元；因美國11月新出口規則限制中國企業經第三國遠端使用先進AI晶片，部分合約取消；133億僅為受影響合約總值一小部分（客戶預付預留產能款）；公司稱已以合規新約替換部分產能、部分條件更佳，CFO稱已彌補全部價值差額；RPO自6,640億降至6,380億美元（11月底）；退款額高於FY2027上半雲端基礎設施淨預收款119億美元；FY2027資本支出估900–950億美元",
+       "12/15收盤後SEC申報揭露，FT 12/16報導",
+       "Times of India（https://timesofindia.indiatimes.com/technology/technology-news/oracle-to-refund-13-3-billion-after-us-tightens-rules-on-chinese-ai-labs-using-nvidia-chips-abroad-asked-if-chinese-firms-use-oracles-gpus-co-founder-larry-ellison-told-us-lawmakers-i-dont-know-the-/articleshow/136792254.cms）；Makkler（https://makkler.com/labs/news/c/oracle-to-refund-13-3-billion-in-customer-advances-after-us-rule-jx47k7）"
+      ],
+      [
+       "其他AI／晶片盤前",
+       "AMD、美光、博通、英特爾、Marvell、Anthropic上漲",
+       "盤前彙整：AMD +2.91%至427.91美元、美光+3.62%至770.16美元、博通+2.04%至357.10美元、英特爾+2.96%至52.84美元、Marvell +3.45%至154.30美元、Anthropic +3.98%至134.36美元（時點未註明，與08:20美東Finnhub快照不同源，不混算）；12:50 UTC另一彙整AMD +5.38%、Arm +5.22%、NVDA +1.79%",
+       "12/16盤前兩彙整分列",
+       "TTM Financial（https://ttm.financial/news/1199029129）；investin.news（https://investin.news/newsfeeds/flash/f-9fdb3915e4fe3477）"
+      ],
+      [
+       "意法半導體／亞馬遜",
+       "供應雷射晶片多年期合約",
+       "意法半導體歐股盤中約+5.6%，合約含認股權證、亞馬遜可提高持股；金額僅稱數十億美元級（multibillion）、精確值查無",
+       "12/16公布",
+       "TTM Financial（https://ttm.financial/news/1199029129）；Buy-Side Briefings（https://buy-side-briefings.vercel.app/briefings/markets/2026-12-16-morning）"
+      ]
+     ],
+     "sourceUrl": "https://finnhub.io/?q=%22TSM%22"
+    },
+    {
+     "heading": "第17章、美債殖利率（最新）",
+     "rows": [
+      [
+       "年期",
+       "殖利率",
+       "變化",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "2年",
+       "4.677%",
+       "-1.4bp",
+       "12/16盤中12:07快照（來源未註時區）；12/15收盤約4.683%",
+       "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）；Morningstar／Dow Jones（https://www.morningstar.com/news/dow-jones/202612161928/us-futures-rebound-as-investor-sentiment-remains-mixed）"
+      ],
+      [
+       "10年",
+       "4.843%",
+       "+0.4bp",
+       "同上12:07快照；12/15收盤4.839%（Yahoo快照）／4.8372%（盤末快照），差0.18bp為採樣時點不同",
+       "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"
+      ],
+      [
+       "30年",
+       "5.245%",
+       "+0.2bp",
+       "同上12:07快照；12/15收盤5.243%",
+       "OrderFlowFutures（https://orderflowfutures.com/en/sessions/nq/2026-12-16）"
+      ]
+     ],
+     "sourceUrl": "https://orderflowfutures.com/en/sessions/nq/2026-12-16"
+    },
+    {
+     "heading": "第18章、商品與運費",
+     "rows": [
+      [
+       "項目",
+       "最新值",
+       "變化",
+       "採樣口徑",
+       "原文連結"
+      ],
+      [
+       "SCFI上海出口集裝箱運價指數",
+       "3,715.63點",
+       "週漲109.19點（+3.03%），連三週漲",
+       "2026-12-11週頻（最新一期，週五公布）；歐洲線4,707美元/FEU（+15.9%）、地中海6,639美元/FEU（+9.5%）、美西5,899美元/FEU（-3.2%）、美東8,115美元/FEU（+0.2%）",
+       "朝鮮日報英文版（https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/）；FacoHub（https://facohub.com/news/faco/206408）"
+      ],
+      [
+       "BDI波羅的海乾散貨指數",
+       "3,223點",
+       "-16點（-0.5%）",
+       "2026-12-15日頻（12/16倫敦約13:00 GMT公布值查無，採最新已查得12/15）；BCI 5,078點、BPI 2,374點、BSI 1,950點",
+       "FXBus（https://www.fxbus.com/en/news/20261215225713921587.html）；OilPriceAPI（https://www.oilpriceapi.com/freight-api）"
+      ],
+      [
+       "Brent原油",
+       "83.58美元/桶",
+       "+1.52%",
+       "12/16 12:27 UTC同源快照；12/15收盤81.92美元（-3.37%）",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "WTI原油",
+       "76.82美元/桶",
+       "+1.49%",
+       "同上12:27 UTC；12/15收盤76.08美元（-1.86%）",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "航空燃油（IATA全球平均）",
+       "130.86美元/桶",
+       "週跌9.5%（前週144.61美元/桶）",
+       "截至2026-12-11當週週頻（最新一期）；亞太與大洋洲127.14美元/桶",
+       "Travel Market News（https://travelmarketnews.com/cathay-pacific-fuel-surcharge-cut-16-december-2026）；Gate（https://www.gate.com:443/news/detail/global-aviation-fuel-prices-drop-nearly-10-this-week-to-13086barrel-26282240）"
+      ],
+      [
+       "DDR5 16Gb現貨",
+       "52.50美元",
+       "本週均價53.27美元、週跌5.1%；較11/19高點60.67美元跌13.5%",
+       "2026-12-16 DRAMeXchange現貨（晶片，非模組）",
+       "MemWatcher（https://memwatcher.com/briefs/week-2026-51）；朝鮮日報英文版（https://www.chosun.com/english/industry-en/2026/12/16/C4U6OEL2WVDO5GYALO32DLT4RY/）"
+      ],
+      [
+       "NAND 512Gb TLC晶圓現貨",
+       "10.069美元",
+       "單週-20.46%（前週12.659美元、-8.18%）",
+       "2026-12-07當週週頻（最新已查得，12/16當日值查無，不補造）",
+       "VLSI.kr（https://www.vlsi.kr/en/nand-spot-collapse-20pct-en/）"
+      ],
+      [
+       "黃金",
+       "3,656.24美元/盎司",
+       "-1.28%",
+       "12/16 12:27 UTC同源快照（現貨口徑）；12/15期貨收盤3,719.30美元（+0.80%），口徑不同不可直接相減",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "白銀",
+       "42.161美元/盎司",
+       "-1.43%",
+       "同上12:27 UTC",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "鉑金",
+       "1,284.37美元/盎司",
+       "-1.61%",
+       "同上12:27 UTC",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "鈀金",
+       "876.90美元/盎司",
+       "-2.08%",
+       "同上12:27 UTC，貴金屬中最弱",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "銅",
+       "11,690.60美元/噸（約5.302美元/磅）",
+       "+0.58%",
+       "同上12:27 UTC",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "鋁",
+       "2,682.24美元/噸",
+       "+0.60%",
+       "同上12:27 UTC",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ]
+     ],
+     "sourceUrl": "https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/"
+    },
+    {
+     "heading": "第19章、各主要央行升／降息機率（精確值保留小數，不四捨五入）",
+     "rows": [
+      [
+       "央行／會議",
+       "升息機率（精確值）",
+       "不變／降息",
+       "來源性質與採樣",
+       "原文連結"
+      ],
+      [
+       "Fed下次（2027-01-27，升1碼至4.25%–4.50%）",
+       "82.0%",
+       "不變18.0%、降息查無（兩者合計100.0%）",
+       "期貨定價：30天聯邦基金期貨依CME FedWatch方法推算，2026-12-16 11:34 UTC（台北19:34）；Reuters同日報導約82%（整數），12/15為82.7%、12/16 09:11 UTC另一彙整80.4%，時點不同分列不混用",
+       "KairoTick（https://kairotick.com/markets/fed-rate-probability.html）；Reuters（https://www.reuters.com/business/goldman-sachs-shifts-fed-rate-hike-forecast-january-after-williams-remarks-2026-12-16/）；BTCC彙整CME（https://www.btcc.site/en-US/academy/strategy-analysis/us-core-ppi）"
+      ],
+      [
+       "ECB（2026-12-17，存款利率2.50%升至2.75%）",
+       "95.0%",
+       "不變5.0%、降息0.0%",
+       "市場定價：€STR OIS期貨隱含利率2.74%（+24.3bp），2026-12-16 12:09 UTC；12/15另一源93.2%、12/16 00:00另一源100.0%，快照差異大，採最新12:09 UTC值且不宣稱100%",
+       "CondorEdge（https://condoredge.com/central-banks/ecbwatch）；CentralBank.watch（https://centralbank.watch/european-central-bank/）；RateProbability（https://rateprobability.com/ecb）"
+      ],
+      [
+       "日本央行BOJ（2026-12-18，1.25%升至1.50%）",
+       "96.8%",
+       "不變／降息精確值查無",
+       "市場定價（來源未註明OIS或期貨細項），2026-12-15報導；12/14 OIS約96%、12/12預測市場Polymarket 99.65%為不同市場與日期，不混用；Reuters調查70位經濟學家全數預期升1碼（調查，非機率）",
+       "XInvestNews（https://xinvestnews.com/news/usd-jpy-near-162-as-boj-hike-expectations-leave-rate-gap-intact/）；Korra（https://www.korra.finance/posts/boj-week-the-yen-the-rupiah-the-10-year-2026-12-15）；Chronopin（https://www.chronopin.com/pin/22166/bank-of-japan-priced-at-99-to-raise-rate-to-1-5-on-december-18）"
+      ],
+      [
+       "英國央行（2026-12-17，Bank Rate 4.00%升至4.25%）",
+       "77.17%",
+       "不變22.83%、降息0.00%（合計100.00%）",
+       "市場定價：隱含變動+19.65bp，2026-12-16 11:08:53 UTC（台北19:08，英國11月CPI公布後）；Reuters引LSEG約78%（整數）、CPI公布前近90%",
+       "MorfeusPro（https://morfeuspro.com/tools/forex/bank-of-england-meeting-dates）；Global Banking & Finance（Reuters）（https://www.globalbankingandfinance.com/sterling-slips-november-inflation-data-dampens-boe-rate-hike/）"
+      ],
+      [
+       "台灣央行（2026-12-17，重貼現率2.00%）",
+       "期貨／市場定價精確機率查無",
+       "調查占比：升半碼至2.125%為63.6%、升1碼9.1%、不變近三成（工商時報金融業者問卷，12/14報導，樣本數未揭露）；彭博調查29位經濟學家18位預期升半碼、11位不變（人數占比非市場機率，不換算成機率宣稱）",
+       "調查（非期貨、非市場定價）",
+       "數位時代引工商時報（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；經濟日報引彭博（https://money.udn.com/money/story/5599/9943273）；鉅亨網（https://news.cnyes.com/news/id/6694929）"
+      ]
+     ],
+     "sourceUrl": "https://kairotick.com/markets/fed-rate-probability.html"
+    },
+    {
+     "heading": "第20章、近半年序列可用來源說明（供趨勢圖）",
+     "rows": [
+      [
+       "序列",
+       "可用來源",
+       "頻率／區間說明",
+       "連結"
+      ],
+      [
+       "美股指數、SOX、VIX、DXY、美債10／30年、貴金屬、油、銅、TSM／NVDA／ORCL等個股",
+       "Yahoo Finance chart API日線（逐代號替換，range=6mo、interval=1d）；本機2026-12-16 07:30早報series.json已含上述序列約127–130筆（2026-06-16至12-15）",
+       "日頻，依實際交易日日期軸繪製；12/16盤前值為快照、非日線收盤，圖上須另標採樣時點",
+       "Yahoo Finance chart API範例（https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d）"
+      ],
+      [
+       "亞歐指數（日經、KOSPI、恆生、上證、深證、ASX、STOXX 600、DAX、FTSE、CAC）",
+       "Yahoo Finance chart API日線（指數代號逐一替換）或各交易所歷史收盤",
+       "日頻；歐股12/16為盤中值，入圖須標盤中採樣時刻、不可當收盤",
+       "Yahoo Finance chart API範例（https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d）"
+      ],
+      [
+       "SCFI",
+       "上海航交所週頻公布，經新聞彙整回溯",
+       "週頻（週五），採樣不連續，依實際公布日期軸、不可等距假裝日頻；最新2026-12-11為3,715.63點",
+       "朝鮮日報英文版（https://www.chosun.com/english/national-en/2026/12/16/XHO7I6GZPJAK7J7E3GE7F6TJWM/）"
+      ],
+      [
+       "BDI",
+       "Baltic Exchange日頻（倫敦工作日約13:00 GMT公布），Trading Economics／Hellenic Shipping News彙整",
+       "日頻（工作日）；最新已查得2026-12-15為3,223點",
+       "Trading Economics BDI（https://tradingeconomics.com/commodity/baltic）；FXBus（https://www.fxbus.com/en/news/20261215225713921587.html）"
+      ],
+      [
+       "航空燃油",
+       "IATA Jet Fuel Price Monitor（與S&P Global Platts）",
+       "週頻，最新截至2026-12-11當週全球130.86美元/桶；近半年逐週值須回IATA週報回溯，缺週不可補造",
+       "Travel Market News引IATA（https://travelmarketnews.com/cathay-pacific-fuel-surcharge-cut-16-december-2026）"
+      ],
+      [
+       "DDR5／NAND現貨",
+       "DRAMeXchange（TrendForce）現貨，免費公開僅當日快照、歷史多為付費；MemWatcher週彙整可回溯週均價",
+       "DDR5晶片日／週頻（12/16為52.50美元）；NAND晶圓週頻（12/07當週10.069美元）；兩者規格與頻率不同，分圖或標明",
+       "MemWatcher（https://memwatcher.com/briefs/week-2026-51）；VLSI.kr（https://www.vlsi.kr/en/nand-spot-collapse-20pct-en/）"
+      ],
+      [
+       "鋁",
+       "Yahoo Finance ALI=F日線",
+       "日頻；本表12/16 12:27 UTC現貨快照2,682.24美元/噸與期貨日線口徑不同，入圖擇一口徑並標明",
+       "Darvas（http://darvas.app/markets/commodities）"
+      ],
+      [
+       "央行升息機率",
+       "Fed：CME FedWatch／聯邦基金期貨；ECB／英國：€STR／SONIA OIS定價彙整站；BOJ：OIS與預測市場；台灣：僅調查、無市場定價序列",
+       "各源方法與採樣時刻不同，近半年序列須逐點標來源與日期，不可把調查占比與期貨機率接成同一條線",
+       "KairoTick Fed（https://kairotick.com/markets/fed-rate-probability.html）；CondorEdge ECB（https://condoredge.com/central-banks/ecbwatch）；MorfeusPro BoE（https://morfeuspro.com/tools/forex/bank-of-england-meeting-dates）"
+      ],
+      [
+       "USD/TWD",
+       "中央銀行銀行間收盤匯率（台北外匯經紀）",
+       "日頻（工作日16:00–17:00公布）；12/16為33.098元",
+       "中央銀行（https://www.cbc.gov.tw/tw/lp-645-1.html）"
+      ]
+     ],
+     "sourceUrl": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?range=6mo&interval=1d"
+    },
+    {
+     "heading": "第21章、各國重要經濟新聞",
+     "rows": [
+      [
+       "事件",
+       "日期／時間口徑",
+       "重點數字與判讀",
+       "原文連結"
+      ],
+      [
+       "台股收盤 V 型反轉定版",
+       "2026-12-16 13:30 收盤",
+       "加權指數收 36,866.52 點、漲 764.46 點（+2.12%，定版；14:07快照36,873.06點/+771.00點非定版），前收 36,102.06 點，成交 8,164.84 億元（收盤稿口徑；證交所上市成交總計定版8,955.45億元、一般股票7,768.28億元，口徑不同見第1章）；盤中低 34,847.88 點，收盤較低點回升 2,018.64 點。台積電（2330）收 2,020 元、漲 1.00%。單日振幅逾 2,000 點，波動風險仍高",
+       "優分析收盤稿（https://admin.uanalyze.com.tw/articles/5811763805）；工商時報（http://www.ctee.com.tw/news/20261216701189-430201）"
+      ],
+      [
+       "台積電德州 2 奈米廠拍板",
+       "2026-12-16 09:13 公布（德州州長 12/15 宣布）",
+       "選定德州布拉左斯郡（Brazos County）建半導體園區，投資 226 億美元（約新台幣 7,485 億元）建 1 座 2 奈米廠，獲德州補助共約 2.6 億美元（州長辦公室稱逾 2.61 億美元），第一階段 2,099 個工作機會。經濟部長龔明鑫表示最先進製程與最大產能留在台灣，2030 年前 1.6／1.4 奈米只在台灣生產",
+       "中央社（https://www.cna.com.tw/news/afe/202612160031.aspx）；中央社經長回應（https://www.cna.com.tw/news/afe/202612160051.aspx）"
+      ],
+      [
+       "央行理監事會前夕：升息半碼預期過半",
+       "決議日 2026-12-17；調查／預估為 12/14～12/15 報導",
+       "工商時報金融業者問卷：63.6% 預期升息半碼（0.125 個百分點，重貼現率 2%→2.125%）、9.1% 升息 1 碼、近 3 成連 11 凍。背景：11 月 CPI 年增 2.53%、連 7 個月逾 2%；2026 年 GDP 預估上修至 13.28%。國泰金估可能升息半碼。此為預期、非決議",
+       "數位時代（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；中央社（https://www.cna.com.tw/news/afe/202612150210.aspx）"
+      ],
+      [
+       "00713 成分股大換血（今日公布）",
+       "2026-12-16 公布、12/17 起生效、8 個交易日過渡期",
+       "特選高股息低波動指數 15 進 15 出，踢掉國泰金（2882）、聯電（2303）等，買進長榮（2603）、緯創（3231）等；00713 第 4 季預估配 1.25 元、12/21 除息、2027/01/11 發放。完整 15 進 15 出名單以臺灣指數公司公告為準，本表僅列報導點名者",
+       "今周刊（https://www.businesstoday.com.tw/article/category/183013/post/202612160089/）"
+      ],
+      [
+       "經濟展望：出口明年估破兆美元",
+       "2026-12-16 論壇",
+       "經濟部長龔明鑫稱今年 GDP 成長上修至 13.28%、出口今年估逾 9,000 億美元、明年破兆美元；主計總處估明年成長約 6.5%。屬官方展望發言、非已實現數據",
+       "今周刊（https://www.businesstoday.com.tw/article/category/183025/post/202612160065/）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"
+    },
+    {
+     "heading": "第21章、各國重要經濟新聞（表2）",
+     "rows": [
+      [
+       "事件",
+       "日期／時間口徑",
+       "重點數字與判讀",
+       "原文連結"
+      ],
+      [
+       "新華社稱川普願向中國出口更多晶片（未經美方證實）",
+       "新華社 2026-12-16 12:07 發布；晚宴為美國邁阿密 12/15 晚間",
+       "中方紀要稱川普表示美國願向中國出口更多晶片、雙方同意晶片領域合作互利共贏；未列公司、產品、數量、許可或時程，截至檢查時點未查得美方對應聲明確認。與輝達暫停四款合規 AI 晶片輸陸方向相反，是否恢復出貨未見說明",
+       "工商時報引新華社（https://www.ctee.com.tw/news/20261216701244-430801）；ChipDispatch（https://chipdispatch.com/articles/trump-tells-xi-us-open-to-exporting-more-chips-to-china）"
+      ],
+      [
+       "新華社稱川普不支持台灣領導人想法與舉動（未經美方證實）",
+       "新華社 2026-12-16 12:07 發布；讀賣新聞 13:57 配信",
+       "中方紀要稱習近平闡述台灣問題立場，川普表示美方對台政策不變、不支持台灣地區領導人的想法和舉動；共同社引中國外交部同樣說法。僅中方紀要與中國外交部說法，未查得美方確認、未查得台灣官方回應，不可單憑此定論政策已改變",
+       "工商時報引新華社（https://www.ctee.com.tw/news/20261216701244-430801）；共同社經岩手日報（https://www.iwate-np.co.jp/article/kyodo/2026/12/16/1665623）"
+      ],
+      [
+       "美國 11 月零售銷售：21:30 公布時點，實際值未查得可信來源",
+       "排定 2026-12-16 21:30 台北時間（美東 08:30）公布，即本版截稿時點",
+       "市場預期月增 0.0%（前值 +0.2%）、扣除汽車月減 0.1%（前值 +0.6%）、控制組預期約 +0.4%。檢查時點僅查得預期與排程，未查得 Census／Reuters 等可信實際值，不列實際值、不補造；次封須補實際值。另 CNBC/NRF Retail Monitor（卡交易口徑、非 Census）11 月總銷售（除汽車與加油站）月增 0.19%、年增 3.4%，不可與 Census 混用",
+       "Morningstar 引 Dow Jones 預期（https://www.morningstar.com/news/dow-jones/202612154759/retail-sales-on-tap-data-week-ahead）；ForexPulse 排程（https://www.forexpulse.io/calendar/us-retail-sales-mom/2026-12-16）；NRF Monitor 彙整（https://brand-innovators.com/retail-sales-562-8-billion-nrf/）"
+      ],
+      [
+       "美國 11 月 PPI：核心月增 0.4% 超預期（更正口徑）",
+       "BLS 2026-12-15 21:30 台北時間公布",
+       "最終需求月減 0.1%、年增 5.7%；核心（除食品能源）月增 0.4%、年增 4.9%，除食品能源貿易服務口徑同為月增 0.4%。商品月減 1.4%（汽油月跌 15.6%），服務月增 0.5%。核心偏強，1 月再升息預期不易消退。註：12/15 21:30 版曾寫核心月增 0.2%，以 0.4% 為準更正",
+       "BLS 官方（https://www.bls.gov/news.release/ppi.nr0.htm）；FXStreet 引 BLS（https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335）"
+      ],
+      [
+       "紐約 Fed 總裁威廉斯鷹派談話",
+       "美東 2026-12-15 13:15 演講（台北 12/16 約 02:15）",
+       "稱經濟成長強勁、就業穩固，通膨趨勢尚未朝期望方向，「明年進一步緊縮政策立場很可能適當」，未說明時點幅度；預估通膨明年降至 2.5%、2029 年才回 2%。為 Fed 上週升息至 4.00%～4.25% 後其公開談話",
+       "Reuters 經 Kitco（https://www.kitco.com/news/off-the-wire/2026-12-15/feds-williams-says-some-further-tightening-us-monetary-policy-likely）；Bloomberg Law（https://news.bloomberglaw.com/banking-law/feds-williams-says-more-tightening-needed-to-curb-inflation）"
+      ],
+      [
+       "甲骨文退還 133 億美元客戶預付款",
+       "美國 2026-12-15 盤後申報 Form 10-Q（季度截至 11/30）",
+       "因應美國 11 月監管規定，部分客戶預付款退還：65 億美元列其他流動負債＋68 億美元列其他非流動負債＝133 億美元；未揭露客戶名稱與退款時程。FT 指源於限制中國總部企業海外取得先進晶片；遠端存取規則許可期限至 2027-02-17",
+       "SEC Form 10-Q 原文（https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm）；TECHi（https://www.techi.com/oracle-refund-customer-prepayments-us-chip-rule-10-q/）"
+      ],
+      [
+       "川普公開力挺黃仁勳",
+       "美國 2026-12-15 記者會，台北 12/16 09:34 報導",
+       "稱黃仁勳晶片研發領先競爭對手 10 年、警告勿將其逼向中國；屬政治表態，未改變出口許可",
+       "鉅亨網（https://news.cnyes.com/news/id/6694874）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"
+    },
+    {
+     "heading": "第21章、各國重要經濟新聞（表3）",
+     "rows": [
+      [
+       "事件",
+       "日期／時間口徑",
+       "重點數字與判讀",
+       "原文連結"
+      ],
+      [
+       "11 月工業生產年增 4.6%、零售年增 0.5%、固投年減 8.9%",
+       "國家統計局 2026-12-15 公布（11 月數據）",
+       "工業生產 +4.6%（10 月 +4.8%、市場預期約 +5.0%），高技術製造 +18.3%；零售銷售 +0.5%（10 月 +0.4%、預期約 +0.7%～0.8%，汽車銷售年減 20.5% 為主要拖累，除汽車零售 +2.8%）；1～11 月固定資產投資年減 8.9%（1～10 月 -8.1%），房地產投資 -22.1%、製造業投資 -3.7%、基礎設施 -6.0%。內需弱、外需與高技術製造支撐",
+       "ING（https://think.ing.com/articles/china-november-data/）；人民日報英文版引統計局（https://peoplesdaily.pdnews.cn/china/er/30053775496）"
+      ],
+      [
+       "11 月 CPI 年增 0.6%、製造業 PMI 49.4（最新一期，今日無新公布）",
+       "CPI 2026-12-09 公布；PMI 11 月值 49.4",
+       "通膨低位、製造業 PMI 仍在榮枯線下；下一個官方 PMI 為 12/31 公布 12 月值（見月曆）",
+       "Admiral Markets（https://admiralmarkets.com/analytics/traders-blog/china-inflation-november-2026-cpi-ppi）；NBS 日程彙整（https://www.structurex-indicator.com/guides/china-pmi-and-cpi-release-dates/）"
+      ],
+      [
+       "美中關稅休戰到期日",
+       "2027-01-10（是否延長未正式宣布）",
+       "葛里爾先前稱 G20 不預期延長、同時稱有信心到期前延長，說法並存；以正式宣布為準",
+       "工商時報（https://www.ctee.com.tw/news/20261216701244-430801）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"
+    },
+    {
+     "heading": "第21章、各國重要經濟新聞（表4）",
+     "rows": [
+      [
+       "事件",
+       "日期／時間口徑",
+       "重點數字與判讀",
+       "原文連結"
+      ],
+      [
+       "11 月貿易逆差擴大至 1.22 兆日圓",
+       "財務省 2026-12-16 公布（11 月初步值）",
+       "出口年增 11.5% 至約 10.8 兆日圓（預期 +15.1%、10 月 +20.5%），連 15 個月成長但量減 1.3%；進口年增 27.5% 至約 12.4 兆日圓（預期 +25.7%），原油進口值年增 84%。逆差 1.22 兆日圓、連 7 個月逆差（部分來源稱連 8 個月，口徑不一併列註明），高於預期 6,021 億日圓。半導體製造設備出口 +29.9%、電子零組件含半導體 +47.2%",
+       "日經亞洲（https://asia.nikkei.com/economy/trade/japan-records-trade-deficit-for-7th-month-in-a-row-in-november）；Reuters 經 WDSM（https://wdsm710.com/2026/12/15/japans-exports-rise-in-november-but-surging-imports-weigh-on-trade-balance/）"
+      ],
+      [
+       "日本央行決議前夕：市場預期升息至 1.50%",
+       "會議 2026-12-17～12/18，決議 12/18",
+       "現行政策利率 1.25%，市場普遍預期升息 1 碼至 1.50%（1995 年以來高位）；12 月短觀大型製造業景氣判斷指數 +27、1991 年以來最高。屬預期、非決議；11 月全國 CPI 於 12/18 上午（日本時間）先公布",
+       "CNBC TV18（https://www.cnbctv18.com/economy/japans-trade-deficit-widens-as-rise-in-fuel-imports-take-a-toll-ahead-of-boj-decision-20055231.htm）；ADM 週報（https://www.admis.com/macroeconomics-the-week-ahead-14-18-december-2026/）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"
+    },
+    {
+     "heading": "第21章、各國重要經濟新聞（表5）",
+     "rows": [
+      [
+       "事件",
+       "日期／時間口徑",
+       "重點數字與判讀",
+       "原文連結"
+      ],
+      [
+       "英國 11 月 CPI 年增 3.6% 低於預期",
+       "ONS 2026-12-16 15:01 台北時間公布（倫敦 07:01）",
+       "CPI 年增 3.6%（10 月 3.6%、預期 3.7%）、月減 0.3%；核心年增 2.8%（預期 2.9%）；服務年增 3.7%。略偏鴿但仍遠高於英國央行 2% 目標，為 12/17 英國央行決議前最後重大通膨數據",
+       "ONS 官方（https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026）；FXStreet（https://www.fxstreet.com/news/breaking-united-kingdom-cpi-inflation-stays-unchanged-at-36-yoy-in-november-misses-estimates-202612160701）"
+      ],
+      [
+       "歐元區 12 月 PMI 初值全面低於預期",
+       "2026-12-16 17:00 台北時間公布（09:00 GMT，初值）",
+       "綜合 PMI 51.3（11 月終值 51.9、預期 52.0），6 個月低；製造業 52.1（預期 52.9）、服務業 50.9（預期 51.5）。德國綜合 53.1（11 月 55.9）、法國綜合 46.0 續收縮。S&P Global 稱成長放緩加通膨降溫將緩和再升息預期；ECB 12/17 決議市場預期升息 1 碼至存款利率 2.75%",
+       "Reuters（https://www.reuters.com/markets/europe/euro-zone-growth-slows-six-month-low-december-new-orders-confidence-improve-pmi-2026-12-16/）；FXStreet（https://www.fxstreet.com/news/eurozone-hcob-manufacturing-pmi-comes-lower-at-521-vs-529-estimates-202612160903）"
+      ],
+      [
+       "英國央行／ECB 決議前夕預期",
+       "決議日 2026-12-17",
+       "市場預期英國央行升息 1 碼至 4.25%（可能 5 比 4 險過）、ECB 升息 1 碼至存款利率 2.75%（今年第 3 次）。屬預期、非決議",
+       "ADM 週報（https://www.admis.com/macroeconomics-the-week-ahead-14-18-december-2026/）；Raymond James（https://www.raymondjames.uk.com/insights/commentary/the-week-ahead-in-markets-and-economics）"
+      ]
+     ],
+     "sourceUrl": "https://admin.uanalyze.com.tw/articles/5811763805"
+    },
+    {
+     "heading": "第22章、提前一個月重要日子月曆（2026-12-17～2027-01-16，逐日）",
+     "rows": [
+      [
+       "日期",
+       "事件",
+       "細節／口徑",
+       "原文連結"
+      ],
+      [
+       "2026-12-17（四）",
+       "台灣央行理監事會；ECB、英國央行利率決議；00929 等除息；創新板法說；美光財報（美股盤後）",
+       "台灣市場預期升息半碼占 63.6%（見 A1）；英國央行預期升至 4.25%、ECB 存款利率預期升至 2.75%。除息：00929 配 0.38 元、00712 配 0.195 元、00998A 配 0.38 元（股息入帳 00929 為 2027/01/14）。創新板法說首場 7835 永悅健康-創、4582 聚恆-創、7631 聚賢研發-創。00713 成分調整自本日起生效、8 個交易日過渡（見 A1）。新股：8058 耐特初上市掛牌（單一彙整來源，待證交所公告核實）。美國初領失業金、費城 Fed 製造業指數同日公布。美光 FY2027 Q1 財報美股盤後公布、法說台北 12/18 05:30，財測營收 615 億美元±15 億美元",
+       "數位時代（https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）；工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；美光財報排程（https://admiralmarkets.com/analytics/traders-blog/micron-earnings-17-december-2026）"
+      ],
+      [
+       "2026-12-18（五）",
+       "美股四巫日；日本央行決議＋日本 11 月 CPI；FTSE／臺灣指數系列調整收盤後生效（0050／0056 換股）；00918、00728 除息；英國 11 月零售銷售",
+       "四巫日：股指期貨、股指選擇權、個股選擇權加 CME 個股期貨同日到期（部分來源稱三巫日，同一天），台北 22:30 開盤結算、12/19 05:00 收盤結算。日本 CPI 上午先公布、央行決議市場預期升至 1.50%。0050 納 1301 台塑、刪 2449 京元電子；0056 納 6669 緯穎、6213 聯茂、3706 神達、6505 台塑化、5269 祥碩，刪 2454 聯發科、2105 正新、3711 日月光投控、2880 華南金、2886 兆豐金；12/21 起適用新名單（細節見表後）。除息：00918 配 1.55 元、00728 配 2.706 元。創新板法說續辦（巨鎧精密-創、雲象科技-創、嘉雨思-創等，場次以證交所公告為準）",
+       "四巫日說明（https://admiralmarkets.com/education/articles/fundamental-analysys/triple-witching-18-december-2026-nasdaq-100-anthropic）；聯合報換股（https://money.udn.com/money/story/5618/9920733）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"
+      ],
+      [
+       "2026-12-19（六）",
+       "週末休市",
+       "查無已確認重大事件（四巫日收盤結算為台北 12/19 05:00，屬 12/18 美股時段，見上列）",
+       "—"
+      ],
+      [
+       "2026-12-20（日）",
+       "週末休市",
+       "查無已確認重大事件",
+       "—"
+      ],
+      [
+       "2026-12-21（一）",
+       "0050／0056 新成分適用首日；0056 過渡期第 1 段；00713 除息；創新板法說；彬台線上法說",
+       "0056 過渡期 12/21、22、23、24、28 共 5 個交易日分段調整權重。00713 配 1.25 元除息（最後買進 12/18、2027/01/11 發放）。創新板：專題演講、4590 富田-創、7823 奧義賽博-KY創；3379 彬台 15:00 線上法說",
+       "聯合報換股（https://money.udn.com/money/story/5618/9920733）；00713 除息（https://money.udn.com/money/story/5618/9911644）；工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）"
+      ],
+      [
+       "2026-12-22（二）",
+       "0056 過渡期第 2 段；創新板法說；新股上市",
+       "創新板：7812 稜研科技-創、7730 暉盛-創、6645 金萬林-創。7874 禾碩康-KY 初上市掛牌（承銷價 115 元，單一彙整來源，待證交所公告核實）",
+       "工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；新股彙整（https://timefeed.ai/en/calendars/cmqdwf7g4001aqiwt5daq1eyh）"
+      ],
+      [
+       "2026-12-23（三）",
+       "0056 過渡期第 3 段；美國 11 月 PCE＋Q3 GDP 第三估＋耐久財訂單；山太士上櫃前業績發表會",
+       "美國數據美東 08:30（台北 21:30）公布，PCE 為 Fed 偏好通膨指標。3595 山太士 14:30 上櫃前業績發表會（非法說定版，掛牌日未查得確定日期）",
+       "美國數據日程（https://wallstreetlesson.com/economic-calendar）；山太士公告（https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7b626581F4-AA7D-4B68-AF3F-525594768976%7d）"
+      ],
+      [
+       "2026-12-24（四）",
+       "0056 過渡期第 4 段；美股提前收盤；歐股半日／休市；台股正常交易",
+       "美股聖誕夜美東 13:00 提前收盤（台北 12/25 02:00）；倫敦、Euronext 半日，法蘭克福 Xetra 休市；台股未查得休市公告、正常交易；東京正常交易",
+       "Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"
+      ],
+      [
+       "2026-12-25（五）",
+       "台股休市（行憲紀念日）；美股、歐股休市（聖誕節）",
+       "台股連休 12/25～12/27；東京正常交易（聖誕節非日本休市日）。期交所同日休市",
+       "工商時報證交所公告（https://www.ctee.com.tw/news/20261211701742-430201）；期交所公告（https://www.taifex.com.tw/enl/eng11/announcement）"
+      ],
+      [
+       "2026-12-26（六）",
+       "週末休市",
+       "查無已確認重大事件",
+       "—"
+      ],
+      [
+       "2026-12-27（日）",
+       "週末休市",
+       "查無已確認重大事件",
+       "—"
+      ],
+      [
+       "2026-12-28（一）",
+       "0056 過渡期完成（第 5 段）；創新板法說末場；倫敦休市（Boxing Day 補假）",
+       "創新板：6951 青新-創、鈺寶-創。倫敦證交所休市，美股與歐陸、台股、東京正常交易",
+       "工商時報法說（https://www.ctee.com.tw/news/20261208701657-430201）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"
+      ],
+      [
+       "2026-12-29（二）",
+       "新股上櫃掛牌（3 檔）",
+       "7881 科明、6599 普達系統、7762 吉晟生初上櫃掛牌（單一彙整來源，承銷價分別 50 元、25.5 元暫定、36.4 元，待櫃買中心公告核實）。其餘查無已確認重大結算／休市事件",
+       "新股彙整（https://timefeed.ai/en/calendars/cmqdwf7g4001aqiwt5daq1eyh）"
+      ],
+      [
+       "2026-12-30（三）",
+       "FOMC 會議紀要（12/8～12/9 會議）；東京 2026 年最後交易日",
+       "紀要美東 14:00（台北 12/31 03:00）公布。東京大納會、正常時段。台股年末交易日，留意結帳與法人作帳（市場慣例、非已排定事件）",
+       "FOMC 紀要日程（https://wallstreetlesson.com/economic-calendar）；東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）"
+      ],
+      [
+       "2026-12-31（四）",
+       "中國 12 月官方 PMI；東京休市（年末）；歐股半日／休市；美股正常交易；台股 2026 年最後交易日",
+       "中國 PMI 北京 09:30 公布（台北同時間）。倫敦、Euronext 半日，Xetra 休市；美股除夕正常時段（債市提前收盤）。台指期下一個月合約結算在 2027-01-20、區間外",
+       "中國 PMI 日程（https://www.structurex-indicator.com/guides/china-pmi-and-cpi-release-dates/）；倫敦證交所（https://www.londonstockexchange.com/en/resources/markets-products/business-days）"
+      ],
+      [
+       "2027-01-01（五）",
+       "台、美、日、歐全面休市（元旦）",
+       "台股開國紀念日休市，2027 年首個交易日 1/04；美股、倫敦、歐陸、東京均休市。中國 RatingDog 製造業 PMI 有彙整來源列本日公布，未查得官方確認，僅註記待核實",
+       "工商時報（https://www.ctee.com.tw/news/20261211701742-430201）；Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）"
+      ],
+      [
+       "2027-01-02（六）",
+       "週末休市（東京年末年始休市至 1/03）",
+       "查無已確認重大事件",
+       "東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）"
+      ],
+      [
+       "2027-01-03（日）",
+       "週末休市",
+       "查無已確認重大事件",
+       "—"
+      ],
+      [
+       "2027-01-04（一）",
+       "台、美、日、歐 2027 年首個交易日；美國 12 月 ISM 製造業 PMI",
+       "ISM 美東 10:00（台北 23:00）公布，日期依 ISM 首個營業日慣例、彙整來源標示待 ISM 官方日曆確認",
+       "美國數據日程（https://wallstreetlesson.com/economic-calendar）"
+      ],
+      [
+       "2027-01-05（二）",
+       "美國 11 月 JOLTS 職缺",
+       "美東 10:00（台北 23:00）公布，BLS 官方排程",
+       "BLS 2027 年 1 月排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）"
+      ],
+      [
+       "2027-01-06（三）",
+       "美國 12 月 ADP 就業、ISM 服務業 PMI；歐元區 12 月 HICP 初值（彙整來源）",
+       "ADP 美東 08:15（台北 21:15）。歐元區通膨初值日期以 Eurostat 公告為準",
+       "美國數據日程（https://wallstreetlesson.com/economic-calendar）；歐洲數據彙整（http://Traderinput.com/terminal/macro/releases/）"
+      ],
+      [
+       "2027-01-07（四）",
+       "美國初領失業金、11 月貿易帳；台灣 12 月 CPI（推估時點）",
+       "美國數據美東 08:30（台北 21:30）。台灣 CPI 依主計總處「次月第 5 個工作日」慣例約在本日前後，未查得 2027 年確定公布日，標示待公告、不列確定日期",
+       "美國數據彙整（http://Traderinput.com/terminal/macro/calendar/）；主計總處公布慣例（https://eng.stat.gov.tw/News_NoticeCalendar_Content_EN_temp.aspx?MetaI_D=166&year=2025&n=4011）"
+      ],
+      [
+       "2027-01-08（五）",
+       "美國 12 月非農就業報告；台灣 12 月及全年進出口統計",
+       "非農美東 08:30（台北 21:30），BLS 官方排程。台灣財政部 16:00 公布 12 月出口（財政部先估 876 億～912 億美元、年增 40%～46%）",
+       "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；財政部出口預估彙整（https://n.yam.com/Article/20261209839091）"
+      ],
+      [
+       "2027-01-09（六）",
+       "中國 12 月 CPI／PPI（預估時點）",
+       "依 NBS 約每月 9 日 09:30 北京時間慣例推估，2027 年官方日曆尚未公布，標示待確認；週六公布屬中國慣例",
+       "中國 CPI 日程彙整（https://www.financecalendar.com/china-cpi/）"
+      ],
+      [
+       "2027-01-10（日）",
+       "美中關稅休戰到期（非交易日）",
+       "是否延長未正式宣布，見 A3",
+       "工商時報（https://www.ctee.com.tw/news/20261216701244-430801）"
+      ],
+      [
+       "2027-01-11（一）",
+       "東京休市（成人之日）；ETF 配息發放",
+       "00981A 配息發放（每單位 0.47 元，12/16 除息）、00713 配息發放（每單位 1.25 元，12/21 除息）。註：昨日版曾列 00981A 每單位 0.16 元，經查證更正為 0.47 元",
+       "東京休市彙整（https://www.financecalendar.com/tse-jpx-holidays/）；00981A 配息彙整（https://wantrich.chinatimes.com/search/復華台灣科技優息/1）；00713 除息（https://money.udn.com/money/story/5618/9911644）"
+      ],
+      [
+       "2027-01-12（二）",
+       "查無已確認重大事件",
+       "未查得已公布之央行決議、MSCI／FTSE 調整、新股上市櫃或法說會確定日期；美國 CPI 為 1/13（部分彙整誤列 1/12，以 BLS 官方 1/13 為準）",
+       "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）"
+      ],
+      [
+       "2027-01-13（三）",
+       "美國 12 月 CPI；00919、00918 配息發放",
+       "CPI 美東 08:30（台北 21:30），BLS 官方排程。00919 每單位 1.25 元、00918 每單位 1.55 元發放",
+       "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"
+      ],
+      [
+       "2027-01-14（四）",
+       "美國 12 月 PPI；00929 配息發放",
+       "PPI 美東 08:30（台北 21:30），BLS 官方排程。00929 每單位 0.38 元發放",
+       "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；除息彙整（https://vocus.cc/article/6b216824fd89780001531755）"
+      ],
+      [
+       "2027-01-15（五）",
+       "美國 12 月零售銷售、進出口物價指數",
+       "美東 08:30（台北 21:30）公布；零售銷售日期經彙整來源列示，以 Census 公告為準；進出口物價為 BLS 官方排程",
+       "BLS 排程（https://www.bls.gov/schedule/2027/01_sched_list.htm）；零售銷售排程彙整（http://Traderinput.com/terminal/macro/releases/）"
+      ],
+      [
+       "2027-01-16（六）",
+       "週末休市；月曆區間截止",
+       "查無已確認重大事件。區間外預告：1/18 美股 MLK 日休市、東京成人之日已列 1/11；1/20 台指期 1 月合約結算；1/26～1/27 FOMC 會議、1/27 決議；2/09 MSCI 季度審核公布、3/01 生效",
+       "Nasdaq 休市表（https://www.nasdaq.com/market-activity/stock-market-holiday-schedule）；MSCI 官方審核日期（https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf）"
+      ]
+     ],
+     "sourceUrl": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+    },
+    {
+     "heading": "第22章、提前一個月重要日子月曆（2026-12-17～2027-01-16，逐日）（表2）",
+     "rows": [
+      [
+       "項目",
+       "調整方式與本期狀態",
+       "原文連結"
+      ],
+      [
+       "MSCI 季度指數審核",
+       "每年 2、5、8、11 月審核，公布後約 3 週、於生效日前一營業日收盤後實施，被動基金通常在生效前一交易日尾盤集中調整。本區間（12/17～1/16）無 MSCI 公布或生效日：2026 年 11 月審核已於 12/01 生效，下一次為 2027-02-09 公布、2027-03-01 生效。追蹤 MSCI 台灣指數的 ETF（如 00878 追蹤 MSCI 台灣 ESG 永續高股息精選 30 指數，12/01 已生效：納第一金、永豐金、群聯，刪中租-KY、長榮）依 MSCI 時程調整，與 FTSE 系列不同日",
+       "MSCI 官方審核日期（https://www.msci.com/eqb/pressreleases/archive/ir_dates.pdf）；00878 換股彙整（https://www.ffrich.com/etf/etf-rebalance-0050-0056-00878-2026-12/）"
+      ],
+      [
+       "FTSE Russell／臺灣指數系列（0050、0056、0051、0052 所追蹤）",
+       "富時羅素與臺灣指數公司合編，季審核以審核基準日市值、流動性等篩選；本期 2026-12-04 公告、以 11/23 資料為基準，12/18 收盤後生效、12/21 起適用新名單。候補名單自公告日起生效，成分股在下次定審前被刪除時依序遞補。被動買賣盤集中在 12/18 尾盤，尾盤量價易放大",
+       "聯合報（https://money.udn.com/money/story/5618/9920733）；Newtalk（https://newtalk.tw/news/view/2026-12-04/1075488）"
+      ],
+      [
+       "0050（臺灣 50 指數）",
+       "1 進 1 出：納入 1301 台塑、刪除 2449 京元電子；候補依序 3661 世芯-KY、2801 彰銀、1326 台化、2207 和泰車、2379 瑞昱。無過渡期，12/18 收盤後一次生效；追蹤同一指數的 006208 同步調整。京元電子同步轉入臺灣中型 100 指數",
+       "TVBS（https://news.tvbs.com.tw/money/4060839）；Newtalk（https://newtalk.tw/news/view/2026-12-04/1075488）"
+      ],
+      [
+       "0056（臺灣高股息指數）",
+       "5 進 5 出：納入 6669 緯穎、6213 聯茂、3706 神達、6505 台塑化、5269 祥碩；刪除 2454 聯發科、2105 正新、3711 日月光投控、2880 華南金、2886 兆豐金。以預估股息殖利率選股，本次電子權重升至約 60%。設 5 個交易日過渡期：12/21、22、23、24、28 逐日以過渡權重分段調整，避免單日全數換股衝擊；被動買賣因此分散在該 5 日、非僅 12/18 尾盤",
+       "財訊彙整（https://money-link.com.tw/RealtimeNews/NewsContent.aspx?SN=2453520002&PU=0009）；聯合報（https://udn.com/news/amp/story/123006/9921716）"
+      ],
+      [
+       "其他同批 FTSE 系列",
+       "0051（中型 100）4 進 4 出：納 2466 冠西電、3406 玉晶光、2449 京元電子、2855 統一證，刪 2467 志聖、1301 台塑、7610 聯友金屬-創、6949 沛爾*-創。0052（資訊科技）2 進 1 出：納冠西電、玉晶光，刪志聖。同為 12/18 收盤後生效",
+       "聯合報（https://money.udn.com/money/story/5618/9920733）"
+      ],
+      [
+       "00713（特選高股息低波動，非 FTSE 系列）",
+       "臺灣指數公司特選指數，12/16 公布 15 進 15 出、12/17 起生效、8 個交易日過渡期逐日調整權重，與 0056 的 5 日過渡不同；完整名單以指數公司公告為準",
+       "今周刊（https://www.businesstoday.com.tw/article/category/183013/post/202612160089/）"
+      ],
+      [
+       "期貨結算",
+       "台指期 12 月合約已於 2026-12-16 結算；下一個月合約結算日為 2027-01-20（每月第 3 個週三），不在本區間內，區間內無台指期月結算。美股四巫日為 12/18（見月曆）",
+       "四巫日說明（https://admiralmarkets.com/education/articles/fundamental-analysys/triple-witching-18-december-2026-nasdaq-100-anthropic）"
+      ]
+     ],
+     "sourceUrl": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+    },
+    {
+     "heading": "第23章、產業趨勢與未來市場展望（短中長線情境）",
+     "rows": [
+      [
+       "情境/期間",
+       "假設數字",
+       "受惠",
+       "承壓",
+       "驗證指標",
+       "來源"
+      ],
+      [
+       "短線（1~3 個月）：AI 長約撐、消費去庫存",
+       "NAND 合約價 2027Q1 季跌 0~5%；DRAM 合約漲幅收斂；Fed 2027-01 升息機率約 82%（期貨推算，12/15 採樣）",
+       "HBM、PCB/CCL、AI 伺服器供應鏈",
+       "NAND 通路、面板 NB、汽車、營建高殖利率股",
+       "1 月記憶體合約價、美光財報、12/17 台灣央行/ECB/BOJ 決議、0050/0056 12/18 換股",
+       "TrendForce 12/16（https://www.trendforce.com/research/download/RP261216WI）；昨日底稿升息機率章"
+      ],
+      [
+       "中線（3~12 個月）：獲利兌現與否決定估值",
+       "2027 上市獲利年增 28%（2,650 點）→預估本益比 13.9 倍；下修一成→15.5 倍；主計總處估 2027 GDP 成長 6.51%、出口 1.1135 兆美元",
+       "台積電/先進封裝、載板、電力設備",
+       "通用記憶體、中國曝險高者（中國 PMI 49.4 收縮）",
+       "月營收、景氣燈號是否退出紅燈、製造業營業氣候測驗點、中國 PMI",
+       "主計總處預測彙整（https://ec.ltn.com.tw/article/breakingnews/5655520）；efrontrade（https://efrontrade.com/2026/12/taiex-2065-point-drop-2027-forward-pe.html）"
+      ],
+      [
+       "長線（1~3 年）：AI 資本支出與集中度風險",
+       "美國四大 CSP 2026/2027 AI 資本支出估 7,990 億/1.14 兆美元（Bloomberg 統計轉述）；巴菲特指標上市櫃口徑約 400%+",
+       "半導體設備、HBM、散熱/電源",
+       "高估值權值股（台積電股價淨值比 7.49 倍）、地緣與出口管制曝險",
+       "CSP 資本支出指引、HBM 售罄期間是否縮短、巴菲特指標與燈號背離",
+       "經濟日報 12/15（https://money.udn.com/money/story/5607/9941779）；Vocus 巴菲特指標（https://vocus.cc/article/6b139ef7fd89780001305bfc）"
+      ]
+     ],
+     "sourceUrl": "https://www.trendforce.com/research/download/RP261216WI"
+    },
+    {
+     "heading": "第24章、正在研發的新技術",
+     "rows": [
+      [
+       "日期",
+       "技術／發表者",
+       "內容重點",
+       "研發階段",
+       "與台股供應鏈關聯判讀",
+       "原文連結"
+      ],
+      [
+       "2026-12-16",
+       "STMicroelectronics「ST Lumiere」光互連平台",
+       "整合 InP 雷射、矽光子、BiCMOS、eNVM 四項技術，並取得 Almae 的 InP／雷射技術授權、研發人才與既有產能，目標解決 AI 基礎設施銅互連瓶頸、轉向光互連",
+       "平台發表／產能擴充規劃期，尚非已量產出貨證明",
+       "光通訊、矽光子、CPO、雷射與高速連接器供應鏈受惠方向；台廠若切入光引擎封測、基板與散熱，屬中長線題材",
+       "GlobeNewswire 轉載原文（https://idc.chase.com/newspublic/story?article=359a3629796e402b&controller=newspublic&action=search&module=default）"
+      ],
+      [
+       "2026-12-15",
+       "Simplexity Robotics（智簡動力）iX 輪臂具身 AI 機器人",
+       "24 個主動自由度（不含手）、模組化力控雙臂、可選 NVIDIA Thor 端側算力、1,700Wh 雙電池熱插拔；公司稱超市前置倉分揀每台每小時最高 450 件、準確率逾 98%",
+       "產品發表／已在特定場域部署宣稱階段，規模量產與營收未查證",
+       "機器人關節、力感測、伺服馬達、邊緣 AI 模組、電池與電源管理供應鏈；屬應用驗證期，訂單能見度需另查",
+       "AI NewsCove 報導（https://ainewscove.com/news/18734/）"
+      ],
+      [
+       "2026-12-12",
+       "PsiQuantum × GlobalFoundries 矽光子量子運算合作擴大",
+       "合作延長並擴大三年，PsiQuantum 預期至 2029 年底累計投入約 3.6 億美元，於紐約州先進廠區開發／製造大規模容錯量子電腦用光子與電子積體電路",
+       "研發製造合作／中間測試系統階段，容錯量子電腦未量產",
+       "矽光子晶圓代工、光子封裝、測試與低溫／控制電子供應鏈；台灣以封測、光通訊零組件間接受惠為主，時程長",
+       "SEMICON GLOBAL 報導（https://semiconglobal.org/articles/three-year-expansion-advances-silicon-photonics-for-quantum-computing-mxkb3hyj）"
+      ],
+      [
+       "2026-12-12",
+       "Beacon Photonics 矽整合雷射平台",
+       "完成 2,000 萬美元種子輪，將稀土光增益整合進低損耗矽光子電路，目標量子運算、AI 基礎設施光鏈路、國防與感測；稱已與商用矽晶圓代工廠合作並取得早期客戶合約",
+       "種子輪／由研發轉向初期商業生產準備期",
+       "矽光子、雷射光源、晶圓代工與光封裝鏈；若光源整合成功，將壓縮傳統光模組組裝價值、提升晶圓級封裝重要性",
+       "SEMICON GLOBAL 報導（https://semiconglobal.org/articles/beacon-shifts-silicon-laser-platform-toward-production-after-20-million-round-mxkb3fde）"
+      ],
+      [
+       "2026-12-10",
+       "Micron 車規 LPDDR6 送樣",
+       "宣稱率先出貨已驗證樣品的車規 LPDDR6，採 1γ 節點，系統記憶體頻寬逾 2 TB/s、較同級 LPDDR5X 約高 80%，供 ADAS、robotaxi、車載 AI 與實體 AI／機器人平台評估",
+       "合格樣品送樣／客戶平台評估期，尚未等同車廠量產導入",
+       "記憶體、車用電子、AI 邊緣運算與先進封裝測試鏈；台廠記憶體與模組、車用供應鏈需觀察規格採用與價格週期",
+       "GlobeNewswire／TradingView 原文（https://www.tradingview.com/news/globenewswire:9f0b9ac57094b:0-micron-first-to-ship-automotive-grade-lpddr6-accelerating-ai-at-the-intelligent-edge/）"
+      ],
+      [
+       "2026-12-10",
+       "Synopsys Sentaurus II AI 半導體設計平台",
+       "結合 TCAD、Ansys 多物理模擬、physics-AI 替代模型與 agentic workflows，支援新元件架構、3D 堆疊與 HBM 整合；公司稱設計空間探索可擴大最高 100 倍（公司自報比較）",
+       "早期存取客戶階段，首批功能預計 2027 年初一般可用",
+       "EDA、IP、HBM／3D IC 設計與驗證鏈；有助台廠先進製程與先進封裝設計效率，但 EDA 授權成本與出口管制為變數",
+       "PolicyNow 報導（https://www.policynow.org/technology-and-innovation/synopsys-ai-powered-chip-design-platform）"
+      ],
+      [
+       "2026-12-09",
+       "Rapidus DREAM 2nm 數位孿生製造平台",
+       "於 SEMICON Japan 發表 Digital Reinvention Engine for Autonomous Manufacturing，結合數位孿生、AI 與製程模擬，在實際晶圓廠導入前評估流程變更；報導指可能使用 NVIDIA AI／Omniverse，但 Rapidus 官方公告未明載 NVIDIA",
+       "平台發表／廠區基礎設施建置期，模擬精度與節省效益未公開查證",
+       "半導體設備、廠務自動化、AI 模擬軟體與 2nm 競局；對台積電等先進製程為競爭監測項，短期不直接形成台廠訂單",
+       "Igor's Lab 報導（https://www.igorslab.de/en/rapidus-dream-japan-digital-factory-twins-nvidia-2nm-chip-manufacturing/）"
+      ]
+     ],
+     "sourceUrl": "https://idc.chase.com/newspublic/story?article=359a3629796e402b&controller=newspublic&action=search&module=default"
+    },
+    {
+     "heading": "第25章、新的學術論文（2026-12-09～2026-12-16）",
+     "rows": [
+      [
+       "日期",
+       "論文（期刊／平台）",
+       "重點",
+       "DOI／arXiv ID（已查出版頁）",
+       "與台股供應鏈關聯判讀",
+       "原文連結"
+      ],
+      [
+       "2026-12-16",
+       "Learning charges without a global solver（Nature Computational Science）",
+       "ByteDance Seed 提出機器學習勢能方法，不解全域方程組即可指派原子電荷，利於熔鹽與電池介面等電荷重分布顯著的系統模擬",
+       "DOI：10.1038/s43588-026-01083-w",
+       "AI for Science、材料／電池研發軟體；有助縮短電池與半導體材料模擬週期，台灣材料與電池廠可評估導入",
+       "Nature 出版頁（https://www.nature.com/articles/s43588-026-01083-w）"
+      ],
+      [
+       "2026-12-15",
+       "Where the Interconnect Time Goes in MoE Decode — from System-on-Wafer to Scale-Out Clusters（arXiv）",
+       "以 boundness 歸因 MoE 解碼時間至運算、記憶體、網路傳輸／延遲與同步；指出複製共享專家、dispatch 方式與投機解碼為 fabric 尺寸設計槓桿",
+       "arXiv:2612.24012（無期刊 DOI，以 arXiv ID 標示）",
+       "AI 伺服器互連、交換器、光通訊、晶圓級系統與先進封裝；支持互連頻寬／延遲仍為 AI 叢集關鍵瓶頸的供應鏈邏輯",
+       "arXiv 出版頁（https://arxiv.org/abs/2612.24012v1）"
+      ],
+      [
+       "2026-12-15",
+       "Context-aware battery lifetime prediction across heterogeneous aging scenarios（arXiv）",
+       "MetaLife 情境感知框架，於 707 顆電芯、8 個公開資料集驗證，整體 MAPE 14.9%（對照最佳模型 16.1%），訓練時間由數小時降至約一分鐘",
+       "arXiv:2612.23565（無期刊 DOI，以 arXiv ID 標示）",
+       "電池電芯研發、BMS、儲能與電動車供應鏈；早期壽命預測可降低測試成本，利於台廠電池／儲能產品開發",
+       "arXiv 出版頁（https://arxiv.org/abs/2612.23565v1）"
+      ],
+      [
+       "2026-12-14",
+       "Enabling Real-Time Full-Duplex Omni-Modal Inference on Smartphones（arXiv）",
+       "在 Snapdragon 8 Elite 手機上全端側運行 MiniCPM-o 4.5 全雙工全模態推論；自適應視覺處理降低並行 CPU 解碼延遲 28.8%，protocol-aware 執行減少每 SPEAK 單位 CPU forwards 52.0%",
+       "arXiv:2612.21977（無期刊 DOI，以 arXiv ID 標示）",
+       "手機 SoC、NPU、記憶體、散熱與端側 AI 軟體鏈；端側多模態若普及，拉動高階手機晶片與 LPDDR 規格升級",
+       "arXiv 出版頁（https://arxiv.org/abs/2612.21977v1）"
+      ],
+      [
+       "2026-12-13",
+       "Impact-adaptive phase-transition electrolyte enabling improved safety in liquid electrolyte-based batteries（Nature Communications）",
+       "相變電解液受衝擊時動態調整力學性質，衝擊測試顯示電壓降最低、溫升最小，目標相容既有液態電解液產線並提升安全性",
+       "DOI：10.1038/s41467-026-80963-1",
+       "電池材料、電解液、儲能與電動車安全鏈；若可量產導入，對台灣電池材料與儲能系統為安全差異化方向",
+       "Nature Communications 出版頁（https://www.nature.com/articles/s41467-026-80963-1）"
+      ],
+      [
+       "2026-12-12",
+       "A Physics-Based Compact Circuit Model for Plasticity in Graphene-Ionic Artificial Synaptic Transistors（arXiv；註明已投稿 IEEE Transactions on Electron Devices）",
+       "石墨烯離子 ECRAM 人工突觸元件的物理式緊湊電路模型，於 Keysight ADS 實作並以兩種離子聚合物膜厚元件量測驗證",
+       "arXiv:2612.19609（無期刊 DOI，以 arXiv ID 標示）",
+       "神經形態運算、存算一體、EDA 模型與新興記憶體；屬早期元件／模型階段，台灣半導體研發可長期追蹤",
+       "arXiv 出版頁（https://arxiv.org/abs/2612.19609v1）"
+      ],
+      [
+       "2026-12-12",
+       "Extracellular Electron Transfer Coupled with Thiosulfate Metabolism Enables Selective Lithium Leaching from Spent Lithium-Ion Battery（Environmental Science & Technology）",
+       "硫代硫酸鹽增強 S. oneidensis MR-1 對廢 NCM622 的選擇性鋰生物浸出：5 天鋰浸出由 7.00% 升至 71.37%、Ni/Co/Mn 浸出低於 3.2%，優化條件達 96.87%",
+       "DOI：10.1021/acs.est.6c14810",
+       "電池回收、鋰資源、環保製程與生技供應鏈；台灣電池回收與材料廠可評估低能耗選擇性回收路線，惟實驗室規模至量產仍待驗證",
+       "ACS 出版頁（https://pubs.acs.org/esthag/article/doi/10.1021/acs.est.6c14810/5492986/Extracellular-Electron-Transfer-Coupled-with）"
+      ]
+     ],
+     "sourceUrl": "https://www.nature.com/articles/s43588-026-01083-w"
+    },
+    {
+     "heading": "第26章、判讀摘要",
+     "rows": [
+      [
+       "主軸",
+       "本週訊號",
+       "對台股供應鏈的含意"
+      ],
+      [
+       "光互連／矽光子",
+       "ST Lumiere、Beacon 矽整合雷射、PsiQuantum 矽光子合作同週出現，MoE 論文亦指出互連為解碼瓶頸",
+       "光通訊、CPO、矽光子封測與高速連接為中長線主軸，須分辨平台發表與實際訂單"
+      ],
+      [
+       "記憶體／端側 AI",
+       "Micron LPDDR6 送樣與手機全模態端側推論論文呼應",
+       "高頻寬低功耗記憶體、手機／車用 SoC、散熱與電源管理規格升級"
+      ],
+      [
+       "電池安全與回收",
+       "相變電解液、MetaLife 壽命預測、選擇性鋰生物浸出三篇同週",
+       "電池材料、儲能、回收鏈由產能競賽轉向安全、壽命預測與資源回收差異化"
+      ],
+      [
+       "製造與設計 AI",
+       "Synopsys Sentaurus II、Rapidus DREAM",
+       "EDA 與智慧製造軟體價值提升；先進製程競爭由節點擴及設計／製造模擬能力"
+      ]
+     ]
+    },
+    {
+     "heading": "第27章、台指期夜盤（2027 年 1 月合約）",
+     "rows": [
+      [
+       "時間",
+       "報價",
+       "漲跌（vs 日盤結算 36,914）",
+       "備註",
+       "來源"
+      ],
+      [
+       "15:00 開盤",
+       "36,896 點",
+       "-18 點",
+       "夜盤開盤價",
+       "CubeLV（https://cubelv.com/share/6d10b2a59cd7d19eb622c2c7/12-16-%E4%B8%89-%E5%A4%9C%E7%9B%A4%E5%8F%B0%E6%8C%87%E6%9C%9F%E7%95%B6%E6%B2%96%E7%AD%96%E7%95%A5-%E6%97%A5%E7%9B%A4%E5%A4%A7%E6%BC%B2764%E9%BB%9E%E6%94%B636-867-%E5%A4%9C%E7%9B%A437）"
+      ],
+      [
+       "17:36",
+       "37,014 點",
+       "+100 點",
+       "夜盤高 37,073、低 36,853",
+       "同上"
+      ],
+      [
+       "17:49",
+       "36,979 點",
+       "+65 點",
+       "小台 36,988（+74）、微台 36,979（+65）",
+       "工商時報（https://www.ctee.com.tw/news/20261216701910-430202）"
+      ],
+      [
+       "晚間（時間未標）",
+       "36,989 點",
+       "+75 點",
+       "一度挑戰 37,000",
+       "工商時報（https://www.ctee.com.tw/news/20261216701468-430202）"
+      ],
+      [
+       "約 21:30",
+       "查無可驗證報價",
+       "—",
+       "不以 17:49 價冒充 21:30 價",
+       "—"
+      ]
+     ],
+     "sourceUrl": "https://cubelv.com/share/6d10b2a59cd7d19eb622c2c7/12-16-%E4%B8%89-%E5%A4%9C%E7%9B%A4%E5%8F%B0%E6%8C%87%E6%9C%9F%E7%95%B6%E6%B2%96%E7%AD%96%E7%95%A5-%E6%97%A5%E7%9B%A4%E5%A4%A7%E6%BC%B2764%E9%BB%9E%E6%94%B636-867-%E5%A4%9C%E7%9B%A437"
+    },
+    {
+     "heading": "附錄：主要來源",
+     "rows": [
+      [
+       "出處",
+       "連結"
+      ],
+      [
+       "證交所 MI_INDEX 類股/大盤",
+       "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json（https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json）"
+      ],
+      [
+       "證交所 BFI82U 三大法人金額",
+       "https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json（https://www.twse.com.tw/rwd/zh/fund/BFI82U?dayDate=20261216&type=day&response=json）"
+      ],
+      [
+       "證交所 T86 三大法人買賣超（逐日回溯）",
+       "https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json（https://www.twse.com.tw/rwd/zh/fund/T86?date=20261216&selectType=ALLBUT0999&response=json）"
+      ],
+      [
+       "證交所 MI_MARGN 信用交易",
+       "https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json（https://www.twse.com.tw/rwd/zh/marginTrading/MI_MARGN?date=20261216&selectType=MS&response=json）"
+      ],
+      [
+       "櫃買中心 tpex_index",
+       "https://www.tpex.org.tw/openapi/v1/tpex_index（https://www.tpex.org.tw/openapi/v1/tpex_index）"
+      ],
+      [
+       "櫃買中心 tpex_3insti",
+       "https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading（https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading）"
+      ],
+      [
+       "期交所三大法人期貨契約",
+       "https://www.taifex.com.tw/cht/3/futContractsDate（https://www.taifex.com.tw/cht/3/futContractsDate）"
+      ],
+      [
+       "期交所期貨每日行情",
+       "https://www.taifex.com.tw/cht/3/futDailyMarketReport（https://www.taifex.com.tw/cht/3/futDailyMarketReport）"
+      ]
+     ],
+     "sourceUrl": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261216&type=IND&response=json"
+    }
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "heading": "歷史報告 PDF 與圖表包存檔（Drive 公開連結）",
+   "rows": [
+    [
+     "時間",
+     "報告",
+     "連結"
+    ],
+    [
+     "2026-12-18 03:14",
+     "2026-12-18_0307_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1vtU0DbZ4lbn-wln77a90t0Fdt4lpMSgv/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 20:10",
+     "2026-12-17_2007_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1Mzv13X2buISQNXbehHkLGt_brtKTB5Yu/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 19:10",
+     "2026-12-17_1907_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1QpxYO_nvhUcAJWUIhpQ5hOpJ0jecuHXP/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 18:11",
+     "2026-12-17_1807_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1mIjYmTv7mG9RKisjSSHY184r0PxBU6HS/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 15:11",
+     "2026-12-17_1507_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1vTuaxy1jRCCdarj0_Wg35oBp697LzmMI/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 12:09",
+     "2026-12-17_1207_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1bWJS5RTvaY68hf0uWS8TKc6BnLqzcPt0/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 21:30",
+     "2026-12-17_2130_台股與全球市場完整版產業報告.pdf",
+     "https://drive.google.com/file/d/11H-z_VEiZFuHnGbqffGMI5GyjGQnsOj1/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 21:30",
+     "charts-2026-12-17-2130.zip",
+     "https://drive.google.com/file/d/1WkG2s-C20YTtoFt0faBgOClqAVO-3xK6/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 09:11",
+     "2026-12-17_0907_重大突發速報.pdf",
+     "https://drive.google.com/file/d/10qsVU83-eg6UVYJ0sgRHsL06Dat-Tbt-/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 07:34",
+     "charts-2026-12-17-0730.zip",
+     "https://drive.google.com/file/d/1stpgOpzpb702FY0IPitbJU-n-oaBPR41/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 07:34",
+     "2026-12-17_0730_全球財經早報.pdf",
+     "https://drive.google.com/file/d/1dWxuAcgo-HhI92I2fAIujFYaCUNbWlnB/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 05:10",
+     "2026-12-17_0507_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1oyV9GtIX9Ofu3_Zb6-OIGEQNNzyZ3P-L/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 03:09",
+     "2026-12-17_0307_重大突發速報.pdf",
+     "https://drive.google.com/file/d/17Ep5-BzZbfYMZX_oPz5xHjVpSyGSF8io/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-17 02:07",
+     "2026-12-17_0207_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1SUQ3mkUQIcy2bNvaobsHAeTWq7ADiq6Y/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 23:17",
+     "charts-2026-12-16-2130.zip",
+     "https://drive.google.com/file/d/1twbuEfk7yq-XfU07DuJFoHkEVrlAOo2m/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 23:17",
+     "2026-12-16_2130_台股與全球市場完整版產業報告.pdf",
+     "https://drive.google.com/file/d/1oXFud8PnqB8HpchuO3mNMtNxaeqa3BfQ/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 22:16",
+     "2026-12-16_2207_重大突發速報.pdf",
+     "https://drive.google.com/file/d/1tAvicCkQ1Y-wsEYK9sQ_MrN_81T10Jo-/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 15:10",
+     "2026-12-16_1507_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1qvsCJOQ0xDw9R1qzN0t7MHs2gH22Kpbm/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 14:10",
+     "2026-12-16_1407_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1Vx0FBMllFpzceloYVLNsdnOrPAlXFhIM/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 13:11",
+     "2026-12-16_1307_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1jzIfdgIHiwPdWkGPr4r3eubEX3Y1kB-r/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 12:10",
+     "2026-12-16_1207_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1FCRo9k9KECR6hzT4qZ0c_5ad4eXxXnHS/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 11:12",
+     "2026-12-16_1007_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1zRVo-Uubsepme4-FfPX6S7MLEuCf2AdK/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 08:23",
+     "charts-2026-12-15-2130.zip",
+     "https://drive.google.com/file/d/18pme0d-u1xxnADQ-oC-Z2ftCXZ1NmFmo/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 08:23",
+     "2026-12-15_2130_台股與全球市場完整版產業報告.pdf",
+     "https://drive.google.com/file/d/1bGhX7AlRJ4MCtiY3p6YkLoM4J85XnhpO/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 08:22",
+     "charts-2026-12-16-0730.zip",
+     "https://drive.google.com/file/d/1gVIX2JKF3ntHRY4cxMbBCqcJe70MTBoS/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 08:22",
+     "2026-12-16_0730_全球財經早報.pdf",
+     "https://drive.google.com/file/d/1l6E50aPLDkfecua_JdegJBs587uvdCdK/view?usp=drivesdk"
+    ],
+    [
+     "2026-12-16 08:22",
+     "2026-12-16_0607_重大財經速報.pdf",
+     "https://drive.google.com/file/d/1H3fUr2dTdvEqUZbisD4R5_nsM8ecCfph/view?usp=drivesdk"
+    ]
+   ],
+   "sourceUrl": "https://drive.google.com/"
+  }
+ ]
+}
