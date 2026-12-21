@@ -143,6 +143,16 @@ tr.row-up{background:var(--up-bg)!important}tr.row-down{background:var(--down-bg
 .chart-legend{font-size:12px;color:var(--muted);margin:8px 0 0;display:flex;gap:18px;flex-wrap:wrap}
 .chart-legend.sw{display:inline-block;width:18px;height:3px;border-radius:2px;vertical-align:middle;margin-right:6px}
 .chart-src{font-size:12px;color:var(--faint);margin:4px 0 0}
+.vlight{margin:14px 0 4px}.vlight h4{margin:10px 0 6px;font-size:14px}.vlight-cur{font-weight:800}
+.vlight-bar{position:relative;display:flex;height:26px;border-radius:8px;overflow:visible;margin:22px 0 4px}
+.vlight-seg{height:26px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:800;min-width:0;overflow:hidden;white-space:nowrap}
+.vlight-seg:first-child{border-radius:8px 0 0 8px}.vlight-seg:last-child{border-radius:0 8px 8px 0}
+.vlight-seg.on{outline:3px solid var(--ink);outline-offset:-3px}
+.vlight-marker{position:absolute;top:-20px;transform:translateX(-50%);font-size:12px;font-weight:900;color:var(--ink);white-space:nowrap}
+.vlight-marker:after{content:"";position:absolute;left:50%;top:16px;transform:translateX(-50%);border:6px solid transparent;border-top-color:var(--ink)}
+.vlight-ranges{display:flex;font-size:11px;color:var(--muted)}
+.vlight-ranges span{text-align:center;min-width:0;overflow:hidden}
+.vlight-basis{font-size:12px;color:var(--muted);margin:4px 0 10px}
 .share-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
 .hero-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
 .btn{display:inline-flex;align-items:center;min-height:38px;padding:7px 14px;border-radius:8px;border:1.5px solid var(--navy2);background:var(--card);color:var(--navy2);font-family:inherit;font-size:13.5px;font-weight:800;cursor:pointer;text-decoration:none}
@@ -475,6 +485,20 @@ return "<span>"+esc(q.name)+" "+esc(q.value)+"（"+esc(q.change)+"・"+esc(q.dat
 "<button type='button' class='btn primary' onclick=\"copyText(document.getElementById('social-post').value,this)\">複製貼文文字</button>"+
 "<a class='btn line' href='"+lineShareUrl(d)+"' target='_blank' rel='noopener'>LINE 分享</a></div></section>";
 }
+
+function valuationLightsHtml(v){
+if(!v||!v.lights)return"";
+return v.lights.map(function(L){
+var cur=L.bands.filter(function(b){return L.value>=b.min&&(L.value<b.max||b===L.bands[L.bands.length-1])})[0]||L.bands[L.bands.length-1];
+var pct=Math.max(0,Math.min(100,(L.value-L.scaleMin)/(L.scaleMax-L.scaleMin)*100));
+var segs=L.bands.map(function(b){var w=(Math.min(b.max,L.scaleMax)-Math.max(b.min,L.scaleMin));
+return "<div class='vlight-seg"+(b===cur?" on":"")+"' style='flex:"+w+" 1 0;background:"+b.color+"' title='"+esc(b.label+" "+b.range)+"'>"+esc(b.label)+"</div>"}).join("");
+var ranges=L.bands.map(function(b){var w=(Math.min(b.max,L.scaleMax)-Math.max(b.min,L.scaleMin));
+return "<span style='flex:"+w+" 1 0'>"+esc(b.range)+"</span>"}).join("");
+return "<div class='vlight'><h4>"+esc(L.title)+"</h4><p class='vlight-cur'>目前燈號：<span style='color:"+cur.color+"'>● "+esc(cur.label)+"</span>（"+esc(L.display)+"，資料日期 "+esc(L.date)+"）</p>"+
+"<div class='vlight-bar' role='img' aria-label='"+esc(L.title+"目前"+cur.label+" "+L.display)+"'><div class='vlight-marker' style='left:"+pct+"%'>▼ "+esc(L.display)+"</div>"+segs+"</div>"+
+"<div class='vlight-ranges'>"+ranges+"</div><p class='vlight-basis'>"+esc(L.basis)+"燈號為歷史區間相對位置，不構成投資建議。</p></div>"}).join("");
+}
 function renderOverview(d){
 resetSources(d);
 var rest=d.quotes.filter(function(q){return!CORE.some(function(k){return q.name.indexOf(k)===0})});
@@ -502,7 +526,7 @@ if(d.chartSeries)main+=chartCardHtml("ov-chart1","加權指數趨勢",true);
 if(d.dualSeries)main+=chartCardHtml("ov-chart2","標普500 費半 SOX（首點=100）",true);
 if(d.valuation&&d.valuation.rows)
 main+=sectionCard("估值專欄：本益比河流圖與巴菲特指標",d.valuation.rows,
-"<p class='source-note'>"+esc(d.valuation.note)+fnLink(d.valuation.sourceUrl,d.valuation.source)+"</p>",{noFold:true});
+valuationLightsHtml(d.valuation)+"<p class='source-note'>"+esc(d.valuation.note)+fnLink(d.valuation.sourceUrl,d.valuation.source)+"</p>",{noFold:true});
 if(d.inventoryHighlights&&d.inventoryHighlights.length)
 main+=sectionCard("庫存／backlog 重點",[["產品","庫存水位／backlog","資料日期","來源"]].concat(
 d.inventoryHighlights.map(function(x){return[x.product,x.status,x.date,x.source+"（"+x.sourceUrl+"）"]})),"",{noFold:true});
