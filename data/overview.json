@@ -6882,5 +6882,216 @@
    "label": "【今日事件】",
    "text": "中東油輪攻擊後續（荷姆茲再起火、巴斯拉兩說並陳，未證實已標明）；突發事件搭配延遲行情留意時點落差。"
   }
- ]
+ ],
+ "globalEvents": {
+  "title": "全球重大公司事件行事曆＋結果跟進（常設，2026-12-21整理）",
+  "updatedAt": "2026-12-21 20:27",
+  "upcoming": [
+   [
+    "日期時間（台北）",
+    "公司",
+    "事件",
+    "全球影響",
+    "關注點",
+    "來源"
+   ],
+   [
+    "2026-12-22（二）05:00–06:15",
+    "SpaceX",
+    "星艦第16次試飛再嘗試（12/20因地面推進劑系統洩漏中止；12/23同時間為最後備援窗，錯過則暫停至2027-01-04）",
+    "航太／衛星通訊：首次同任務雙回收（助推器＋飛船塔臂捕獲）與24顆Starlink V3部署，牽動發射成本與星鏈擴容",
+    "雙回收成敗、V3衛星部署、地面系統修復",
+    "SpaceX星艦第16次試飛中止與再試窗口：（https://news.china.com/socialgd/10000169/20261221/50065932.html）"
+   ],
+   [
+    "2026-12-24（四）約04:02（預估）",
+    "SpaceX",
+    "獵鷹9號 Starlink 15-21批次發射（范登堡）",
+    "衛星通訊：高傾角殼層擴容，支撐航空/海上/直連手機服務",
+    "助推器海上回收、部署成功與否",
+    "全球火箭發射時刻表（NewSpace Lab）：（https://www.newspacelab.com/rocket-launch）"
+   ],
+   [
+    "2026-12-28（一）約09:48（預估）",
+    "SpaceX／美國太空軍",
+    "獵鷹9號 USSF-494機密任務（酬載內容官方未證實）",
+    "航太／國防通訊：低軌資料傳輸與指管韌性",
+    "發射與回收結果；酬載傳聞未證實",
+    "全球火箭發射時刻表（NewSpace Lab）：（https://www.newspacelab.com/rocket-launch）"
+   ],
+   [
+    "2027-01-02（六）前後（未公布）",
+    "Tesla",
+    "2026 Q4生產/交車/儲能部署公布（慣例季末後第2天，官方未定日期；共識約47.7萬輛）",
+    "電動車供應鏈/能源：全年交車能否破紀錄、電池供應瓶頸",
+    "交車數vs共識、儲能部署、全年總量",
+    "Tesla Q4 2026交車公布時點與共識：（https://www.tradingkey.com/analysis/stocks/us-stocks/262354240-tesla-q4-deliveries-preview-tsla-stock-381-72-pivot-477000-consensus-record-year-december-20-2026-tradingkey）"
+   ],
+   [
+    "2027-01-05（二）～01-09（六）",
+    "CES 2027（AMD/NVIDIA/Qualcomm等）",
+    "CES展會；AMD Lisa Su 1/6 02:00台北時間演講；NVIDIA黃仁勳傳1/6 04:00台北時間閉門演講（官方議程未列，未證實）；Qualcomm 1/7 02:40主題演講",
+    "AI算力/消費電子：實體AI、機器人、自駕與PC晶片路線圖",
+    "新晶片/合作案、AI資本支出訊號",
+    "CES 2027議程與NVIDIA演講報導（未證實）：（https://fpsgen.com/news/ces-2027-schedule-nvidia-amd-intel-keynote-times）"
+   ],
+   [
+    "2027-01-08（五）13:30",
+    "台積電",
+    "2026年12月營收公布",
+    "半導體供應鏈：Q4營收落點與AI需求強度先行指標",
+    "月營收年增、Q4是否達財測區間",
+    "台積電12月營收與法說時程整理：（https://www.cmelitegroup.com/zh-tw/knowledge-hub/tsmc-earnings-date/）"
+   ],
+   [
+    "2027-01-上旬（未公布）",
+    "Airbus／Boeing",
+    "2026全年訂單與交付量公布",
+    "航太供應鏈：Airbus目標約870架需12月交161架（歷史紀錄138架）；Boeing已稱737全年500架目標達不到",
+    "全年交付、2027產能爬坡指引",
+    "Airbus/Boeing 2026交付目標與11月數據：（https://aerospaceglobalnews.com/news/airbus-boeing-2026-aircraft-delivery-targets/）"
+   ],
+   [
+    "2027-01-上旬（預期，未確認）",
+    "OPEC+",
+    "JMMC監測會議預期舉行（官方未公布日期；2027產量水準決策已延至2027-06-06部長會議）",
+    "能源：配額執行與油價、航運保險成本",
+    "是否提前調整產量、合規率",
+    "OPEC+會議排程與2027決策時程：（https://worldoilmonitor.com/opec-meeting-schedule）"
+   ],
+   [
+    "2027-01-14（四）14:00（媒體報導，待公司確認）",
+    "台積電",
+    "Q4法說會：2027資本支出與營收展望（外資估CapEx 800–850億美元、營收成長35–40%）",
+    "AI供應鏈定錨：先進製程/CoWoS擴產牽動全球設備與材料訂單",
+    "CapEx、N2/A16需求、毛利率、出口限制影響",
+    "台積電1月14日法說與2027展望（聯合新聞網）：（https://udn.com/news/story/7252/9935057?from=udn_mobile_indexrecommend）"
+   ],
+   [
+    "2027-01-14（四）美股盤前",
+    "JPMorgan等美國大銀行",
+    "Q4財報季開跑（JPM、C、MS、WFC 1/14；BAC 1/15）",
+    "金融：信貸品質、投行/交易收入、AI融資曝險",
+    "淨利息收入、信貸損失、資本回饋",
+    "Q4 2026財報季行事曆（銀行已確認日期）：（https://www.dualfinances.com/q4-earnings-season-calendar/）"
+   ],
+   [
+    "2027-01-18（一）～01-22（五）",
+    "世界經濟論壇（WEF）",
+    "達沃斯年會（主題：Deliberate Conversations on the Future）",
+    "全球政策/貿易/能源/AI治理訊號，逾100國政府與1,000家企業參與",
+    "關稅、能源轉型、AI監管表態",
+    "WEF達沃斯2027年會：（https://www.weforum.org/stories/forum-in-focus/phrases-you-might-hear-at-davos-wef-2027）"
+   ],
+   [
+    "2027-01-19（二）美股盤前",
+    "Goldman Sachs",
+    "Q4財報（已確認日期）",
+    "金融：投行承銷與交易、AI資料中心融資參與",
+    "投行收入、信貸曝險",
+    "Q4 2026財報季行事曆（銀行已確認日期）：（https://www.dualfinances.com/q4-earnings-season-calendar/）"
+   ],
+   [
+    "2027-01-20（三）約03:35（預估）",
+    "Boeing／ULA",
+    "Starliner-1任務預估發射",
+    "航太：商業載人運輸雙供應商格局",
+    "發射與對接結果",
+    "全球火箭發射時刻表（NewSpace Lab）：（https://www.newspacelab.com/rocket-launch）"
+   ],
+   [
+    "2027-01-20（三）美股盤後/盤前（未確認）",
+    "Intel／GE／P&G",
+    "Q4財報（第三方行事曆列示，待公司確認）",
+    "半導體/工業/消費：Intel先進製程競爭進度",
+    "代工訂單、資本支出",
+    "財報行事曆（第三方，未確認日期）：（https://www.flowtopia.co/earnings-calendar）"
+   ],
+   [
+    "2027-01-21（四）美股盤後（未確認）",
+    "Netflix／SLB",
+    "Q4財報（第三方行事曆列示，待公司確認）",
+    "串流/能源服務：訂閱與油田服務需求",
+    "訂閱數、能源資本支出訊號",
+    "財報行事曆（第三方，未確認日期）：（https://www.flowtopia.co/earnings-calendar）"
+   ]
+  ],
+  "followup": [
+   [
+    "日期",
+    "公司",
+    "事件",
+    "結果",
+    "關鍵結果",
+    "市場/供應鏈影響",
+    "來源"
+   ],
+   [
+    "2026-12-07～12-08",
+    "Airbus／Boeing",
+    "11月交付公布",
+    "已公布",
+    "Airbus 11月交88架（10月底累計621架＋88＝11月底累計709架）；Boeing交45架、累計569架，737全年500架目標確定達不到",
+    "航太供應仍緊，航空公司機隊擴充受限至2027",
+    "Airbus/Boeing 2026交付目標與11月數據：（https://aerospaceglobalnews.com/news/airbus-boeing-2026-aircraft-delivery-targets/）"
+   ],
+   [
+    "2026-12-09",
+    "Broadcom",
+    "Q4財報",
+    "已公布",
+    "營收354億美元（年增97%），AI半導體營收223億美元（年增245%），FY27 AI營收指引上修至1,250億美元；Q1毛利率指引約71%",
+    "客製AI晶片需求強勁，但保證/融資安排規模擴大受關注",
+    "2026年12月財報彙整（Broadcom/Oracle/Micron）：（https://earnings.wongjai.com/en/earnings/）"
+   ],
+   [
+    "2026-12-11",
+    "OpenAI",
+    "GPT-6.3 Astra旗艦模型發布",
+    "已發布",
+    "原生影音理解、24小時持續代理模式，API定價每百萬token輸入8/輸出40美元",
+    "AI代理算力需求與模型價格競爭再升級",
+    "OpenAI 12月新模型整理：（https://www.7web.com.tw/blog/openai-gpt-6-3-astra-gpt-live-1-2-skydive-guide）"
+   ],
+   [
+    "2026-12-14",
+    "Oracle",
+    "FY27 Q2財報",
+    "已公布",
+    "營收220.9億美元（年增38%），OCI年增146%；自由現金流負244億美元，RPO降至6,380億美元（季減260億）",
+    "AI資料中心融資壓力轉向客戶/供應商先墊，雲端CapEx可持續性受檢視",
+    "2026年12月財報彙整（Broadcom/Oracle/Micron）：（https://earnings.wongjai.com/en/earnings/）"
+   ],
+   [
+    "2026-12-18",
+    "OpenAI",
+    "GPT-Live-1.2全雙工視訊模型發布",
+    "已發布",
+    "同時聽/說/看，成付費方案預設語音模型",
+    "即時多模態推理需求推升推論算力",
+    "OpenAI 12月新模型整理：（https://www.7web.com.tw/blog/openai-gpt-6-3-astra-gpt-live-1-2-skydive-guide）"
+   ],
+   [
+    "2026-12-19前後",
+    "Micron",
+    "FY27 Q1財報",
+    "已公布",
+    "營收636.1億美元、非GAAP EPS 39.93美元、毛利率87.0%，均優於指引高標；Q2指引成長放緩至季增7%",
+    "記憶體/HBM供需與報價風向球，指引放緩引發獲利了結",
+    "2026年12月財報彙整（Broadcom/Oracle/Micron）：（https://earnings.wongjai.com/en/earnings/）"
+   ],
+   [
+    "2026-12-20",
+    "SpaceX",
+    "星艦第16次試飛",
+    "中止/延期",
+    "倒數約20分鐘前因地面推進劑系統洩漏中止（天氣與船隻接近航線亦為因素），箭體本身無故障；改12/22再試（台北時間）",
+    "雙回收驗證延後，地面設施周轉成高頻發射瓶頸",
+    "SpaceX星艦第16次試飛中止與再試窗口：（https://news.china.com/socialgd/10000169/20261221/50065932.html）"
+   ]
+  ],
+  "notes": [
+   "未來30天：2026-12-22～2027-01-21；近14天跟進：2026-12-07～2026-12-21。只收可能牽動全球供應鏈、能源、AI算力、金融或航太版圖的公司事件；官方未定時刻標未公布/預估/待確認不補造，傳聞標未證實；時間為台北時間，事件時間可能因官方調整而變動，請以來源原文為準。本內容為資訊整理，不構成投資建議。"
+  ]
+ }
 }

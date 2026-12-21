@@ -1,6 +1,6 @@
 {
  "title": "產業分析",
- "updatedAt": "2026-12-21 19:44",
+ "updatedAt": "2026-12-21 20:27",
  "sections": [
   {
    "heading": "申請上市櫃公司行事曆（近6個月完整在審/已通過，2026-06-21至2026-12-21整理）",
@@ -664,6 +664,516 @@
    ],
    "notes": [
     "口徑：公開來源查證之合作/簽約消息；金額、期間未公布者標未公布，傳聞未證實者不列入或標明未證實，不寫成事實。"
+   ]
+  },
+  {
+   "heading": "美國科技大廠現金流與融資安全性（常設，2026-12-21整理，單位：十億美元）",
+   "rows": [
+    [
+     "公司",
+     "自由現金流 FCF（TTM）",
+     "FCF利潤率",
+     "現金+短投",
+     "淨負債",
+     "安全性燈號",
+     "融資難易",
+     "財報截至",
+     "來源"
+    ],
+    [
+     "Apple",
+     "136.1",
+     "28.4%",
+     "56.7",
+     "23.4",
+     "安全（8/12）",
+     "極易",
+     "2026-09-26",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json）"
+    ],
+    [
+     "Microsoft",
+     "60.0",
+     "17.3%",
+     "64.5",
+     "-29.0",
+     "極安全（10/12）",
+     "極易",
+     "2026-09-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json）"
+    ],
+    [
+     "Alphabet",
+     "19.7",
+     "4.2%",
+     "265.1",
+     "-139.0",
+     "穩健（7/12）",
+     "極易",
+     "2026-09-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json）"
+    ],
+    [
+     "Amazon",
+     "-46.9",
+     "-5.9%",
+     "114.2",
+     "66.1",
+     "緊張（2/12）",
+     "易",
+     "2026-09-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json）"
+    ],
+    [
+     "Meta",
+     "28.6",
+     "11.9%",
+     "82.4",
+     "1.2",
+     "穩健（7/12）",
+     "易",
+     "2026-09-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json）"
+    ],
+    [
+     "NVIDIA",
+     "148.7",
+     "41.1%",
+     "53.5",
+     "-21.1",
+     "極安全（12/12）",
+     "易",
+     "2026-10-25",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json）"
+    ],
+    [
+     "Tesla",
+     "3.3",
+     "3.2%",
+     "45.4",
+     "-37.5",
+     "留意（5/12）",
+     "中易",
+     "2026-09-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json）"
+    ],
+    [
+     "Broadcom",
+     "45.3",
+     "42.5%",
+     "28.6",
+     "28.6",
+     "極安全（10/12）",
+     "中易",
+     "2026-11-01",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json）"
+    ],
+    [
+     "Oracle",
+     "-43.2",
+     "-55.5%",
+     "34.7",
+     "100.1",
+     "危險（-4/12）",
+     "困難",
+     "2026-11-30",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json）"
+    ]
+   ],
+   "notes": [
+    "主表為摘要：TTM＝最近四季合計，至各家最新財報季；FCF＝營運現金流－CapEx。完整主表、安全性評分判讀與現金流河流圖收進下方折疊，點開才顯示。燈號為財報指標相對分級，不構成投資建議。",
+    "口徑提醒：主表FCF為TTM（最近四季合計，9家合計351.6十億美元）；河流圖合計30.6為最新單季FCF、歷史平均72.6為單季平均，兩者口徑不同不可直接比較。Oracle評分-4/12為五項指標加總可為負（FCF利潤率-2、利息保障-1、CapEx/OCF-2、現金覆蓋+1等），依門檻<2為危險。",
+    "整體判讀：AI資本支出使多家FCF大幅收縮甚至轉負（Amazon、Oracle TTM為負，Alphabet/Meta最新季為負），融資由用現金轉向發債＋股權＋表外租賃/SPV；未開始租賃承諾據報導五家合計約1.1兆美元，不在總負債內。Oracle評等距垃圾級僅一級、發債成本最高，為九家中融資最緊張者。",
+    "融資/評等來源：2026年科技業發債與評等彙整（Microsoft AAA、Alphabet AA+、Amazon/Meta AA-、Oracle BBB/Baa2、NVIDIA 發債）：（https://thesynthesisai.substack.com/p/the-duration）",
+    "融資/評等來源：Mag7 發債彙整（Apple 再融資、Tesla 未動用額度、Meta/Oracle 11月發債利差、Oracle BBB-）：（https://calculateddegens.com/research/why-mag-7-sell-bonds/）",
+    "融資/評等來源：2026年 hyperscaler 發債金額統計（至2026-12-15）：（https://www.yieldtheory.app/research/hyperscaler-bond-issuance）",
+    "融資/評等來源：AI 債務帳本：發債、未開始租賃承諾、Oracle CDS：（https://blockwest.co/research/ai-debt-ledger-bonds-private-credit-off-balance-sheet-october-2026/）",
+    "融資/評等來源：S&P 將 NVIDIA AA 列 CreditWatch 負向（2026-11-25）：（https://www.cnbc.africa/2026/sp-warns-nvidia-credit-rating-could-be-cut-over-rising-management-and-governance-risk）",
+    "融資/評等來源：Oracle 發債與 S&P 調降至 BBB-（2026-07-09）：（http://dealroom.co/news/139759-oracle-taps-25b-bond-as-debt-hits-130b-and-rating-slips-to-junk-s-edge/）"
+   ]
+  },
+  {
+   "heading": "美國科技大廠現金流與融資安全性（常設，2026-12-21整理，單位：十億美元）",
+   "rows": [
+    [
+     "公司",
+     "財報截至",
+     "營運現金流",
+     "CapEx",
+     "自由現金流",
+     "FCF利潤率",
+     "現金+短投",
+     "總負債",
+     "一年內到期",
+     "淨負債",
+     "利息保障(倍)",
+     "淨負債/EBITDA",
+     "CapEx/OCF",
+     "來源"
+    ],
+    [
+     "Apple",
+     "2026-09-26",
+     "145.1",
+     "9.0",
+     "136.1",
+     "28.4%",
+     "56.7",
+     "80.1",
+     "11.9",
+     "23.4",
+     "—",
+     "0.14",
+     "6%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json）"
+    ],
+    [
+     "Microsoft",
+     "2026-09-30",
+     "195.9",
+     "135.9",
+     "60.0",
+     "17.3%",
+     "64.5",
+     "35.5",
+     "4.4",
+     "-29.0",
+     "50.6",
+     "-0.14",
+     "69%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json）"
+    ],
+    [
+     "Alphabet",
+     "2026-09-30",
+     "179.6",
+     "159.8",
+     "19.7",
+     "4.2%",
+     "265.1",
+     "126.1",
+     "1.0",
+     "-139.0",
+     "51.0",
+     "-0.75",
+     "89%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json）"
+    ],
+    [
+     "Amazon",
+     "2026-09-30",
+     "168.3",
+     "215.2",
+     "-46.9",
+     "-5.9%",
+     "114.2",
+     "180.3",
+     "7.2",
+     "66.1",
+     "23.3",
+     "0.42",
+     "128%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json）"
+    ],
+    [
+     "Meta",
+     "2026-09-30",
+     "133.1",
+     "104.4",
+     "28.6",
+     "11.9%",
+     "82.4",
+     "83.7",
+     "2.7",
+     "1.2",
+     "35.1",
+     "0.01",
+     "78%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json）"
+    ],
+    [
+     "NVIDIA",
+     "2026-10-25",
+     "158.9",
+     "10.1",
+     "148.7",
+     "41.1%",
+     "53.5",
+     "32.4",
+     "0.0",
+     "-21.1",
+     "298.5",
+     "-0.09",
+     "6%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json）"
+    ],
+    [
+     "Tesla",
+     "2026-09-30",
+     "18.7",
+     "15.4",
+     "3.3",
+     "3.2%",
+     "45.4",
+     "8.0",
+     "1.3",
+     "-37.5",
+     "10.0",
+     "-4.10",
+     "82%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json）"
+    ],
+    [
+     "Broadcom",
+     "2026-11-01",
+     "47.2",
+     "2.0",
+     "45.3",
+     "42.5%",
+     "28.6",
+     "57.2",
+     "0.0",
+     "28.6",
+     "17.3",
+     "0.52",
+     "4%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json）"
+    ],
+    [
+     "Oracle",
+     "2026-11-30",
+     "51.3",
+     "94.5",
+     "-43.2",
+     "-55.5%",
+     "34.7",
+     "134.9",
+     "9.9",
+     "100.1",
+     "4.6",
+     "2.66",
+     "184%",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json）"
+    ]
+   ],
+   "notes": [
+    "口徑：總負債＝流動＋非流動借款（不含租賃負債與未開始租賃承諾）；淨負債＝總負債－（現金+短投），負值為淨現金；EBITDA＝營業利益＋折舊攤銷（近似）；Apple利息支出未以XBRL標籤揭露，利息保障標「—」；循環信貸額度僅Tesla以XBRL揭露未動用額度300億美元，其餘未揭露不補造。Amazon/NVIDIA CapEx為取得生產性資產口徑，其餘為購置不動產廠房設備。數值未四捨五入原值計算、顯示至小數一位，OCF-CapEx與FCF顯示值可能有0.1尾差。"
+   ]
+  },
+  {
+   "heading": "美國科技大廠現金流與融資安全性（常設，2026-12-21整理，單位：十億美元）",
+   "rows": [
+    [
+     "公司",
+     "評分",
+     "安全性燈號",
+     "融資難易",
+     "判讀"
+    ],
+    [
+     "Apple",
+     "8/12",
+     "安全",
+     "極易",
+     "評等未查證公開可靠來源；2026/11 發債屬再融資型，FY2026 未發長期債（注11）"
+    ],
+    [
+     "Microsoft",
+     "10/12",
+     "極安全",
+     "極易",
+     "AAA（注10）；2026 年發債約250億美元（注12），淨現金"
+    ],
+    [
+     "Alphabet",
+     "7/12",
+     "穩健",
+     "極易",
+     "AA+（注10）；2026 年多幣別發債約838億美元、含100年期英鎊債（注12、13），現金+短投遠大於總負債"
+    ],
+    [
+     "Amazon",
+     "2/12",
+     "緊張",
+     "易",
+     "AA- 區間（注10）；2026 年發債約946億美元（注12），但 FCF 已轉負、發債成本上升"
+    ],
+    [
+     "Meta",
+     "7/12",
+     "穩健",
+     "易",
+     "AA- 區間（注10）；2026 年發債約501億美元（注12），11月新債利差較4月明顯走寬（注11）"
+    ],
+    [
+     "NVIDIA",
+     "12/12",
+     "極安全",
+     "易",
+     "S&P AA（2026/11/25 列 CreditWatch 負向）/Moody's Aa1（注14）；2026/6 發債250億美元（注10）"
+    ],
+    [
+     "Tesla",
+     "5/12",
+     "留意",
+     "中易",
+     "評等未查證公開可靠來源；未動用信用額度300億美元（SEC XBRL 揭露，注7）、淨現金，近期無發債（注11）"
+    ],
+    [
+     "Broadcom",
+     "10/12",
+     "極安全",
+     "中易",
+     "評等未查證公開可靠來源；自身負債可控，但市場傳出大型 SPV/私募融資安排（未證實，注11）"
+    ],
+    [
+     "Oracle",
+     "-4/12",
+     "危險",
+     "困難",
+     "S&P BBB-（2026/7/9 調降，距垃圾級一級）/Moody's Baa2 負向（注11、15）；2026/11 發債100億美元票面7.00~8.65%（注11）"
+    ]
+   ],
+   "notes": [
+    "評分（滿分12）：FCF利潤率（≥25%:+3、≥15%:+2、≥5%:+1、≥0%:0、<0%:-2）＋淨負債/EBITDA（≤0:+3、≤1:+2、≤2.5:+1、≤4:0、>4:-2）＋利息保障（≥20倍:+2、≥10:+1、≥5:0、<5:-1、未揭露:0）＋現金覆蓋一年內到期負債（≥5倍或無到期:+2、≥2:+1、≥1:0、<1:-1）＋CapEx/OCF（≤30%:+2、≤70%:+1、≤100%:0、>100%:-2）。燈號：≥10極安全、8~9安全、6~7穩健、4~5留意、2~3緊張、<2危險。"
+   ]
+  },
+  {
+   "heading": "美國科技大廠現金流與融資安全性（常設，2026-12-21整理，單位：十億美元）",
+   "rows": [
+    [
+     "公司",
+     "季數",
+     "歷史平均每季FCF",
+     "標準差σ",
+     "最新季FCF",
+     "來源"
+    ],
+    [
+     "9家合計",
+     "—",
+     "72.6",
+     "—",
+     "30.6（2026Q3口徑，落在平均-1σ附近）",
+     "SEC EDGAR XBRL彙整（https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json）"
+    ],
+    [
+     "Apple",
+     "40",
+     "22.4",
+     "9.3",
+     "25.9",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json）"
+    ],
+    [
+     "Microsoft",
+     "40",
+     "13.7",
+     "6.1",
+     "18.6",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json）"
+    ],
+    [
+     "Alphabet",
+     "40",
+     "11.6",
+     "7.6",
+     "-9.1",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json）"
+    ],
+    [
+     "Amazon",
+     "39",
+     "1.5",
+     "11.3",
+     "-34.8",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json）"
+    ],
+    [
+     "Meta",
+     "40",
+     "7.4",
+     "4.3",
+     "-1.2",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json）"
+    ],
+    [
+     "NVIDIA",
+     "33",
+     "9.7",
+     "12.8",
+     "43.8",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json）"
+    ],
+    [
+     "Tesla",
+     "37",
+     "0.8",
+     "1.3",
+     "1.5",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json）"
+    ],
+    [
+     "Broadcom",
+     "38",
+     "4.5",
+     "2.9",
+     "13.3",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json）"
+    ],
+    [
+     "Oracle",
+     "38",
+     "0.6",
+     "5.8",
+     "-24.4",
+     "SEC EDGAR XBRL（https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json）"
+    ]
+   ],
+   "notes": [
+    "現金流河流圖：每季FCF、歷史平均±1σ/±2σ區間帶，點線直連；圖表預設收合於本折疊內。9家合計以各家財報季末所屬日曆季歸類，財年不同者有時間差；合計30.6為最新單季FCF，非TTM加總。資料來源SEC EDGAR XBRL（10-Q/10-K），整理日期2026-12-21。"
+   ],
+   "chartImages": [
+    {
+     "src": "charts/combined.png",
+     "caption": "combined 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Apple.png",
+     "caption": "Apple 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Microsoft.png",
+     "caption": "Microsoft 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Alphabet.png",
+     "caption": "Alphabet 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Amazon.png",
+     "caption": "Amazon 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Meta.png",
+     "caption": "Meta 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/NVIDIA.png",
+     "caption": "NVIDIA 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Tesla.png",
+     "caption": "Tesla 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Broadcom.png",
+     "caption": "Broadcom 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    },
+    {
+     "src": "charts/Oracle.png",
+     "caption": "Oracle 現金流河流圖（每季FCF，歷史平均±1σ/±2σ；來源：SEC EDGAR XBRL，2026-12-21整理）"
+    }
    ]
   },
   {
