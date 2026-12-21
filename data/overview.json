@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22 07:07",
- "theme": "【重大突發速報】科威特軍方證實應對敵對無人機與飛彈威脅、全國警報，伊朗革命衛隊宣稱目標為阿里薩利姆空軍基地，傷亡損壞未公布、命中未證實；伊拉克迪卡爾車輛遭襲4死含3名伊朗籍，攻擊者歸因未獲美國官方證實。【探吉晚報】加權指數大漲1,083.31點收39,520.69點（+2.82%），全類股皆漲，櫃買304.80點（+1.55%）。三大法人同步買超602.88億元（外資+472.15、投信+32.91、自營商+97.82億元）；個股受0056過渡調整第1段被動流量主導。外資台指期淨空擴大至107,488口、投信淨多102,386口土洋極度對作，散戶微台多空比降至+16.42%。日本升息至1.50%今日生效，Fed 1月升息機率83.8%；DRAM現貨續跌、HBM供不應求，SCFI 3,812.91點（12/18）連4漲。突發國際事件搭配延遲行情，判讀須留意時點落差。",
+ "updatedAt": "2026-12-22 07:30",
+ "theme": "【探吉晨報】美股連四漲：道瓊49,799.83點（+0.45%）、標普7,349.16點（+0.66%）、那指25,017.28點（+0.52%），費半逆跌0.67%收10,125.62點，晶片出口管制法案兩院過關、設備股跌逾3%，10年債殖利率重回5.01%。台指期夜盤收39,880點（高40,074未守4萬、正價差359.31點）；昨日加權大漲1,083.31點收39,520.69點，三大法人買超602.88億元，外資台指期淨空107,488口與投信淨多102,386口極度對作。清晨科威特全國警報、伊拉克車輛遭襲4死（07:07速報）。今日台灣11月外銷訂單與失業率16:00公布，週三美國PCE與GDP終值。突發國際事件搭配延遲行情，判讀須留意時點落差。",
  "quotes": [
   {
    "name": "加權指數",
@@ -20,130 +20,130 @@
   },
   {
    "name": "台指期夜盤（1月）",
-   "value": "39,571",
-   "change": "+842 (+2.17%)",
-   "date": "2026-12-18夜盤收盤（12/19清晨）",
-   "source": "旺得富理財網",
-   "sourceUrl": "https://wantrich.chinatimes.com/news/20261219900039-420101"
+   "value": "39,880",
+   "change": "較日盤收+7（高40,074）",
+   "date": "2026-12-21夜盤收盤",
+   "source": "盤前彙整",
+   "sourceUrl": "https://www.youtube.com/shorts/LiSt9mAhOVo"
   },
   {
    "name": "標普500",
-   "value": "7,301.33",
-   "change": "+104.73 (+1.46%)",
-   "date": "2026-12-18 收盤",
-   "source": "Newtalk新聞",
-   "sourceUrl": "https://newtalk.tw/news/view/2026-12-19/1077791"
+   "value": "7,349.16",
+   "change": "+47.83 (+0.66%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
+   "sourceUrl": "https://cubelv.com/share/f96f70cc2515dbb5e6a0ccb0/12-21-%E4%B8%80-%E7%BE%8B%E8%82%A1%E9%80%A3%E5%9B%9B%E6%BC%B2-10-%E5%B9%B4%E5%82%B5%E9%87%8D%E5%9B%9E-5-%E6%99%B6%E7%89%87%E8%A8%AD%E5%82%99%E8%82%A1%E5%8F%97%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%8B%96%E7%B4%AF"
   },
   {
    "name": "道瓊工業",
-   "value": "49,574.63",
-   "change": "+600.84 (+1.23%)",
-   "date": "2026-12-18 收盤",
-   "source": "Newtalk新聞",
+   "value": "49,799.83",
+   "change": "+225.20 (+0.45%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://newtalk.tw/news/view/2026-12-19/1077791"
   },
   {
    "name": "那斯達克",
-   "value": "24,888.18",
-   "change": "+468.00 (+1.92%)",
-   "date": "2026-12-18 收盤",
-   "source": "Newtalk新聞",
+   "value": "25,017.28",
+   "change": "+129.10 (+0.52%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://newtalk.tw/news/view/2026-12-19/1077791"
   },
   {
    "name": "費半 SOX",
-   "value": "10,194.41",
-   "change": "+14.38 (+0.14%)",
-   "date": "2026-12-18 收盤",
-   "source": "Newtalk新聞",
+   "value": "10,125.62",
+   "change": "-68.79 (-0.67%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://newtalk.tw/news/view/2026-12-19/1077791"
   },
   {
    "name": "台積電 ADR (TSM)",
-   "value": "355.06 美元",
-   "change": "-2.01 (-0.56%)",
-   "date": "2026-12-18 收盤",
-   "source": "旺得富理財網",
+   "value": "358.04 美元",
+   "change": "+2.98 (+0.84%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://wantrich.chinatimes.com/news/20261219900018-420201"
   },
   {
    "name": "輝達 NVDA",
-   "value": "141.22 美元",
-   "change": "+3.45 (+2.50%)",
-   "date": "2026-12-18 收盤",
-   "source": "旺得富理財網",
+   "value": "141.44 美元",
+   "change": "+0.22 (+0.16%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://wantrich.chinatimes.com/news/20261219900018-420201"
   },
   {
    "name": "美光 MU",
-   "value": "806.37 美元",
-   "change": "-53.44 (-6.22%)",
-   "date": "2026-12-18 收盤",
-   "source": "旺得富理財網",
+   "value": "800.00 美元",
+   "change": "-6.37 (-0.79%)",
+   "date": "2026-12-21 收盤",
+   "source": "CubeLV美股晨報",
    "sourceUrl": "https://wantrich.chinatimes.com/news/20261219900018-420201"
   },
   {
    "name": "VIX 恐慌指數",
-   "value": "17.39",
-   "change": "-14.67%",
-   "date": "2026-12-18 收盤",
-   "source": "市場彙整（見晨報注3）",
-   "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
+   "value": "17.00",
+   "change": "-2.24%",
+   "date": "2026-12-21 收盤",
+   "source": "市場彙整（見晨報注4）",
+   "sourceUrl": "https://dependability.us/articles/afternoon-2026-12-21/"
   },
   {
    "name": "美元指數 DXY",
-   "value": "約106.37~106.44",
-   "change": "快照約值",
-   "date": "2026-12-18",
-   "source": "市場彙整（見晨報注3）",
+   "value": "約106.16~106.20",
+   "change": "約-0.1%（快照）",
+   "date": "2026-12-21",
+   "source": "市場彙整（見晨報注4）",
    "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
   },
   {
    "name": "10年期美債殖利率",
-   "value": "約4.98%",
-   "change": "約持平",
-   "date": "2026-12-18",
+   "value": "約5.01%",
+   "change": "+約3基點",
+   "date": "2026-12-21",
    "source": "市場彙整（見晨報注3）",
-   "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
+   "sourceUrl": "https://capitalistlabs.com/2026/12/21/market-wrap-december-21-2026/"
   },
   {
    "name": "30年期美債殖利率",
-   "value": "約5.37%",
-   "change": "約持平",
-   "date": "2026-12-18",
+   "value": "約5.40%",
+   "change": "+約3基點",
+   "date": "2026-12-21",
    "source": "市場彙整（見晨報注3）",
    "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
   },
   {
    "name": "WTI 原油",
-   "value": "81.25 美元",
-   "change": "-0.32%（週漲約5.25%）",
-   "date": "2026-12-18 結算",
-   "source": "市場彙整（見晨報注3）",
-   "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
+   "value": "81.67 美元",
+   "change": "+1.21%",
+   "date": "2026-12-21 結算",
+   "source": "市場彙整（見晨報注5）",
+   "sourceUrl": "https://www.eregal.com/market-review-december-21-2026/"
   },
   {
    "name": "Brent 原油",
-   "value": "約90.01 美元",
-   "change": "約+0.40%（週漲約6.18%）",
-   "date": "2026-12-18 結算",
-   "source": "市場彙整（見晨報注3）",
+   "value": "90.61 美元",
+   "change": "+0.66%",
+   "date": "2026-12-21 結算",
+   "source": "市場彙整（見晨報注5）",
    "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
   },
   {
    "name": "黃金期貨",
-   "value": "3,677.90 美元",
-   "change": "-1.52%",
-   "date": "2026-12-18 結算",
-   "source": "市場彙整（見晨報注3）",
+   "value": "3,635.90 美元",
+   "change": "-1.14%",
+   "date": "2026-12-21 結算",
+   "source": "市場彙整（見晨報注5）",
    "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
   },
   {
    "name": "白銀期貨",
-   "value": "43.139 美元",
-   "change": "-1.33%",
-   "date": "2026-12-18 結算",
-   "source": "市場彙整（見晨報注3）",
+   "value": "42.31 美元",
+   "change": "-2.93%",
+   "date": "2026-12-21 結算",
+   "source": "市場彙整（見晨報注5）",
    "sourceUrl": "https://edgeconsultancykw.com/us-market-wrap-18-december-2026/"
   }
  ],
@@ -378,20 +378,20 @@
  ],
  "headlines": [
   {
-   "title": "UKMTO證實阿曼灣油輪遭不明投射物擊中，船員平安",
-   "url": "https://crew-board.net/news/gulf-of-oman-all-crew-safe-after-a-projectile-hits-a-tanker-north-of-sohar"
+   "title": "科威特全國警報應對無人機與飛彈威脅，伊拉克車輛遭襲4死",
+   "url": "https://979weve.com/2026/12/21/kuwaits-army-says-it-is-responding-to-hostile-drone-and-missile-threats/"
   },
   {
-   "title": "台股大漲1,083點收39,520.69點，全類股皆漲",
-   "url": "https://www.binance.com/en/square/post/12-21-2026-asia-market-close-taiwan-jumps-2-8-kospi-up-2-7-nikkei-extends-gains-to-third-day-401218769640973"
+   "title": "美股連四漲、費半逆跌，晶片出口管制法案兩院過關",
+   "url": "https://groupstarmedia.com/article/d20261221-chipexporthouse1.html"
   },
   {
-   "title": "外資台指期淨空107,488口，散戶微台多空比降至+16.42%",
+   "title": "台指期夜盤39,880點未守4萬，外資期貨淨空107,488口",
    "url": "https://www.taifex.com.tw/cht/3/futContractsDate"
   },
   {
-   "title": "日本升息至1.50%今日生效，Fed 1月升息機率83.8%",
-   "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf"
+   "title": "SpaceX星艦第16次試飛助推器捕獲成功，上級回收待跟進",
+   "url": "https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/"
   }
  ],
  "chartSeries": {
@@ -825,7 +825,7 @@
   ]
  },
  "dualSeries": {
-  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-18收盤）",
+  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-21收盤）",
   "seriesA": {
    "name": "標普500（首點=100）",
    "points": [
@@ -3844,6 +3844,10 @@
     [
      "2026-12-18",
      7301.33
+    ],
+    [
+     "2026-12-21",
+     7349.16
     ]
    ]
   },
@@ -6865,31 +6869,35 @@
     [
      "2026-12-18",
      10194.41
+    ],
+    [
+     "2026-12-21",
+     10125.62
     ]
    ]
   }
  },
  "highlights": [
   {
+   "label": "【盤勢重點】",
+   "text": "台指期夜盤39,880點未守4萬、正價差359.31點；外資現貨買超472.15億元、期貨淨空107,488口與投信淨多102,386口極度對作，量縮急彈後高檔震盪風險。"
+  },
+  {
+   "label": "【美股連動】",
+   "text": "美股連四漲、那指收復25,000點，費半逆跌0.67%；台積電ADR+0.84%至358.04美元，設備股受出口管制法案拖累跌逾3%。"
+  },
+  {
    "label": "【重大突發】",
-   "text": "科威特全國警報應對飛彈與無人機威脅（軍方證實、傷亡損壞未公布）；伊拉克迪卡爾車輛遭襲4死含3名伊朗籍（官方證實、歸因未證實）。"
-  },
-  {
-   "label": "【籌碼重點】",
-   "text": "外資台指期淨空107,488口 vs 投信淨多102,386口極度對作；散戶微台多空比+16.42%降溫，0056過渡調整被動流量主導個股。"
-  },
-  {
-   "label": "【全球重點】",
-   "text": "日經+1.58%、KOSPI+2.72%，美股期貨台北傍晚小漲；日本升息1.50%生效，Fed 1月升息機率83.8%，12/23 PCE為驗證點。"
+   "text": "科威特全國警報應對無人機與飛彈威脅（軍方證實、命中未證實）；伊拉克迪卡爾車輛遭襲4死含3名伊朗籍（歸因未證實），07:07已速報。"
   },
   {
    "label": "【今日事件】",
-   "text": "22:07速報：UKMTO證實阿曼灣油輪遭不明投射物擊中、船員平安、損壞未明（警告19:47公布）；中東油輪攻擊延續，突發事件搭配延遲行情留意時點落差。"
+   "text": "台灣11月外銷訂單與失業率16:00公布；0056過渡權重第2段；元大金14:00、研華15:10法說；週三PCE與GDP終值。"
   }
  ],
  "globalEvents": {
   "title": "全球重大公司事件行事曆＋結果跟進（常設，2026-12-21整理）",
-  "updatedAt": "2026-12-21 20:27",
+  "updatedAt": "2026-12-22 07:30",
   "upcoming": [
    [
     "日期時間（台北）",
@@ -6900,12 +6908,12 @@
     "來源"
    ],
    [
-    "2026-12-22（二）05:00–06:15",
+    "2026-12-23（三）凌晨約03:46（預估）",
     "SpaceX",
-    "星艦第16次試飛再嘗試（12/20因地面推進劑系統洩漏中止；12/23同時間為最後備援窗，錯過則暫停至2027-01-04）",
-    "航太／衛星通訊：首次同任務雙回收（助推器＋飛船塔臂捕獲）與24顆Starlink V3部署，牽動發射成本與星鏈擴容",
-    "雙回收成敗、V3衛星部署、地面系統修復",
-    "SpaceX星艦第16次試飛中止與再試窗口：（https://news.china.com/socialgd/10000169/20261221/50065932.html）"
+    "星艦第16次試飛上級飛船（Ship 43）回收嘗試：12/21發射、助推器塔臂捕獲成功、24顆Starlink V3已部署",
+    "航太／衛星通訊：同任務雙回收成敗牽動發射成本與星鏈擴容",
+    "上級飛船回收成敗（雙回收是否達成）",
+    "FlightGlobal星艦第16次試飛：（https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/）"
    ],
    [
     "2026-12-24（四）約04:02（預估）",
@@ -7029,6 +7037,15 @@
     "關鍵結果",
     "市場/供應鏈影響",
     "來源"
+   ],
+   [
+    "2026-12-21",
+    "SpaceX",
+    "星艦第16次試飛發射與助推器回收",
+    "部分成功（跟進中）",
+    "助推器塔臂捕獲成功（V3首次、2025年3月以來首次），24顆Starlink V3部署；上級飛船回收預定12/23凌晨",
+    "完全可重複使用里程碑推進，雙回收成敗待確認",
+    "FlightGlobal：（https://www.flightglobal.com/space/2026/12/one-down-spacex-captures-starship-booster-and-awaits-return-of-upper-stage/）"
    ],
    [
     "2026-12-07～12-08",

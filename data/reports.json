@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-22 07:07",
+ "updatedAt": "2026-12-22 07:30",
  "reports": [
+  {
+   "id": "morning-20261222-0730",
+   "title": "探吉晨報（2026-12-22 07:30）",
+   "time": "2026-12-22 07:30",
+   "desc": "美股連四漲、費半逆跌0.67%，晶片出口管制法案兩院過關；台指期夜盤39,880點未守4萬，清晨科威特全國警報。",
+   "pdf": "https://drive.google.com/file/d/1tynlKXxwLlTIy7sP0NVBSbOtrv31RLy2/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
   {
    "id": "flash-20261222-0707",
    "title": "重大突發速報（2026-12-22 07:07）",
