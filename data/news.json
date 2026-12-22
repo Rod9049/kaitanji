@@ -1,7 +1,52 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-22 18:30",
+ "updatedAt": "2026-12-22 22:07",
  "sections": [
+  {
+   "heading": "2026-12-22 22:07 國外：UKMTO警告262-26證實阿聯Khor Fakkan東方貨船遭不明投射物擊中、伊拉克官方證實原油油輪MT Trident 9遭無人機擊中",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "阿聯外海",
+     "UKMTO警告262-26證實：Khor Fakkan東方約10海里貨船遭不明投射物擊中，船員平安、通報時無環境影響；事件14:30、警告19:20公布（台灣時間），攻擊者未公布。與261-26 LNG油輪為不同船"
+    ],
+    [
+     "伊拉克領海",
+     "伊拉克官方證實：原油油輪MT Trident 9遭無人機擊中駕駛台右側，甲板泵房右側發現疑似未爆彈可疑物，處理與調查中；事件17:36、通報20:08後公布（台灣時間），傷亡損壞未公布"
+    ],
+    [
+     "未證實",
+     "胡塞宣稱攻擊沙烏地阿美利雅德設施、伊朗革命衛隊宣稱荷姆茲四艘油輪爆炸起火，未獲官方或獨立證實，不併入計數，併明日晨報"
+    ]
+   ],
+   "notes": [
+    "本則為18:30探吉晚報後新事件，原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "UKMTO警告262-26（The World's Update引UKMTO）",
+     "url": "https://theworldsupdate.co.in/ukmto-cargo-ship-attack-khor-fakkan-uae/"
+    },
+    {
+     "name": "Sawti引UKMTO",
+     "url": "https://sawti.eu/en/news/blagh-an-asthdaf-sfynh-shhn-bmqthwf-mjhwl-qbalh-khwrfkan-c90af5c9-07b0-4af7-9f0e-068b7d7b7483"
+    },
+    {
+     "name": "FinancialJuice引伊拉克軍方",
+     "url": "https://beta.financialjuice.com/news/4GjmAw/iraq-mt-trident-9-ship-hit-by-drone-in-its-waters"
+    },
+    {
+     "name": "伊拉克通訊社INA引安全媒體聲明（Diaspora Times轉載）",
+     "url": "https://www.diasporatimes.in/10102119/"
+    }
+   ],
+   "sourceUrl": "https://theworldsupdate.co.in/ukmto-cargo-ship-attack-khor-fakkan-uae/",
+   "pdfUrl": "https://drive.google.com/file/d/1mR7U2sajwOPPjagdeK8LeH-NaNPNdtzS/view?usp=drivesdk",
+   "pdfLabel": "整理版 PDF（備份，非原文）"
+  },
   {
    "heading": "2026-12-22 17:01 國外：UKMTO警告261-26證實LNG油輪於Khor Fakkan東南7海里遭不明投射物擊中起火，船員平安、攻擊者未明",
    "rows": [

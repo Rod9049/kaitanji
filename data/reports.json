@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-22 18:30",
+ "updatedAt": "2026-12-22 22:07",
  "reports": [
+  {
+   "id": "flash-20261222-2207",
+   "title": "重大突發速報（2026-12-22 22:07）",
+   "time": "2026-12-22 22:07",
+   "desc": "UKMTO警告262-26證實阿聯Khor Fakkan東方貨船遭不明投射物擊中船員平安；伊拉克官方證實原油油輪MT Trident 9遭無人機擊中、疑似未爆彈處理中，攻擊者未公布。",
+   "pdf": "https://drive.google.com/file/d/1mR7U2sajwOPPjagdeK8LeH-NaNPNdtzS/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "evening-20261222-1830",
    "title": "探吉晚報（2026-12-22 18:30）",
