@@ -1,7 +1,56 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-22 22:07",
+ "updatedAt": "2026-12-23 07:07",
  "sections": [
+  {
+   "heading": "2026-12-23 07:07 國外：卡達LNG船Al Shamal於阿拉伯灣遭不明物體擊中受損、美軍擊停巴拿馬籍貨船Ken G",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "阿拉伯灣",
+     "Nakilat官方證實：合資LNG運輸船Al Shamal遭不明物體擊中受損，船員無傷，損壞與污染評估中；事件2026-12-22、聲明12-23 03:30經QNA公布（台灣時間），攻擊者與確切座標未公布。與261-26阿曼灣LNG油輪為不同船、不同海域"
+    ],
+    [
+     "阿曼灣",
+     "CENTCOM官方證實：美軍軍機以精準彈藥擊停巴拿馬籍商船M/V Ken G推進系統，船員未受傷害；稱其多次試圖違反對伊朗海上封鎖，為7月以來第8艘遭擊停船舶（改道175艘），聲明12-23約04:53公布（台灣時間）"
+    ],
+    [
+     "計數區分",
+     "UKMTO警告264-26事件時間2026-12-22 17:36（台灣時間），與22:07已速報Trident 9同一事件，為遲報確認不重複計數；263-26散貨船軍事力量通報是否同一船未明示，不另計數"
+    ]
+   ],
+   "notes": [
+    "本則為2026-12-22 18:30探吉晚報後公布之新事件，原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Nakilat官方聲明",
+     "url": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/"
+    },
+    {
+     "name": "卡達通訊社QNA引Nakilat（Fana News轉載）",
+     "url": "https://www.fananews.com/language/en/nakilat-says-its-al-shamal-vessel-had-incident-in-arabian-gulf/"
+    },
+    {
+     "name": "美國中央司令部CENTCOM官方聲明（DVIDS）",
+     "url": "https://www.dvidshub.net/news/582066/us-forces-disable-non-compliant-merchant-vessel-gulf-oman"
+    },
+    {
+     "name": "法新社AFP引CENTCOM（Redhot轉載）",
+     "url": "https://redhot.sg/us-says-it-disabled-ship-that-tried-to-violate-iran-ports-blockade-753239.html"
+    },
+    {
+     "name": "UKMTO警告264-26官方PDF",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261222-ukmto_warning_264-26.pdf?rev=edb870c8ebe343e3b8c5d3d32fa6876b"
+    }
+   ],
+   "sourceUrl": "https://www.nakilat.com/al-shamal-vessel-incident-in-the-arabian-gulf/",
+   "pdfUrl": "https://drive.google.com/file/d/1deMOyjyKYENfgRxDqANtYUsX6kFUFPT_/view?usp=drivesdk",
+   "pdfLabel": "整理版 PDF（備份，非原文）"
+  },
   {
    "heading": "2026-12-22 22:07 國外：UKMTO警告262-26證實阿聯Khor Fakkan東方貨船遭不明投射物擊中、伊拉克官方證實原油油輪MT Trident 9遭無人機擊中",
    "rows": [

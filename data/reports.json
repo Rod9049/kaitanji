@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-22 22:07",
+ "updatedAt": "2026-12-23 07:07",
  "reports": [
+  {
+   "id": "flash-20261223-0707",
+   "title": "重大突發速報（2026-12-23 07:07）",
+   "time": "2026-12-23 07:07",
+   "desc": "Nakilat證實LNG船Al Shamal阿拉伯灣遭不明物體擊中受損船員無傷；美軍CENTCOM擊停巴拿馬籍貨船Ken G推進系統船員未受傷害，攻擊者未公布。",
+   "pdf": "https://drive.google.com/file/d/1deMOyjyKYENfgRxDqANtYUsX6kFUFPT_/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "flash-20261222-2207",
    "title": "重大突發速報（2026-12-22 22:07）",
