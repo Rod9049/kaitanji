@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-22 16:07",
+ "updatedAt": "2026-12-22 18:30",
  "reports": [
+  {
+   "id": "evening-20261222-1830",
+   "title": "探吉晚報（2026-12-22 18:30）",
+   "time": "2026-12-22 18:30",
+   "desc": "加權38,667.49點（-2.16%）電子零組件領跌，三大法人賣超191.27億元，外資台指期淨空105,166口土洋極度對作，散戶微台多空比+33.08%。",
+   "pdf": "https://drive.google.com/file/d/1z2ALTRRZZGIbs35gHYOqr-jVakIj-9eF/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
   {
    "id": "flash-20261222-1607",
    "title": "重大突發速報（2026-12-22 16:07）",

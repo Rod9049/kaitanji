@@ -39,13 +39,12 @@ ssg = f"""<!-- SSG:START build.py 依 data/overview.json 預渲染首屏六張�
 </section>
 <!-- SSG:END -->"""
 html = (BASE / "index.html").read_text(encoding="utf-8")
-# 跑馬燈：重大國內外新聞焦點（news.json 新到舊前6則＋總覽頭條），點擊跳重大新聞分頁
+# 跑馬燈：重大國內外新聞焦點（news.json 新到舊最新6則預渲染，首頁JS不再抓news.json；2026-12-22效能修正），點擊跳重大新聞分頁
 try:
     _news = json.loads((BASE / "data/news.json").read_text(encoding="utf-8"))
     _items = [s["heading"] for s in _news.get("sections", [])[:6]]
 except Exception:
     _items = []
-_items += ["【" + h["title"] + "】" for h in ov.get("headlines", [])[:2]]
 import html as _html
 _track = "".join(f'<span class="ticker-item">{_html.escape(t)}</span>' for t in _items)
 _ticker = ('<div class="ticker" role="button" tabindex="0" aria-label="重大國內外新聞焦點，點擊查看重大新聞" '

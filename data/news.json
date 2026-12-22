@@ -1,7 +1,36 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-22 16:07",
+ "updatedAt": "2026-12-22 18:30",
  "sections": [
+  {
+   "heading": "2026-12-22 17:01 國外：UKMTO警告261-26證實LNG油輪於Khor Fakkan東南7海里遭不明投射物擊中起火，船員平安、攻擊者未明",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "事件",
+     "LNG油輪左舷遭不明投射物擊中起火，火勢已撲滅、船員平安（UKMTO警告261-26，09:03 UTC公布）"
+    ],
+    [
+     "未證實",
+     "攻擊者未明；Basra港油輪遭襲報導是否與259-26同船未確認，不重複計數；伊朗揚言報復迪卡爾車輛遭襲，歸因未證實"
+    ]
+   ],
+   "notes": [
+    "本則為16:07速報後新事件，併入18:30探吉晚報重大新聞欄；原文連結直連來源網站。"
+   ],
+   "sources": [
+    {
+     "name": "FinancialJuice引UKMTO",
+     "url": "https://beta.financialjuice.com/news/3yxuuO/ukmto-lng-tanker-struck-by-unknown-projectile-on-port-side-7nm-southeast-of-khor"
+    }
+   ],
+   "sourceUrl": "https://beta.financialjuice.com/news/3yxuuO/ukmto-lng-tanker-struck-by-unknown-projectile-on-port-side-7nm-southeast-of-khor",
+   "pdfUrl": "https://drive.google.com/file/d/1z2ALTRRZZGIbs35gHYOqr-jVakIj-9eF/view?usp=drivesdk",
+   "pdfLabel": "整理版 PDF（備份，非原文）"
+  },
   {
    "heading": "2026-12-22 16:07 國外：UKMTO證實伊拉克法奧外海油輪遭兩枚投射物擊中、沙烏地吉贊石油碼頭油輪遭投射物擊中",
    "rows": [
