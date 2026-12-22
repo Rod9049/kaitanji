@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-23 07:07",
+ "updatedAt": "2026-12-23 07:30",
  "reports": [
+  {
+   "id": "morning-20261223-0730",
+   "title": "探吉晨報（2026-12-23 07:30）",
+   "time": "2026-12-23 07:30",
+   "desc": "美股連四漲結束、費半重挫4.57%，台積電ADR跌3.06%；台指期夜盤38,592點折價75.49點，今晚PCE與GDP終值公布。",
+   "pdf": "https://drive.google.com/file/d/1pAia3nGBBqMlyD9Ot6Atzhx6-kubiMYZ/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
   {
    "id": "flash-20261223-0707",
    "title": "重大突發速報（2026-12-23 07:07）",
