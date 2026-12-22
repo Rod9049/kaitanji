@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-22 07:30",
+ "updatedAt": "2026-12-22 16:07",
  "reports": [
+  {
+   "id": "flash-20261222-1607",
+   "title": "重大突發速報（2026-12-22 16:07）",
+   "time": "2026-12-22 16:07",
+   "desc": "UKMTO證實伊拉克法奧外海油輪遭兩枚投射物擊中（無傷亡）、沙烏地吉贊石油碼頭油輪遭投射物擊中（損壞未明），攻擊者未公布。",
+   "pdf": "https://drive.google.com/file/d/10xCyeGNhLT6XXDzvu3MoEP7IEwWdQv6x/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "morning-20261222-0730",
    "title": "探吉晨報（2026-12-22 07:30）",

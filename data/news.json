@@ -1,7 +1,53 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-22 07:07",
+ "updatedAt": "2026-12-22 16:07",
  "sections": [
+  {
+   "heading": "2026-12-22 16:07 國外：UKMTO證實伊拉克法奧外海油輪遭兩枚投射物擊中、沙烏地吉贊石油碼頭油輪遭投射物擊中",
+   "rows": [
+    [
+     "事件",
+     "時間（台灣時間）",
+     "影響方向",
+     "相關族群個股",
+     "來源"
+    ],
+    [
+     "UKMTO警告259-26證實：伊拉克法奧東南方約32海里油輪右舷遭兩枚不明投射物擊中，無人傷亡、通報時無環境影響；船名、船籍、損壞程度與攻擊者未公布。此為遲報，事件發生於2026-12-21、警告2026-12-22下午公布",
+     "事件2026-12-21（確切時間未公布）；警告2026-12-22約14:03至14:18公布",
+     "伊拉克南部石油出口水域連日油輪遇襲，關注出口裝載、波斯灣航運保險與繞行成本；不寫成出口中斷",
+     "能源、航運、保險、石化族群情緒",
+     "UKMTO https://synoptic.com/p/streams/ukmto；路透 https://thesudantimes.com/international/tanker-hit-off-iraq-projectiles/"
+    ],
+    [
+     "UKMTO新警告證實：沙烏地吉贊西北方約35海里，一艘油輪停靠吉贊石油碼頭時遭不明投射物擊中，完整損壞評估與環境影響尚不清楚；船名、傷亡與攻擊者未公布。與12-20吉贊工業港碼頭1死2傷是否同一事件未獲官方證實，不重複計入傷亡",
+     "警告2026-12-22 15:52公布（遲報，事件時間未公布）",
+     "紅海能源碼頭與停靠油輪再成攻擊目標，關注吉贊港營運、沙烏地紅海出口與航運保險；不寫成停運",
+     "能源、航運、保險、石化族群情緒",
+     "UKMTO https://synoptic.com/p/streams/ukmto；金十數據（群益期貨轉載） https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26122200543"
+    ]
+   ],
+   "sourceUrl": "https://thesudantimes.com/international/tanker-hit-off-iraq-projectiles/",
+   "pdfUrl": "https://drive.google.com/file/d/10xCyeGNhLT6XXDzvu3MoEP7IEwWdQv6x/view?usp=drivesdk",
+   "sources": [
+    {
+     "name": "UKMTO警告彙整",
+     "url": "https://synoptic.com/p/streams/ukmto"
+    },
+    {
+     "name": "路透（The Sudan Times轉載）",
+     "url": "https://thesudantimes.com/international/tanker-hit-off-iraq-projectiles/"
+    },
+    {
+     "name": "海灣新聞Gulf News（NewsKenya轉載）",
+     "url": "https://www.newskenya.net/news/14742355-2-unidentified-projectiles-hit-oil-tanker-off-iraq-uk-maritime-agency-reports"
+    },
+    {
+     "name": "金十數據快訊（群益期貨轉載）",
+     "url": "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26122200543"
+    }
+   ]
+  },
   {
    "heading": "2026-12-22 07:07 國外：科威特軍方證實應對敵對無人機與飛彈威脅、全國警報；伊拉克迪卡爾車輛遭襲4死含伊朗籍",
    "rows": [
