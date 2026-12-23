@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-23 18:30",
+ "updatedAt": "2026-12-24 01:07",
  "reports": [
+  {
+   "id": "flash-20261224-0107",
+   "title": "重大突發速報（2026-12-24 01:07）",
+   "time": "2026-12-24 01:07",
+   "desc": "伊拉克官方證實巴斯拉南方兩艘油輪兩小時內遭無人機攻擊，Floria無人傷亡輕微受損、Wildebeest傷亡損壞未公布；山西運城德鑫化工爆炸傷亡統計中。",
+   "pdf": "https://drive.google.com/file/d/1lenXQRzO_656iQXL2RdqRGPEFYhsV_83/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "evening-20261223-1830",
    "title": "探吉晚報（2026-12-23 18:30）",

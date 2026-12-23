@@ -1,7 +1,64 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-23 07:07",
+ "updatedAt": "2026-12-24 01:07",
  "sections": [
+  {
+   "heading": "2026-12-24 01:07 國外：伊拉克巴斯拉南方兩艘油輪兩小時內遭無人機攻擊、山西運城化工廠爆炸",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "巴斯拉南方領海",
+     "伊拉克官方證實：12-23台灣時間18:45油輪Floria於Bravo等待區遭無人機攻擊，無人傷亡、輕微物質損壞；20:00油輪MT Wildebeest於船對船裝載區遭類似攻擊，傷亡與損壞未公布，攻擊者未公布。兩起皆晚於18:30探吉晚報、22:07檢查未列入本則補列，與Trident 9／OPHELIA1／SHT2不同船不重複計數"
+    ],
+    [
+     "伊拉克調查",
+     "總理設立兩個委員會調查油輪攻擊波，一組赴伊朗查明原因，另一組24小時內提交攻擊性質與幕後方報告；官方未公布出口中斷、洩漏或港口關閉"
+    ],
+    [
+     "山西運城",
+     "新絳德鑫化工有限公司12-23 22:10爆炸，伴隨較大火勢與濃煙、周邊建築窗戶震碎，救援力量增援；傷亡統計中，原因與停產未公布"
+    ]
+   ],
+   "notes": [
+    "本則為2026-12-23 18:30探吉晚報後發生／公布之新事件，原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "路透引伊拉克安全資訊當局",
+     "url": "https://www.reuters.com/jp/world/security/GDA5ELGPDRPYBEYCUSA75CGXBE-2026-12-23/"
+    },
+    {
+     "name": "The National引伊拉克武裝部隊總司令辦公室安全媒體處",
+     "url": "https://www.thenationalnews.com/news/mena/2026/12/23/iraq-forms-two-committees-over-tanker-attacks-and-warns-armed-groups-to-obey-state/"
+    },
+    {
+     "name": "Rudaw引伊拉克安全媒體處SMC",
+     "url": "https://www.rudaw.net/english/categories/iraq/1080744/two-vessels-in-iraqi-waters-targeted-amid-growing-maritime-attacks"
+    },
+    {
+     "name": "Dawn引路透",
+     "url": "https://www.dawn.com/news/2053266"
+    },
+    {
+     "name": "新華網",
+     "url": "https://www.news.cn/local/20261223/8fa68f417f9f497394580e04f75f1160/c.html"
+    },
+    {
+     "name": "騰訊新聞引人民日報與運城市委宣傳部",
+     "url": "https://news.qq.com/rain/a/20261223A0IUW900"
+    },
+    {
+     "name": "路透引新華社",
+     "url": "https://www.reuters.com/world/asia-pacific/factory-explosion-occurs-chinas-shanxi-xinhua-reports-2026-12-23/"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/jp/world/security/GDA5ELGPDRPYBEYCUSA75CGXBE-2026-12-23/",
+   "pdfUrl": "https://drive.google.com/file/d/1lenXQRzO_656iQXL2RdqRGPEFYhsV_83/view?usp=drivesdk",
+   "pdfLabel": "整理版 PDF（備份，非原文）"
+  },
   {
    "heading": "2026-12-23 07:07 國外：卡達LNG船Al Shamal於阿拉伯灣遭不明物體擊中受損、美軍擊停巴拿馬籍貨船Ken G",
    "rows": [
