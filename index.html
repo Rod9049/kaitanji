@@ -125,10 +125,19 @@ a.fn:hover{text-decoration:none;background:#cfe0f2}
 @media(prefers-color-scheme:dark){.fold-btn{background:#16233a;color:#a9cbf2}}
 .fold-btn:hover{background:#e0ebf7}
 .fold-body{margin-top:12px}.fold-body h4{margin:12px 0 6px;font-size:14px}
-.sector-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.sector-grid h4{margin:2px 0 8px;font-size:14px}
-.sector-grid table{font-size:13px}
-.sector-grid.rank{width:18%}.sector-grid.name{width:52%}.sector-grid.chg{width:30%}
+.subtable{margin:0 0 18px}.subtable:last-child{margin-bottom:4px}
+.subtable-title{margin:14px 0 8px;font-size:14.5px;font-weight:900;color:var(--ink);display:flex;align-items:center;gap:8px}
+.subtable-title::before{content:"";width:4px;height:16px;border-radius:2px;background:var(--navy2);flex:none}
+.subtable:first-child .subtable-title{margin-top:2px}
+.sector-grid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:640px){.sector-grid{grid-template-columns:1fr 1fr}}
+.sector-side{border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.sector-side h4{margin:0;padding:8px 12px;font-size:14px;font-weight:900}
+.sector-side.up h4{background:var(--up-bg);color:var(--up)}
+.sector-side.down h4{background:var(--down-bg);color:var(--down)}
+.sector-grid table{font-size:13.5px}
+.sector-grid.rank{width:16%}.sector-grid.name{width:54%}.sector-grid.chg{width:30%}
+.sector-grid thead th{background:transparent;color:var(--muted);border-bottom:1px solid var(--line)}
 tr.row-up{background:var(--up-bg)!important}tr.row-down{background:var(--down-bg)!important}
 .chart-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px}
 .chart-head h3{margin:0;font-size:15px;font-weight:800}
@@ -272,9 +281,12 @@ commonNote="<p class='source-note'>來源："+esc(label)+sets[0].split("|").map(
 var cols=head.map(function(c,i){return i}).filter(function(i){return!(dropSrc&&i===srcIdx)});
 var widths=cols.map(function(i,ci){return i===srcIdx?56:(ci===0?158:148)});
 var total=widths.reduce(function(a,b){return a+b},0);
-var style=cols.length>3?" style='min-width:"+total+"px'":"";
-var h="<div class='tblscroll'><table"+style+"><colgroup>"+
-widths.map(function(w){return"<col style='width:"+w+"px'>"}).join("")+"</colgroup><thead><tr>"+
+var style=opts.wrap?"":(cols.length>3?" style='min-width:"+total+"px'":"");
+var colgroup=opts.wrap?cols.map(function(i,ci){
+var pct=ci===0?24:Math.floor(76/Math.max(cols.length-1,1));
+return"<col style='width:"+pct+"%'>"}).join("")
+:widths.map(function(w){return"<col style='width:"+w+"px'>"}).join("");
+var h="<div class='tblscroll'><table"+style+"><colgroup>"+colgroup+"</colgroup><thead><tr>"+
 cols.map(function(i){return"<th scope='col'"+(i===srcIdx?" class='src'":"")+">"+esc(head[i])+"</th>"}).join("")+
 "</tr></thead><tbody>";
 body.forEach(function(r){h+="<tr>"+cols.map(function(i){
@@ -282,20 +294,72 @@ if(i===srcIdx)return"<td class='src'>"+cellHtml(r[i],opts.direct)+"</td>";
 return"<td"+cellClass(r[i])+">"+cellHtml(r[i])+"</td>"}).join("")+"</tr>"});
 return h+"</tbody></table></div>"+commonNote;
 }
-/* 類股漲跌榜左右分隔（排名/類股/漲跌，漲榜紅淡底、跌榜綠淡底） */
+/* 類股漲跌榜左右分隔（排名/類股/漲跌%，漲榜淡紅底、跌榜淡綠底，手機上下堆疊）。
+   相容兩種列格式：[漲類股,漲跌%,跌類股,漲跌%] 或舊版 [排名,漲類股,漲跌%,跌類股,漲跌%]。 */
 function sectorHtml(rows){
-function side(title,cls,ni,ci){
-var items=rows.slice(1).map(function(r){return{name:r[ni],chg:r[ci]}})
+var head=rows[0]||[],legacy=head.length>=5&&/排名/.test(String(head[0]));
+var ui=legacy?1:0,di=legacy?3:2;
+function side(title,cls,ni){
+var items=rows.slice(1).map(function(r){return{name:r[ni],chg:r[ni+1]}})
 .filter(function(x){return x.name&&x.name!=="—"});
-var h="<div><h4>"+title+"</h4><div class='tblscroll'><table><colgroup><col class='rank'><col class='name'><col class='chg'></colgroup>"+
+var h="<div class='sector-side "+cls+"'><h4>"+title+"</h4><div class='tblscroll'><table><colgroup><col class='rank'><col class='name'><col class='chg'></colgroup>"+
 "<thead><tr><th scope='col'>排名</th><th scope='col'>類股</th><th scope='col' class='num'>漲跌%</th></tr></thead><tbody>";
-items.forEach(function(x,i){h+="<tr class='row-"+cls+"'><td>"+(i+1)+"</td><td>"+esc(x.name)+
-"</td><td class='num cell-"+cls+"'>"+esc(x.chg)+"</td></tr>"});
+items.forEach(function(x,i){
+var sign=/^[-−–]/.test(String(x.chg).trim())?"down":"up";
+h+="<tr class='row-"+cls+"'><td>"+(i+1)+"</td><td>"+esc(x.name)+
+"</td><td class='num cell-"+sign+"'>"+cellHtml(x.chg)+"</td></tr>"});
 return h+"</tbody></table></div></div>";
 }
-var url=urlsIn(rows[1]||[])[0];
-return "<div class='sector-grid'>"+side("漲幅榜","up",1,2)+side("跌幅榜","down",3,4)+"</div>"+
-(url?"<p class='source-note'>來源：證交所 MI_INDEX"+fnLink(url,"證交所 MI_INDEX")+"</p>":"");
+return "<div class='sector-grid'>"+side("漲幅榜","up",ui)+side("跌幅榜","down",di)+"</div>";
+}
+function isSectorHeader(row){
+return !!row&&row.length>=4&&/漲幅榜/.test(String(row[0]))&&
+/跌幅榜/.test(String(row[row.length>=5?3:2]));
+}
+function isSubHeader(row){
+if(!row||row.length<3)return false;
+if(isSectorHeader(row))return true;
+var first=String(row[0]).trim(),joined=row.join(" ");
+/* 子表頭：第一格是子表名、其餘格是欄名（如 權值股｜收盤（元）｜漲跌%｜成交值（億元）），
+   且整列不含數字資料，避免把一般資料列誤判為表頭。 */
+return /^(權值股|指數與量能|類股漲跌幅榜|成交排行|熱門ETF.*)$/.test(first)&&
+/收盤|漲跌|成交/.test(joined)&&!/[0-9]/.test(joined.replace(/ETF|50|56/g,""));
+}
+/* 把混在同一 rows 的多張子表依子表頭切開，各自渲染，避免欄位錯位。
+   未來產出也可改用 sections[].tables=[{title,type,rows}]，見 tablesHtml。 */
+function splitSubTables(rows){
+if(!rows||rows.length<2)return null;
+var cuts=[];
+rows.forEach(function(r,i){if(i>0&&isSubHeader(r))cuts.push(i)});
+if(!cuts.length)return null;
+var parts=[],prev=0;
+cuts.concat([rows.length]).forEach(function(cut){
+parts.push(rows.slice(prev,cut));prev=cut});
+return parts.filter(function(x){return x.length>1});
+}
+function subTableTitle(rows,idx){
+var head=rows[0]||[];
+if(isSectorHeader(head))return"類股漲跌幅榜";
+if(String(head[0]).trim()==="權值股")return"權值股";
+if(idx===0&&/項目/.test(String(head[0]))&&/收盤/.test(head.join(" ")))return"指數與量能";
+return String(head[0]||("子表 "+(idx+1)));
+}
+function subTablesHtml(parts,opts){
+return parts.map(function(rows,i){
+var title=subTableTitle(rows,i);
+var inner=isSectorHeader(rows[0])?sectorHtml(rows)
+:tableHtml(rows,Object.assign({},opts,{wrap:true}));
+return"<div class='subtable'><h4 class='subtable-title'>"+esc(title)+"</h4>"+inner+"</div>";
+}).join("");
+}
+function tablesHtml(tables,opts){
+return tables.map(function(t,i){
+var rows=t.rows||[];
+var inner=(t.type==="sector"||isSectorHeader(rows[0]))?sectorHtml(rows)
+:tableHtml(rows,Object.assign({},opts,{wrap:true}));
+return"<div class='subtable'><h4 class='subtable-title'>"+
+esc(t.title||subTableTitle(rows,i))+"</h4>"+inner+"</div>";
+}).join("");
 }
 var foldSeq=0;
 function foldHtml(inner,label){
@@ -322,7 +386,9 @@ return"";
 function sectionCard(heading,mainRows,extraHtml,opts){
 opts=opts||{};
 var body;
-if(/類股強弱/.test(heading)&&mainRows&&mainRows[0]&&mainRows[0].length>=5)body=sectorHtml(mainRows);
+var subParts=splitSubTables(mainRows);
+if(opts.tables&&opts.tables.length)body=tablesHtml(opts.tables,opts);
+else if(subParts)body=subTablesHtml(subParts,opts);
 else if(mainRows&&mainRows.length>16&&!opts.noFold){ /* 單表 >16 列只露前 12 列 */
 body=tableHtml([mainRows[0]].concat(mainRows.slice(1,13)),opts)+
 foldHtml(tableHtml([mainRows[0]].concat(mainRows.slice(13)),opts),
@@ -389,7 +455,7 @@ g.main.sources.map(function(x){return "<a href='"+esc(x.url)+"' target='_blank' 
 (g.main.pdfUrl?"・<a href='"+esc(g.main.pdfUrl)+"' target='_blank' rel='noopener'>整理版 PDF（備份，非原文）</a>":"")+"</p>"}
 else if(g.main.sourceUrl)extra+="<p class='source-note'>來源"+fnLink(g.main.sourceUrl,g.heading)+"</p>";
 h+=sectionCard(g.heading,g.main.rows,extra,
-{noFold:noFold,direct:direct,count:/^(inventory|technical)$/.test(tab)});
+{noFold:noFold,direct:direct,tables:g.main.tables,count:/^(inventory|technical)$/.test(tab)});
 });
 return h;
 }
