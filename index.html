@@ -339,16 +339,23 @@ return parts.filter(function(x){return x.length>1});
 }
 function subTableTitle(rows,idx){
 var head=rows[0]||[];
-if(isSectorHeader(head))return"類股漲跌幅榜";
-if(String(head[0]).trim()==="權值股")return"權值股";
-if(idx===0&&/項目/.test(String(head[0]))&&/收盤/.test(head.join(" ")))return"指數與量能";
+if(isSectorHeader(head))return"類股漲跌幅榜（只列類股指數）";
+if(String(head[0]).trim()==="權值股")return"權值股（大型個股）";
+if(idx===0&&/項目/.test(String(head[0]))&&/收盤/.test(head.join(" ")))return"大盤指數與量能（指數，不是類股）";
 return String(head[0]||("子表 "+(idx+1)));
+}
+/* 權值股子表第一欄表頭顯示「代號名稱」（資料列第一格原為子表名，渲染時替換、不改資料） */
+function displayRows(rows){
+if(rows&&rows[0]&&String(rows[0][0]).trim()==="權值股"){
+var head=rows[0].slice();head[0]="代號名稱";
+return [head].concat(rows.slice(1));}
+return rows;
 }
 function subTablesHtml(parts,opts){
 return parts.map(function(rows,i){
 var title=subTableTitle(rows,i);
 var inner=isSectorHeader(rows[0])?sectorHtml(rows)
-:tableHtml(rows,Object.assign({},opts,{wrap:true}));
+:tableHtml(displayRows(rows),Object.assign({},opts,{wrap:true}));
 return"<div class='subtable'><h4 class='subtable-title'>"+esc(title)+"</h4>"+inner+"</div>";
 }).join("");
 }
@@ -356,7 +363,7 @@ function tablesHtml(tables,opts){
 return tables.map(function(t,i){
 var rows=t.rows||[];
 var inner=(t.type==="sector"||isSectorHeader(rows[0]))?sectorHtml(rows)
-:tableHtml(rows,Object.assign({},opts,{wrap:true}));
+:tableHtml(displayRows(rows),Object.assign({},opts,{wrap:true}));
 return"<div class='subtable'><h4 class='subtable-title'>"+
 esc(t.title||subTableTitle(rows,i))+"</h4>"+inner+"</div>";
 }).join("");
