@@ -1,7 +1,46 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-24 07:07",
+ "updatedAt": "2026-12-24 23:30",
  "sections": [
+  {
+   "heading": "2026-12-24 23:30 國外：阿曼灣兩起船舶遭不明投射物擊中（UKMTO 267-26／268-26），蘇哈爾外海油輪多人傷亡",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "蘇哈爾外海（268-26）",
+     "UKMTO警告268-26：2026-12-24台北15:00（阿聯11:00），一艘下錨油輪於阿曼蘇哈爾北方22海里（約41公里）遭不明投射物擊中，地方當局稱多人傷亡（人數與傷勢未公布），無環境影響通報，船名與攻擊者未公布"
+    ],
+    [
+     "希納斯外海（267-26）",
+     "UKMTO警告267-26：同日台北13:00（阿聯09:00）希納斯外海下錨油輪通報遭擊，後更新澄清受擊者為附屬拖船、油輪本身未受擊、船員平安；惟印度航運部長稱尼加拉瓜籍油輪MT Al Tarf兩名印度船員失蹤、三人受傷、搜救中，兩說法差異尚未公開釐清，不寫成定論"
+    ],
+    [
+     "背景",
+     "12/22至12/24波灣一帶連續多起商船遭擊（巴斯拉、荷姆茲、阿曼灣），攻擊者多未公布；伊朗革命衛隊宣稱荷姆茲三艘油輪觸雷爆炸未經獨立證實，不併入事實"
+    ]
+   ],
+   "notes": [
+    "本則為18:30探吉晚報未列入之12/24事件，於23:30補充版列入重大新聞（新到舊最上方）；原文連結直連來源網站。本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    },
+    {
+     "name": "Gulf News（Al Tarf）",
+     "url": "https://gulfnews.com/amp/story/world%2Fgulf%2Foman%2Ftwo-indian-crew-missing-three-injured-after-projectile-strikes-oil-tanker-off-oman-1.500795222"
+    },
+    {
+     "name": "Al Jazeera即時報導",
+     "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz"
+    }
+   ],
+   "sourceUrl": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+  },
   {
    "heading": "2026-12-24 07:07 國外：伊拉克巴斯拉第三艘油輪Stella遭兩架無人機攻擊、卡達外交部指控伊朗攻擊LNG船Al Shamal",
    "rows": [
