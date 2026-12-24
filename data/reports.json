@@ -1,7 +1,23 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-24 07:30",
+ "updatedAt": "2026-12-24 18:30",
  "reports": [
+  {
+   "id": "evening-20261224-1830",
+   "title": "探吉晚報（2026-12-24 18:30）",
+   "time": "2026-12-24 18:30",
+   "desc": "加權38,040.02點（+2.06%）反彈，三大法人買超246.59億元，外資台指期淨空99,484口土洋極度對作、差距僅867口。",
+   "pdf": "https://drive.google.com/file/d/10oDmY8HFCq-KO5-wq4sUWMfeL4c_hN-l/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
+  {
+   "id": "flash-20261224-0707",
+   "title": "重大突發速報（2026-12-24 07:07）",
+   "time": "2026-12-24 07:07",
+   "desc": "伊拉克官方證實巴斯拉第三艘油輪Stella遭兩架無人機攻擊，物質損壞無人傷亡；卡達外交部指控伊朗攻擊LNG船Al Shamal。",
+   "pdf": "https://drive.google.com/file/d/1IjEO8NB2LyyrIuQLDEBd27uo-9vcYG7V/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "morning-20261224-0730",
    "title": "探吉晨報（2026-12-24 07:30）",
