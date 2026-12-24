@@ -1,7 +1,63 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-24 01:07",
+ "updatedAt": "2026-12-24 07:07",
  "sections": [
+  {
+   "heading": "2026-12-24 07:07 國外：伊拉克巴斯拉第三艘油輪Stella遭兩架無人機攻擊、卡達外交部指控伊朗攻擊LNG船Al Shamal",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "巴斯拉第三艘油輪",
+     "伊拉克官方證實：12-23台灣時間21:50油輪Stella於巴斯拉油港西南方領海遭兩架無人機攻擊，物質損壞、無人傷亡，攻擊者未公布；連同Floria與MT Wildebeest，巴斯拉南方領海12-23單日三艘油輪遭攻擊。UKMTO警告266-26時間與Floria相符、未公布船名，不另計"
+    ],
+    [
+     "出口與調查",
+     "巴斯拉省議會稱攻擊未源自伊拉克境內；出口影響說法不一（安全官員稱12-23無法出口，石油與港口來源稱出口持續），官方未公布港口關閉"
+    ],
+    [
+     "卡達指控",
+     "卡達外交部12-23強烈譴責伊朗攻擊Nakilat合資LNG船Al Shamal，保留採取一切必要措施權利；伊朗回應未見於查得報導，不寫成已獨立證實"
+    ]
+   ],
+   "notes": [
+    "本則為2026-12-23 18:30探吉晚報後發生、01:07速報與07:30晨報未列入之第三艘油輪攻擊補列，原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera引伊拉克安全媒體處與安全官員",
+     "url": "https://www.aljazeera.com/amp/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
+    },
+    {
+     "name": "Al Mayadeen引伊拉克安全媒體處處長Saad Maan",
+     "url": "https://english.almayadeen.net/news/politics/drones-target-three-oil-tankers-in-iraqi-waters-origin-outsi"
+    },
+    {
+     "name": "Jerusalem Post引路透與伊拉克安全資訊當局",
+     "url": "https://www.jpost.com/middle-east/article-919169"
+    },
+    {
+     "name": "Gulf News引UKMTO",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-rules-out-immediate-iran-strikes-as-gulf-tankers-hit-1.500793324"
+    },
+    {
+     "name": "Al Arabiya引伊拉克石油與港口來源及巴斯拉省議會",
+     "url": "https://www.alarabiya.net/arab-and-world/2026/12/23/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D9%86%D8%A7%D9%82%D9%84%D8%AA%D9%8A-%D9%86%D9%81%D8%B7-%D8%A8%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D8%AC%D9%86%D9%88%D8%A8-%D9%85%D9%8A%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D8%B5%D8%B1%D8%A9"
+    },
+    {
+     "name": "The Peninsula引卡達外交部聲明",
+     "url": "https://s.thepeninsula.qa/article/23/12/2026/qatar-strongly-condemns-irans-targeting-of-qatari-lng-carrier-al-shamal"
+    },
+    {
+     "name": "Anadolu Agency引卡達外交部",
+     "url": "https://www.aa.com.tr/en/middle-east/qatar-accuses-iran-of-attacking-lng-tanker-in-gulf/4169109"
+    }
+   ],
+   "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports",
+   "pdfUrl": ""
+  },
   {
    "heading": "2026-12-24 01:07 國外：伊拉克巴斯拉南方兩艘油輪兩小時內遭無人機攻擊、山西運城化工廠爆炸",
    "rows": [
