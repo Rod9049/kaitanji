@@ -1,7 +1,51 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-24 23:30",
+ "updatedAt": "2026-12-25 13:07",
  "sections": [
+  {
+   "heading": "2026-12-25 13:07 國外：UKMTO證實油輪於荷姆茲海峽出口遭攻擊（警告269-26），船員平安",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "荷姆茲出口油輪遭攻擊",
+     "UKMTO警告269-26證實：油輪於阿曼Khasab東北方19海里、完成荷姆茲海峽出境航行時遭攻擊，事件台灣時間2026-12-25 00:34（12/24 16:34 UTC），船員全數平安、無環境影響通報；船名、船旗、損壞程度與攻擊者未公布"
+    ],
+    [
+     "與前兩起區別",
+     "12/24白天Shinas外海拖船受擊（267-26）與Sohar北方22海里油輪多人傷亡（268-26）已併入12/24 23:30全網站更新；本起時間、地點不同，為當日阿曼外海第三起船舶事件通報，不重複計數"
+    ],
+    [
+     "台灣",
+     "國防部12/25公布共機7架次全數逾越中線進入西南空域、共艦8艘、公務船5艘，屬例行規模，無實彈、封鎖或傷亡；12/25台股與美股休市，下一封探吉晨報12/28"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Gulf News即時報導引UKMTO",
+     "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
+    },
+    {
+     "name": "APA引UKMTO",
+     "url": "https://en.apa.az/asia/ukmto-reports-another-tanker-attack-in-strait-of-hormuz-544341"
+    },
+    {
+     "name": "SeaNews Türkiye引UKMTO警告269-26",
+     "url": "https://www.seanews.com.tr/article/another-tanker-attacked-leaving-hormuz-third-alert-in-a-day"
+    },
+    {
+     "name": "自由時報引國防部",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5683371"
+    }
+   ],
+   "sourceUrl": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599",
+   "pdfUrl": "https://drive.google.com/file/d/1LPteIukIgyyZXnt2-kBr4NoUylfQ-kXr/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-24 23:30 國外：阿曼灣兩起船舶遭不明投射物擊中（UKMTO 267-26／268-26），蘇哈爾外海油輪多人傷亡",
    "rows": [
