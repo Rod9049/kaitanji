@@ -1,7 +1,67 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-25 13:07",
+ "updatedAt": "2026-12-26 01:07",
  "sections": [
+  {
+   "heading": "2026-12-26 01:07 國外：UKMTO證實沙烏地朱拜勒外海油輪遭不明投射物擊中起火（警告270-26）；葉門拉斯伊薩港燃料船遭空襲傳2死10傷",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "朱拜勒外海油輪遭攻擊",
+     "UKMTO警告270-26證實：油輪於沙烏地朱拜勒東北方66海里遭不明投射物擊中起火，事件台灣時間2026-12-25 20:30（12:30 GMT），火勢已撲滅、船員平安、無環境影響通報；船名、船旗、損壞程度與攻擊者未公布"
+    ],
+    [
+     "拉斯伊薩港空襲",
+     "路透引兩名葉門軍方消息人士稱拉斯伊薩港一艘卸載燃料船隻遭空襲，胡塞方面初步稱2死10傷並歸咎沙烏地（另有1死說法），沙方未立即回應，損壞未明"
+    ],
+    [
+     "與前起區別",
+     "12/25 13:07已速報荷姆茲出口油輪（269-26）；本封兩起時間、地點不同，不重複計數。伊朗宣稱兩艘油輪觸雷未獨立證實"
+    ],
+    [
+     "台灣",
+     "國防部12/25公布共機7架次全數逾越中線進入西南空域、共艦8艘、公務船5艘，屬例行規模；週末休市，下一封探吉晨報12/28"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera即時報導引UKMTO",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?update=5277063"
+    },
+    {
+     "name": "Dawn引UKMTO",
+     "url": "https://www.dawn.com/news/2053735"
+    },
+    {
+     "name": "民視新聞引路透／UKMTO",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C25W0523"
+    },
+    {
+     "name": "The Jerusalem Post引路透",
+     "url": "https://www.jpost.com/middle-east/article-919365"
+    },
+    {
+     "name": "路透報導",
+     "url": "https://ktwb.com/2026/12/25/vessel-struck-at-yemens-ras-isa-port-military-sources-say/"
+    },
+    {
+     "name": "Aaj English TV引塔斯尼姆／伊朗革命衛隊海軍宣稱",
+     "url": "https://english.aaj.tv/news/330486418"
+    },
+    {
+     "name": "中央社引國防部",
+     "url": "https://www.cna.com.tw/news/aipl/202612250115.aspx"
+    }
+   ],
+   "sourceUrl": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?update=5277063",
+   "pdfUrl": "https://drive.google.com/file/d/1OWBIvHljp5YGCaSZcOQDecufcqJnTRNS/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-25 13:07 國外：UKMTO證實油輪於荷姆茲海峽出口遭攻擊（警告269-26），船員平安",
    "rows": [
