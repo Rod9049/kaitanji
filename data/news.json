@@ -1,7 +1,71 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-26 01:07",
+ "updatedAt": "2026-12-27 01:07",
  "sections": [
+  {
+   "heading": "2026-12-27 01:07 國外：沙烏地官方證實胡塞巡弋飛彈朝利雅德遭攔截、碎片造成2死24傷；葉門塔伊茲學校遭襲7死",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "利雅德飛彈攔截死傷",
+     "沙烏地民防證實：胡塞巡弋飛彈朝利雅德地區遭攔截摧毀，碎片墜落市區造成2死24傷、民間財產有限損壞，民防台灣時間2026-12-26 19:03處置；胡塞宣稱鎖定利雅德兩座電廠，沙方未證實命中或停電"
+    ],
+    [
+     "塔伊茲學校遭襲",
+     "路透引兩名醫療消息人士證實葉門塔伊茲學校遭襲7死，死者為避難平民；60傷與胡塞無人機歸因為葉門國際承認政府軍方發言人說法，胡塞未立即評論"
+    ],
+    [
+     "區域警戒",
+     "伊拉克全國最高警戒，真主黨旅警告巴格達美國大使館附近居民遠離250公尺，尚無已證實攻擊；伊朗宣稱荷姆茲油輪觸雷未獨立證實，UKMTO無271-26以後新警告"
+    ],
+    [
+     "台灣",
+     "國防部12/26公布共機1架次、共艦5艘、公務船4艘，屬例行規模；週末休市，下一封探吉晨報12/28"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "路透引沙烏地民防",
+     "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+    },
+    {
+     "name": "CNN引沙烏地民防與胡塞發言人",
+     "url": "https://www.cnn.com/2026/12/26/middleeast/houthis-saudi-riyadh-deaths-intl?cid=external-feeds_iluminar_meta"
+    },
+    {
+     "name": "新華社引沙烏地民防與聯軍發言人",
+     "url": "https://english.news.cn/20261226/9809baaa7b5f4e2b86ca65bb5d9f395c/c.html"
+    },
+    {
+     "name": "民視新聞引路透",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C26W0487"
+    },
+    {
+     "name": "路透引兩名醫療消息人士",
+     "url": "https://www.reuters.com/world/middle-east/seven-killed-strike-school-yemens-taiz-medical-sources-say-2026-12-26/"
+    },
+    {
+     "name": "路透報導",
+     "url": "https://ktwb.com/2026/12/26/iraqs-kataib-hezbollah-warns-residents-near-us-embassy-to-move-away/"
+    },
+    {
+     "name": "民視新聞引路透／伊朗官媒",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C26W0404"
+    },
+    {
+     "name": "中華民國空軍引國防部",
+     "url": "https://air.mnd.gov.tw/TW/News/News_Detail.aspx?CID=213&ID=59493"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/",
+   "pdfUrl": "https://drive.google.com/file/d/1nFjc-2MhtnDcDOg1GYoT2YCVZiOqCuqP/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-26 01:07 國外：UKMTO證實沙烏地朱拜勒外海油輪遭不明投射物擊中起火（警告270-26）；葉門拉斯伊薩港燃料船遭空襲傳2死10傷",
    "rows": [
