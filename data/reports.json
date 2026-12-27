@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-24 18:30",
+ "updatedAt": "2026-12-28 07:30",
  "reports": [
+  {
+   "id": "morning-20261228-0730",
+   "title": "探吉晨報（2026-12-28 07:30）",
+   "time": "2026-12-28 07:30",
+   "desc": "美股三大指數收紅、費半逆勢跌；台指期夜盤37,988點，今日0056過渡最後一天、16:00景氣燈號。",
+   "pdf": "https://drive.google.com/file/d/1_DPfSYCbFOcNZ357ZVZ4fCxRNIbv4tzF/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
   {
    "id": "evening-20261224-1830",
    "title": "探吉晚報（2026-12-24 18:30）",

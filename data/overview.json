@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-28 07:07",
- "theme": "【重大突發 2026-12-28 07:07】UKMTO警告273-26證實荷姆茲入境油輪於阿曼Khasab東北方18海里遭不明投射物擊中，船員平安。12/28開市日，探吉晨報07:30。以下為先前更新內容（行情為盤後／延遲資料）。【重大突發 2026-12-28 01:07】UKMTO證實朱拜勒外海油輪機房遭擊起火（271-26）與荷姆茲入境油輪遲報遭擊（272-26），船員皆平安；聯軍稱吉達輸電站變壓器遭胡塞攻擊。12/28開市日，探吉晨報07:30。以下為先前更新內容（行情為盤後／延遲資料）。【重大突發 2026-12-27 01:07】沙烏地民防證實胡塞巡弋飛彈朝利雅德遭攔截、碎片造成2死24傷，胡塞宣稱鎖定電廠未獲沙方證實；葉門塔伊茲學校遭襲7死。週末休市，下一封探吉晨報12/28。以下為先前更新內容（行情為盤後／延遲資料）。【重大突發 2026-12-26 01:07】UKMTO警告270-26證實油輪於沙烏地朱拜勒東北方66海里遭不明投射物擊中起火，台灣時間12/25 20:30，火勢已撲滅、船員平安；葉門拉斯伊薩港燃料船遭空襲傳2死10傷，歸因未獲沙方證實。週末休市，下一封探吉晨報12/28。以下為先前更新內容（行情為盤後／延遲資料）。【重大突發 2026-12-25 13:07】UKMTO警告269-26證實油輪於荷姆茲海峽出口（阿曼Khasab東北方19海里）遭攻擊，台灣時間12/25 00:34，船員平安、無環境影響通報，船名與攻擊者未公布。12/25台股與美股休市，下一封探吉晨報12/28。以下為12/24 23:30最後開市日更新內容（行情為12/24盤後／延遲資料）。【探吉晚報 23:30 補充版】本週最後開市日：台指期夜盤22:40報38,486點（+199，+0.52%，盤中高38,547、低38,190）；美股平安夜提前收盤前盤中道瓊+280.43點（+0.56%）、標普+0.49%、那指+0.52%、費半+6.66點（+0.07%）、台積電ADR+2.31美元（+0.66%，約352.16美元），皆22:40左右盤中延遲口徑。上市融資金額12/24約4,203.95億元、僅增1.65億元。阿曼灣12/24兩起船舶遭不明投射物擊中（UKMTO 267-26／268-26，後者多人傷亡）。12/25台美休市，下一封12/28晨報。【探吉晚報】台股反彈：加權38,040.02點（+768.89，+2.06%）、櫃買290.22點（+0.10%），橡膠與電子通路同漲4.62%居首、電子零組件+4.15%。三大法人合計買超246.59億元（外資+253.00、投信-27.09、自營商+20.69億元），0056過渡第4段金融股土洋對作。外資台指期淨空99,484口、投信淨多98,617口極度對作、差距僅867口，散戶小台多空比+20.96%、微台+19.16%。美中休戰延長至2027-07-10、川普暗示可能否決晶片法案（未定案）；核心PCE年增3.4%，Fed 1月升息機率86.1%。12/25台股休市，下一封12/28晨報。",
+ "updatedAt": "2026-12-28 07:30",
+ "theme": "【探吉晨報】美股平安夜三大指數收紅：道瓊50,539.15點（+0.86%）、標普7,430.93點（+0.71%）六週新高、那斯達克25,187.15點（+0.63%），費半逆勢跌0.90%收9,743.25點，台積電ADR跌0.50%收348.11美元。川普表態將簽署晶片出口管制法案、中國警告堅決反制，週末油輪攻擊尚未反映於油價（Brent 90.80美元）。台指期夜盤37,988點跌破38,000點；外資台指期淨空99,484口、投信淨多98,617口僅差867口。今日連假後恢復交易、0056過渡最後一天，16:00公布11月景氣燈號。",
  "quotes": [
   {
    "name": "加權指數",
@@ -20,131 +20,131 @@
   },
   {
    "name": "台指期夜盤（1月）",
-   "value": "38,486",
-   "change": "+199 (+0.52%)",
-   "date": "2026-12-24 22:40 盤中（延遲）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "37,988",
+   "change": "-299 (-0.78%)",
+   "date": "2026-12-25 夜盤收盤",
+   "source": "盤前整理",
+   "sourceUrl": "https://vocus.cc/article/6b306479fd89780001e7801c"
   },
   {
    "name": "標普500",
-   "value": "約7,414.42",
-   "change": "+35.98 (+0.49%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "7,430.93",
+   "change": "+52.49 (+0.71%)",
+   "date": "2026-12-24 提前收盤",
+   "source": "經濟日報美股收盤",
+   "sourceUrl": "https://money.udn.com/money/story/123398/9961588"
   },
   {
    "name": "道瓊工業",
-   "value": "約50,386.89",
-   "change": "+280.43 (+0.56%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "50,539.15",
+   "change": "+432.69 (+0.86%)",
+   "date": "2026-12-24 提前收盤",
+   "source": "經濟日報美股收盤",
+   "sourceUrl": "https://money.udn.com/money/story/123398/9961588"
   },
   {
    "name": "那斯達克",
-   "value": "約25,159.04",
-   "change": "+130.08 (+0.52%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "25,187.15",
+   "change": "+158.19 (+0.63%)",
+   "date": "2026-12-24 提前收盤",
+   "source": "經濟日報美股收盤",
+   "sourceUrl": "https://money.udn.com/money/story/123398/9961588"
   },
   {
    "name": "費半 SOX",
-   "value": "約9,837.93",
-   "change": "+6.66 (+0.07%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "9,743.25",
+   "change": "-88.01 (-0.90%)",
+   "date": "2026-12-24 提前收盤",
+   "source": "經濟日報美股收盤",
+   "sourceUrl": "https://money.udn.com/money/story/123398/9961588"
   },
   {
    "name": "台積電 ADR (TSM)",
-   "value": "約352.16 美元",
-   "change": "+2.31 (+0.66%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "348.11 美元",
+   "change": "-0.50%",
+   "date": "2026-12-24 收盤",
+   "source": "經濟日報美股收盤",
+   "sourceUrl": "https://money.udn.com/money/story/123398/9961588"
   },
   {
    "name": "輝達 NVDA",
-   "value": "約141.55 美元",
-   "change": "+0.74 (+0.53%)",
-   "date": "2026-12-24 22:40 盤中（延遲，推算）",
-   "source": "TVBS快訊",
-   "sourceUrl": "https://news.tvbs.com.tw/money/4070228"
+   "value": "141.83 美元",
+   "change": "+0.72%",
+   "date": "2026-12-24 收盤",
+   "source": "工商時報美股收盤",
+   "sourceUrl": "https://www.ctee.com.tw/news/20261225700312-430702"
   },
   {
    "name": "美光 MU",
-   "value": "771.03 美元",
-   "change": "約-0.37%",
-   "date": "2026-12-23 收盤",
-   "source": "MarketCrew半導體股",
-   "sourceUrl": "https://marketcrew.ai/screener/semiconductor-stocks"
+   "value": "約760.16 美元",
+   "change": "-1.41%（推算收盤）",
+   "date": "2026-12-24 收盤",
+   "source": "市場彙整",
+   "sourceUrl": "https://www.htx.com/news/549119/"
   },
   {
    "name": "VIX 恐慌指數",
-   "value": "15.68",
-   "change": "-9.63%",
-   "date": "2026-12-23 收盤",
-   "source": "Kabutan美股收盤",
-   "sourceUrl": "https://kabutowire.com/en/news/us-stocks-close-2026-12-23"
+   "value": "14.82",
+   "change": "-5.48%",
+   "date": "2026-12-24 收盤",
+   "source": "市場彙整",
+   "sourceUrl": "https://swingfolio.com/daily/us/2026-12-24/afternoon"
   },
   {
    "name": "美元指數 DXY",
-   "value": "約106.34",
-   "change": "約+0.21%（快照）",
-   "date": "2026-12-23",
-   "source": "Capitalist Labs市場回顧",
-   "sourceUrl": "https://capitalistlabs.com/2026/12/23/market-wrap-december-23-2026/"
+   "value": "約106.11",
+   "change": "假期前快照",
+   "date": "2026-12-24",
+   "source": "市場彙整",
+   "sourceUrl": "https://taipeiticker.com/en/2026-12-25.html"
   },
   {
    "name": "10年期美債殖利率",
-   "value": "5.03%",
-   "change": "+1bp",
-   "date": "2026-12-23 官方par yield",
-   "source": "Capitalist Labs市場回顧",
-   "sourceUrl": "https://capitalistlabs.com/2026/12/23/market-wrap-december-23-2026/"
+   "value": "約5.03%",
+   "change": "續守5%以上",
+   "date": "2026-12-24",
+   "source": "市場彙整",
+   "sourceUrl": "https://taipeiticker.com/en/2026-12-25.html"
   },
   {
    "name": "30年期美債殖利率",
-   "value": "5.42%",
-   "change": "+1bp",
-   "date": "2026-12-23 官方par yield",
+   "value": "約5.44%",
+   "change": "假期前快照",
+   "date": "2026-12-24",
    "source": "市場彙整",
-   "sourceUrl": "https://dependability.us/articles/afternoon-2026-12-23/"
+   "sourceUrl": "https://ashare.syq.net.cn/us/2026-12-24.html"
   },
   {
    "name": "WTI 原油",
-   "value": "81.29 美元",
-   "change": "-3.62%",
-   "date": "2026-12-23 結算",
-   "source": "Capitalist Labs市場回顧",
-   "sourceUrl": "https://capitalistlabs.com/2026/12/23/market-wrap-december-23-2026/"
+   "value": "80.93 美元",
+   "change": "-0.44%",
+   "date": "2026-12-24 結算",
+   "source": "商品週報",
+   "sourceUrl": "https://www.goodman-macro.com/en/articles/20261226-commodities/"
   },
   {
    "name": "Brent 原油",
-   "value": "90.65 美元",
-   "change": "約-3.5%",
-   "date": "2026-12-23 結算",
-   "source": "First Feed News美股收盤",
-   "sourceUrl": "https://firstfeednews.com/2026/12/23/market-closing-bell-dec-23-2026/"
+   "value": "90.80 美元",
+   "change": "+0.17%",
+   "date": "2026-12-24 結算",
+   "source": "商品週報",
+   "sourceUrl": "https://www.goodman-macro.com/en/articles/20261226-commodities/"
   },
   {
    "name": "黃金期貨",
-   "value": "3,617.50 美元",
-   "change": "+0.31%（日終）",
-   "date": "2026-12-23 UTC日終",
-   "source": "Capitalist Labs市場回顧",
-   "sourceUrl": "https://capitalistlabs.com/2026/12/23/market-wrap-december-23-2026/"
+   "value": "約3,646.70 美元",
+   "change": "+0.78%",
+   "date": "2026-12-24 結算",
+   "source": "商品結算",
+   "sourceUrl": "https://edgeconsultancykw.com/commodities-wrap-24-december-2026/"
   },
   {
    "name": "白銀期貨",
-   "value": "41.97 美元",
-   "change": "+0.78%（日終）",
-   "date": "2026-12-23 UTC日終",
-   "source": "MineralPulse商品快照",
-   "sourceUrl": "https://mineralpulse.com/prices"
+   "value": "約42.75 美元",
+   "change": "+2.26%",
+   "date": "2026-12-24 結算",
+   "source": "商品結算",
+   "sourceUrl": "https://edgeconsultancykw.com/commodities-wrap-24-december-2026/"
   }
  ],
  "businessCycle": {
@@ -153,7 +153,7 @@
   "light": "紅燈",
   "leading": 104.64,
   "coincident": 105.66,
-  "note": "較9月41分減1分、連11個月紅燈；唯一減分項為製造業營業氣候測驗點98.94點跌破100、黃紅轉綠。領先月增0.46%、同時月增0.38%。11月資料預定12月下旬發布。",
+  "note": "較9月41分減1分、連11個月紅燈。領先月增0.46%、同時月增0.38%。11月資料今日2026-12-28 16:00公布。",
   "source": "國家發展委員會",
   "sourceUrl": "https://www.ndc.gov.tw/"
  },
@@ -378,44 +378,20 @@
  ],
  "headlines": [
   {
-   "title": "UKMTO證實荷姆茲入境油輪於Khasab外海遭擊（273-26），船員平安",
-   "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/"
+   "title": "美股平安夜三大指數收紅、費半逆勢跌0.90%",
+   "url": "https://money.udn.com/money/story/123398/9961588"
   },
   {
-   "title": "UKMTO證實朱拜勒外海與荷姆茲兩艘油輪遭擊；吉達變壓器遭胡塞攻擊",
-   "url": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272"
+   "title": "川普表態將簽晶片出口管制法案、中國警告堅決反制",
+   "url": "https://mostlymarkets.org/daily/2026-12-27/"
   },
   {
-   "title": "沙烏地證實胡塞飛彈朝利雅德遭攔截、碎片2死24傷；塔伊茲學校遭襲7死",
-   "url": "https://www.reuters.com/world/middle-east/two-women-killed-by-shrapnel-intercepted-houthi-missile-riyadh-region-saudi-2026-12-26/"
+   "title": "SCFI連五紅至3,881.20點",
+   "url": "https://www.ctee.com.tw/news/20261225700605-430503"
   },
   {
-   "title": "UKMTO證實朱拜勒外海油輪遭擊中起火（警告270-26）；拉斯伊薩港空襲傳2死10傷",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?update=5277063"
-  },
-  {
-   "title": "UKMTO證實油輪於荷姆茲海峽出口遭攻擊（警告269-26），船員平安",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-  },
-  {
-   "title": "台指期夜盤22:40報38,486點漲199點，美股平安夜盤中道瓊漲逾280點",
-   "url": "https://news.tvbs.com.tw/money/4070228"
-  },
-  {
-   "title": "阿曼灣兩起船舶遭不明投射物擊中，UKMTO 268-26多人傷亡",
-   "url": "https://gulfnews.com/world/americas/middle-east-war-trump-warns-iran-of-further-strikes-as-saudi-arabia-intercepts-houthi-missile-1.500794599"
-  },
-  {
-   "title": "台股反彈768點收38,040.02點，櫃買僅漲0.10%",
-   "url": "https://www.twse.com.tw/zh/trading/indices/mi-index.html"
-  },
-  {
-   "title": "外資台指期淨空99,484口、投信淨多98,617口，差距僅867口",
-   "url": "https://www.taifex.com.tw/cht/3/futContractsDate"
-  },
-  {
-   "title": "美中休戰延長至2027年7月，川普暗示可能否決晶片法案",
-   "url": "https://www.cna.com.tw/news/aopl/202612240021.aspx"
+   "title": "今日16:00公布11月景氣燈號、0056過渡最後一天",
+   "url": "https://vocus.cc/article/6b2b2a9ffd8978000194d34a"
   }
  ],
  "chartSeries": {
@@ -849,7 +825,7 @@
   ]
  },
  "dualSeries": {
-  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-23收盤）",
+  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-24收盤）",
   "seriesA": {
    "name": "標普500（首點=100）",
    "points": [
@@ -3880,6 +3856,10 @@
     [
      "2026-12-23",
      7378.44
+    ],
+    [
+     "2026-12-24",
+     7430.93
     ]
    ]
   },
@@ -6913,59 +6893,35 @@
     [
      "2026-12-23",
      9831.27
+    ],
+    [
+     "2026-12-24",
+     9743.25
     ]
    ]
   }
  },
  "highlights": [
   {
-   "label": "【重大突發】",
-   "text": "UKMTO警告273-26證實荷姆茲入境油輪於阿曼Khasab東北方18海里遭不明投射物擊中、船員平安、無環境影響通報。"
-  },
-  {
-   "label": "【重大突發】",
-   "text": "UKMTO警告271-26／272-26證實兩艘油輪遭不明投射物擊中、船員平安；聯軍稱吉達輸電站變壓器遭胡塞攻擊，損壞與停電未公布。"
-  },
-  {
-   "label": "【重大突發】",
-   "text": "沙烏地民防證實胡塞巡弋飛彈朝利雅德遭攔截，碎片墜落市區2死24傷；胡塞宣稱鎖定電廠未獲沙方證實，塔伊茲學校遭襲7死。"
-  },
-  {
-   "label": "【重大突發】",
-   "text": "UKMTO警告270-26：油輪台灣時間12/25 20:30於沙烏地朱拜勒東北方66海里遭不明投射物擊中起火，火勢撲滅、船員平安；拉斯伊薩港燃料船遭空襲傳2死10傷。"
-  },
-  {
-   "label": "【重大突發】",
-   "text": "UKMTO警告269-26：油輪台灣時間12/25 00:34於阿曼Khasab東北方19海里、完成荷姆茲出境航行時遭攻擊，船員平安、無環境影響通報，船名與攻擊者未公布。"
-  },
-  {
-   "label": "【23:30補充】",
-   "text": "台指期夜盤22:40報38,486點（+199，+0.52%），盤中高38,547、低38,190；美股平安夜盤中道瓊+0.56%、費半+0.07%、台積電ADR+0.66%（延遲口徑）。"
-  },
-  {
-   "label": "【融資】",
-   "text": "上市融資金額12/24約4,203.95億元、僅增1.65億元，反彈日槓桿未明顯加碼；融資張數與融券餘額查得來源未列，維持12/23值標日期。"
-  },
-  {
-   "label": "【重大新聞】",
-   "text": "阿曼灣12/24兩起船舶遭不明投射物擊中：UKMTO 268-26蘇哈爾外海油輪多人傷亡、267-26希納斯外海拖船受擊，攻擊者未公布。"
-  },
-  {
-   "label": "【休市】",
-   "text": "12/25台股行憲紀念日、美股聖誕節休市；台指期夜盤至12/25 05:00，下一封12/28（一）07:30探吉晨報，景氣燈號12/28 16:00公布。"
-  },
-  {
    "label": "【盤勢重點】",
-   "text": "加權38,040.02點（+2.06%）反彈、櫃買僅+0.10%，橡膠與電子通路同漲4.62%居首；夜盤17:48報38,256點。"
+   "text": "加權38,040.02點（+2.06%）站回38,000點，台指期夜盤37,988點跌破38,000點；今日連假後恢復交易、年末最後4個交易日。"
+  },
+  {
+   "label": "【美股連動】",
+   "text": "三大指數收紅、標普六週新高，費半因川普將簽晶片法案逆勢跌0.90%，台積電ADR跌0.50%；中國警告堅決反制。"
   },
   {
    "label": "【籌碼重點】",
-   "text": "外資台指期淨空99,484口 vs 投信淨多98,617口極度對作、差距僅867口；散戶小台+20.96%、微台+19.16%，0056過渡第4段。"
+   "text": "外資台指期淨空99,484口 vs 投信淨多98,617口僅差867口極度對作；今日0056過渡最後一天。"
+  },
+  {
+   "label": "【今日事件】",
+   "text": "16:00公布11月景氣燈號（10月40分紅燈）；週末油輪攻擊油價尚未定價，今晚美股與原油開盤驗證。"
   }
  ],
  "globalEvents": {
   "title": "全球重大公司事件行事曆＋結果跟進（常設，2026-12-21整理）",
-  "updatedAt": "2026-12-24 18:30",
+  "updatedAt": "2026-12-28 07:30",
   "upcoming": [
    [
     "日期時間（台北）",
