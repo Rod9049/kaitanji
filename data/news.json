@@ -1,7 +1,75 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-27 01:07",
+ "updatedAt": "2026-12-28 01:07",
  "sections": [
+  {
+   "heading": "2026-12-28 01:07 國外：UKMTO證實朱拜勒外海油輪機房遭擊起火（271-26）與荷姆茲入境油輪遲報遭擊（272-26）；聯軍稱吉達輸電站變壓器遭胡塞攻擊",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "朱拜勒外海油輪271-26",
+     "UKMTO證實：油輪2026-12-27 06:45台灣時間於沙烏地朱拜勒東北方69海里遭不明投射物擊中機房、上層甲板起火，船員平安、無環境影響通報，船名與攻擊者未公布；警告12/27約15:44台灣時間公布"
+    ],
+    [
+     "荷姆茲入境油輪272-26",
+     "UKMTO遲報證實：油輪2026-12-26 03:18台灣時間入境穿越荷姆茲海峽時遭不明投射物擊中，船員平安、無環境影響通報並續航；警告12/27約16:12台灣時間公布"
+    ],
+    [
+     "吉達變壓器與無人機攔截",
+     "沙烏地領導聯軍稱胡塞12/27攻擊吉達輸電站一具變壓器，損壞、停電與傷亡未公布；聯軍另攔截兩架胡塞朝沙烏地西部無人機"
+    ],
+    [
+     "伊朗觸雷宣稱",
+     "伊朗稱12/27清晨4艘油輪在荷姆茲觸雷起火，未獲獨立證實，不與UKMTO兩起合併計數"
+    ],
+    [
+     "台灣",
+     "國防部12/27公布未偵獲共機、共艦5艘、公務船3艘，屬例行規模；12/28開市日，探吉晨報07:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Anadolu引UKMTO警告271-26",
+     "url": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272"
+    },
+    {
+     "name": "民視新聞引路透／UKMTO",
+     "url": "https://www.ftvnews.com.tw/news/detail/2026C27W0297"
+    },
+    {
+     "name": "Al Jazeera即時報導引UKMTO",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?update=5280172"
+    },
+    {
+     "name": "Gulf News即時報導引UKMTO",
+     "url": "https://gulfnews.com/amp/story/world%2Fmena%2Fmiddle-east-conflict-iraq-on-alert-over-iran-backed-militia-threats-as-israel-targets-hezbollah-chief-in-lebanon-1.500797100"
+    },
+    {
+     "name": "Arab News引沙烏地領導聯軍發言人",
+     "url": "https://www.arabnews.com/saudi-arabia/houthis-target-power-substation-in-jeddah-coalition-says-3017944"
+    },
+    {
+     "name": "Anadolu引沙烏地領導聯軍",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-intercepts-2-houthi-drones-targeting-western-saudi-arabia/4172204"
+    },
+    {
+     "name": "新華社引伊朗海軍",
+     "url": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html"
+    },
+    {
+     "name": "中華民國國防部",
+     "url": "https://www.mnd.gov.tw/news/plaact/88578"
+    }
+   ],
+   "sourceUrl": "https://www.aa.com.tr/en/middle-east/tanker-catches-fire-after-projectile-strike-off-saudi-arabia-uk-maritime-agency/4172272",
+   "pdfUrl": "https://drive.google.com/file/d/1mJum_zm-d0X6MLJlICU9Zb_S7THjjeDi/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-27 01:07 國外：沙烏地官方證實胡塞巡弋飛彈朝利雅德遭攔截、碎片造成2死24傷；葉門塔伊茲學校遭襲7死",
    "rows": [
