@@ -1,7 +1,63 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-28 01:07",
+ "updatedAt": "2026-12-28 07:07",
  "sections": [
+  {
+   "heading": "2026-12-28 07:07 國外：UKMTO證實荷姆茲入境油輪於阿曼Khasab東北方18海里遭不明投射物擊中（273-26），船員平安",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "荷姆茲入境油輪273-26",
+     "UKMTO證實：油輪2026-12-28 03:02台灣時間入境穿越荷姆茲海峽時，於阿曼Khasab東北方18海里遭不明投射物擊中，船員平安、無環境影響通報，船名、損壞與攻擊者未公布；警告約12/28 05:30台灣時間公布"
+    ],
+    [
+     "與前兩起區別",
+     "271-26朱拜勒外海機房起火、272-26為12/25荷姆茲入境遲報，皆01:07已速報；273-26為新事件不重複計數"
+    ],
+    [
+     "伊朗觸雷宣稱",
+     "伊朗稱12/27清晨4艘油輪在荷姆茲觸雷起火，未獲獨立證實，不合併計數"
+    ],
+    [
+     "台灣",
+     "國防部12/27公布未偵獲共機、共艦5艘、公務船3艘，屬例行規模；12/28開市日，探吉晨報07:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "路透引UKMTO",
+     "url": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/"
+    },
+    {
+     "name": "Arab News引UKMTO",
+     "url": "https://www.arabnews.com/world/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-3017985"
+    },
+    {
+     "name": "JNews Network引UKMTO警告273-26",
+     "url": "https://jnewsnetwork.com/2026/12/27/tanker-struck-by-unknown-projectile-entering-strait-of-hormuz-crew-safe-uk-maritime-agency-says/"
+    },
+    {
+     "name": "UKMTO官方警告273-26原文PDF",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261227-ukmto_warning_273-26.pdf?rev=158d85e291c647c7bd4182dc493081cb"
+    },
+    {
+     "name": "新華社引伊朗海軍",
+     "url": "https://english.news.cn/20261227/732423043acb47c1830f3d4baaea49b1/c.html"
+    },
+    {
+     "name": "中華民國國防部",
+     "url": "https://www.mnd.gov.tw/news/plaact/88578"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/world/middle-east/tanker-struck-by-unknown-projectile-off-omans-khasab-ukmto-says-2026-12-27/",
+   "pdfUrl": "https://drive.google.com/file/d/1xhbs484zGOODFaI8IlkAD0tKkxqvwYg2/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-28 01:07 國外：UKMTO證實朱拜勒外海油輪機房遭擊起火（271-26）與荷姆茲入境油輪遲報遭擊（272-26）；聯軍稱吉達輸電站變壓器遭胡塞攻擊",
    "rows": [
