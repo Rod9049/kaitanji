@@ -1,7 +1,63 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-29 01:07",
+ "updatedAt": "2026-12-29 07:07",
  "sections": [
+  {
+   "heading": "2026-12-29 07:07 國外：UKMTO證實荷姆茲出境油輪於阿曼Khasab北方遭不明投射物擊中（276-26），船員平安",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "荷姆茲出境油輪276-26",
+     "UKMTO證實：油輪2026-12-29 02:18台灣時間於阿曼Khasab北方7海里、出境穿越荷姆茲海峽時遭不明投射物擊中，船員平安、無環境影響通報，船名、損壞與攻擊者未公布；警告2026-12-29 05:50台灣時間公布，晚於04:07檢查"
+    ],
+    [
+     "與前五起區別",
+     "271-26至274-26皆已速報，275-26為12/28 18:10 Kumzar東方油輪1名船員受傷；276-26為12/29 02:18 Khasab北方不同時間地點不重複計數"
+    ],
+    [
+     "古巴後續",
+     "美軍空襲哈瓦那港已併12/28晚報；古巴暫停外交關係、美方稱無報復則無進一步空襲，查無軍事報復或第二波空襲已證實"
+    ],
+    [
+     "台灣",
+     "國防部12/28公布未偵獲共機、共艦6艘，屬例行規模；12/29開市日，探吉晨報07:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Defcon Level引UKMTO官方警告276-26全文",
+     "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz"
+    },
+    {
+     "name": "Reuters引UKMTO",
+     "url": "https://www.reuters.com/world/middle-east/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz-ukmto-says-2026-12-28/"
+    },
+    {
+     "name": "The Jerusalem Post引UKMTO",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-919633"
+    },
+    {
+     "name": "青年日報引中華民國國防部",
+     "url": "https://www.ydn.com.tw/tw/news/ugC_News_Detail.aspx?ID=653630"
+    },
+    {
+     "name": "VolcanoDiscovery全球地震彙整",
+     "url": "https://www.volcanodiscovery.com/earthquakes/news/458980/World-earthquake-report-for-28-Dec-2026.html"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk?cid=external-feeds_iluminar_meta"
+    }
+   ],
+   "sourceUrl": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-reported-struck-by-projectile-in-strait-of-hormuz",
+   "pdfUrl": "https://drive.google.com/file/d/119MdA0v6u4edomqTqbrQfUC9XYeaTvdv/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-29 01:07 國外：UKMTO證實荷姆茲出境油輪於阿曼Kumzar東方遭不明投射物擊中（275-26），1名船員受傷",
    "rows": [
