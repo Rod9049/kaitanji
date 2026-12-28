@@ -1,7 +1,63 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-28 07:07",
+ "updatedAt": "2026-12-28 16:07",
  "sections": [
+  {
+   "heading": "2026-12-28 16:07 國外：UKMTO遲報證實荷姆茲出境油輪12/26遭不明投射物擊中（274-26），船員平安並續航",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "荷姆茲出境油輪274-26（遲報）",
+     "UKMTO證實：油輪2026-12-26 14:00台灣時間出境穿越荷姆茲海峽時遭不明投射物擊中，船員平安到齊、續航、無環境影響通報，船名、損壞與攻擊者未公布；警告2026-12-28 15:08台灣時間公布，晚於今日晨報與13:07檢查"
+    ],
+    [
+     "與前三起區別",
+     "271-26朱拜勒外海機房起火、272-26為12/26 03:18荷姆茲入境遲報、273-26為12/28 03:02荷姆茲入境遭擊，皆已速報；274-26為不同時間航向不重複計數"
+    ],
+    [
+     "伊朗觸雷宣稱",
+     "伊朗稱12/27夜至12/28清晨荷姆茲以東再有3艘油輪觸雷起火，未獲獨立證實，JMIC稱觸雷宣稱未獲官方證實，不合併計數"
+    ],
+    [
+     "台灣",
+     "國防部12/28公布未偵獲共機、共艦6艘，屬例行規模；12/28開市日，探吉晚報18:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "UKMTO官方警告274-26原文PDF",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080"
+    },
+    {
+     "name": "Defcon Level引UKMTO警告274-26",
+     "url": "https://www.defconlevel.com/alert/2026-12-28-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+    },
+    {
+     "name": "Anadolu Agency引伊朗軍方",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-3-more-tankers-struck-sea-mines-caught-fire-east-of-strait-of-hormuz/4172841"
+    },
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.news/en/202612280112"
+    },
+    {
+     "name": "青年日報引中華民國國防部",
+     "url": "https://www.ydn.com.tw/tw/news/ugC_News_Detail.aspx?ID=653630"
+    },
+    {
+     "name": "Watchers引USGS",
+     "url": "https://watchers.live/2026/12/28/deep-m5-6-earthquake-strikes-fiji-region-4/"
+    }
+   ],
+   "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261228-ukmto_warning_274-26.pdf?rev=e61f9cb7ae6741998ec5640bf7297080",
+   "pdfUrl": "https://drive.google.com/file/d/1i4ejiMjHRHSOeBK_Nb0jtEjRlOmG2blB/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-28 07:07 國外：UKMTO證實荷姆茲入境油輪於阿曼Khasab東北方18海里遭不明投射物擊中（273-26），船員平安",
    "rows": [
