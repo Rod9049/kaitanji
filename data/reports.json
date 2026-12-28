@@ -1,7 +1,23 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-28 07:30",
+ "updatedAt": "2026-12-28 18:30",
  "reports": [
+  {
+   "id": "evening-20261228-1830",
+   "title": "探吉晚報（2026-12-28 18:30）",
+   "time": "2026-12-28 18:30",
+   "desc": "加權37,870.34點（-0.45%）震盪逾千點，三大法人買超26.31億元，外資台指期淨空98,632口土洋極度對作、差距僅315口，景氣燈號39分連12紅。",
+   "pdf": "https://drive.google.com/file/d/1h8Qusl-hMvQK4x9B3KmBbP6I0nwIg7am/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
+  {
+   "id": "flash-20261228-1607",
+   "title": "重大突發速報（2026-12-28 16:07）",
+   "time": "2026-12-28 16:07",
+   "desc": "UKMTO警告274-26遲報證實荷姆茲出境油輪12/26遭不明投射物擊中，船員平安續航。",
+   "pdf": "https://drive.google.com/file/d/1i4ejiMjHRHSOeBK_Nb0jtEjRlOmG2blB/view?usp=drivesdk",
+   "sourceTab": "news"
+  },
   {
    "id": "morning-20261228-0730",
    "title": "探吉晨報（2026-12-28 07:30）",
