@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-29 18:30",
+ "updatedAt": "2026-12-30 07:30",
  "reports": [
+  {
+   "id": "morning-20261230-0730",
+   "title": "探吉晨報（2026-12-30 07:30）",
+   "time": "2026-12-30 07:30",
+   "desc": "費半跌1.94%最弱、台指期夜盤收38,709點；景氣燈號39分連12紅。",
+   "pdf": "https://drive.google.com/file/d/16ycxT7ZQvf0xSfivi6CXeLajDb-Ae8JN/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
   {
    "id": "evening-20261229-1830",
    "title": "探吉晚報（2026-12-29 18:30）",
