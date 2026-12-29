@@ -1,7 +1,75 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-29 07:07",
+ "updatedAt": "2026-12-29 22:07",
  "sections": [
+  {
+   "heading": "2026-12-29 22:07 國外：UKMTO證實伊拉克Al Faw南方油輪遭不明投射物近距離爆炸（277-26），無損壞傷亡；荷姆茲油輪遲報遭擊起火（278-26）已撲滅",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "伊拉克Al Faw南方油輪277-26",
+     "UKMTO證實：油輪2026-12-29 18:55台灣時間於伊拉克Al Faw南方42海里遭不明投射物於右舷附近爆炸、未擊中船體，無損壞、傷亡或環境影響通報，船名與攻擊者未公布；警告19:47台灣時間公布，晚於18:30晚報"
+    ],
+    [
+     "荷姆茲油輪遲報278-26",
+     "UKMTO遲報證實：出境穿越荷姆茲海峽油輪2026-12-29 02:32台灣時間左舷遭不明投射物擊中起火、火勢已撲滅，無傷亡或環境影響通報；警告20:57台灣時間公布。是否與07:07已速報276-26同一艘未獲官方對應確認，不重複計數"
+    ],
+    [
+     "與前六起區別",
+     "271-26至276-26皆已速報；277-26為伊拉克外海新地點事件，278-26為遲報且與276-26關係未確認"
+    ],
+    [
+     "古巴後續",
+     "美軍空襲哈瓦那港已併12/28晚報；查無古巴軍事報復或第二波空襲已證實，聯合國安理會訂台灣時間12/29 23:00討論"
+    ],
+    [
+     "台灣",
+     "國防部12/29公布共機7架次（逾越中線5架次）、共艦6艘，屬例行規模；12/30開市日，探吉晨報07:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Reuters引UKMTO",
+     "url": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/"
+    },
+    {
+     "name": "Dawn引UKMTO警告277-26",
+     "url": "https://www.dawn.com/news/2054564/unknown-projectile-explodes-near-tanker-off-iraqs-al-faw-ukmto"
+    },
+    {
+     "name": "UKMTO警告277-26清單彙整",
+     "url": "https://security.myseatime.app/incidents/91e51946a6/"
+    },
+    {
+     "name": "Defcon Level引UKMTO官方警告278-26全文",
+     "url": "https://www.defconlevel.com/alert/2026-12-29-ukmto-tanker-reports-projectile-strike-in-strait-of-hormuz"
+    },
+    {
+     "name": "Gulf News即時彙整引UKMTO",
+     "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-total-control-of-strait-of-hormuz-as-two-tankers-hit-off-oman-1.500798954"
+    },
+    {
+     "name": "青年日報引中華民國國防部",
+     "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653714"
+    },
+    {
+     "name": "Earthwatch引USGS",
+     "url": "https://earthwatch247.com/e/2026-12-29-m5-3-earthquake-near-ohonua-tonga/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk?cid=external-feeds_iluminar_meta"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/world/middle-east/tanker-attacked-off-iraq-another-hormuz-ukmto-says-2026-12-29/",
+   "pdfUrl": "https://drive.google.com/file/d/1Q_Ag9TdvndZj8dPPOuYFcibWwDxF6zU3/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-29 07:07 國外：UKMTO證實荷姆茲出境油輪於阿曼Khasab北方遭不明投射物擊中（276-26），船員平安",
    "rows": [
