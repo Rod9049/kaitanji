@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-29 07:30",
+ "updatedAt": "2026-12-29 18:30",
  "reports": [
+  {
+   "id": "evening-20261229-1830",
+   "title": "探吉晚報（2026-12-29 18:30）",
+   "time": "2026-12-29 18:30",
+   "desc": "加權38,774.44點（+2.39%）、櫃買+4.11%，三大法人買超378.42億元，外資台指期淨空101,994口土洋極度對作、差距僅683口，巴菲特指標推算約353.2%跨入危險級距。",
+   "pdf": "https://drive.google.com/file/d/1cDvrMgea5aFP22ATzrxTKqmHODqksb1d/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
   {
    "id": "morning-20261229-0730",
    "title": "探吉晨報（2026-12-29 07:30）",
