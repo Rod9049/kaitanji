@@ -1,7 +1,79 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-29 22:07",
+ "updatedAt": "2026-12-30 07:07",
  "sections": [
+  {
+   "heading": "2026-12-30 07:07 國外：UKMTO證實荷姆茲入境油輪遭不明投射物擊中（279-26），船員平安",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "荷姆茲入境油輪279-26",
+     "UKMTO官方證實：油輪2026-12-30 04:30台灣時間入境穿越荷姆茲海峽時遭不明投射物擊中，船員平安、無環境影響通報，船名、損壞與攻擊者未公布；警告06:10台灣時間公布，晚於04:07檢查"
+    ],
+    [
+     "未證實宣稱",
+     "胡塞宣稱攻擊沙烏地Najran、Jazan能源儲存設施及Yanbu東方Aramco泵站（宣稱12/30 04:42台灣時間報導，Jazan警報03:57），損壞、停產與傷亡未獲沙方、Aramco或獨立來源證實，不寫成供應中斷"
+    ],
+    [
+     "油價（盤後）",
+     "Brent 12/29結算每桶89.37美元跌0.87%、WTI 78.93美元跌1.20%；結算早於279-26事件，不反映本事件反應"
+    ],
+    [
+     "與前八起區別",
+     "271-26至278-26皆已速報；279-26為12/30 04:30入境油輪新事件不重複計數"
+    ],
+    [
+     "古巴後續",
+     "美軍空襲哈瓦那港已併12/28晚報；安理會12/29 23:00台灣時間開會，查無古巴軍事報復或第二波空襲已證實"
+    ],
+    [
+     "台灣",
+     "國防部12/29公布共機7架次（逾越中線5架次）、共艦6艘，屬例行規模；12/30開市日，探吉晨報07:30"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "UKMTO官方警告279-26",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6"
+    },
+    {
+     "name": "Arab News引UKMTO",
+     "url": "https://www.arabnews.com/middle-east/tanker-hit-by-projectile-during-strait-of-hormuz-transit-ukmto-says-3018235"
+    },
+    {
+     "name": "Defcon Level引UKMTO官方警告279-26全文",
+     "url": "https://www.defconlevel.com/alerts/2026-12-29-ukmto-tanker-struck-by-unknown-projectile-in-strait-of-hormuz"
+    },
+    {
+     "name": "Amaravati Patrika彙整",
+     "url": "https://amaravatipatrika.in/article/houthis-claim-3-saudi-energy-sites-yanbu-brent-8937-india-2026/"
+    },
+    {
+     "name": "Channel News Asia引Reuters",
+     "url": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511"
+    },
+    {
+     "name": "青年日報引中華民國國防部",
+     "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653714"
+    },
+    {
+     "name": "Earthwatch引USGS",
+     "url": "https://earthwatch247.com/e/2026-12-29-m5-3-earthquake-near-ohonua-tonga/"
+    },
+    {
+     "name": "CNN",
+     "url": "https://www.cnn.com/2026/12/28/politics/us-strike-cuba-trump-hnk?cid=external-feeds_iluminar_meta"
+    }
+   ],
+   "sourceUrl": "https://www.ukmto.org/-/media/ukmto/products/20261229-ukmto_warning_279_26.pdf?rev=0a2db7c551c94303a03f6ac5969332c6",
+   "pdfUrl": "https://drive.google.com/file/d/1z539o20yuQDpKexUBGMNc3zPBsS4YT5V/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-29 22:07 國外：UKMTO證實伊拉克Al Faw南方油輪遭不明投射物近距離爆炸（277-26），無損壞傷亡；荷姆茲油輪遲報遭擊起火（278-26）已撲滅",
    "rows": [
