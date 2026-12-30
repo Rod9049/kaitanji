@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-30 16:30",
+ "updatedAt": "2026-12-31 07:30",
  "reports": [
+  {
+   "id": "morning-20261231-0730",
+   "title": "探吉晨報（2026-12-31 07:30）",
+   "time": "2026-12-31 07:30",
+   "desc": "美股連三跌、費半跌1.49%；Fed紀要偏鷹，今日台股封關。",
+   "pdf": "https://drive.google.com/file/d/1dbNcHPLErbWRhKDAxsC0x8qe_0JJE1ns/view?usp=drivesdk",
+   "sourceTab": "morning"
+  },
   {
    "id": "evening-20261230-1630",
    "title": "探吉晚報（2026-12-30 16:30）",

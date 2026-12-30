@@ -1,150 +1,150 @@
 {
- "updatedAt": "2026-12-30 19:07",
- "theme": "【重大突發 2026-12-30 19:07】UKMTO官方警告281-26，阿曼灣汽車運輸船遭不明投射物擊中起火，船員傷亡未公布。以下為先前更新內容（行情為盤後／延遲資料）。【探吉晚報】台股漲301.47點收39,075.91點（+0.78%）站回39,000、櫃買299.96點（-0.26%），資訊服務+7.70%領漲、電子通路-2.18%連二日最弱。三大法人合計賣超85.44億元（外資-164.41、投信+14.92、自營商+64.05億元）。外資台指期淨空104,552口、投信淨多100,671口極度對作、差3,881口，散戶小台多空比+30.09%、微台+22.44%。Fed 1月升息機率升至85%，美元指數近22個月高；漢翔與台灣大簽合作備忘錄。",
+ "updatedAt": "2026-12-31 07:30",
+ "theme": "【探吉晨報】美股連三跌、費半跌1.49%收9,491.35點，輝達跌2.46%、台積電ADR跌0.35%收341.38美元相對抗跌。Fed紀要偏鷹，幾乎所有官員支持進一步升息。台指期夜盤衝39,358點後下探38,814點（23:30截點，終場未查得），今日台股封關看39,000點；外資台指期淨空104,552口、投信淨多100,671口。景氣燈號39分連12紅，中國PMI今日09:30公布。",
  "quotes": [
   {
    "name": "加權指數",
    "value": "39,075.91",
    "change": "+301.47 (+0.78%)",
    "date": "2026-12-30 收盤",
-   "source": "風傳媒",
-   "sourceUrl": "https://www.storm.mg/article/11195369"
+   "source": "證交所整理",
+   "sourceUrl": "https://kaitanji.com/"
   },
   {
    "name": "櫃買指數",
    "value": "299.96",
    "change": "-0.79 (-0.26%)",
    "date": "2026-12-30 收盤",
-   "source": "風傳媒",
-   "sourceUrl": "https://www.storm.mg/article/11195369"
+   "source": "櫃買整理",
+   "sourceUrl": "https://kaitanji.com/"
   },
   {
    "name": "台指期夜盤（1月）",
-   "value": "盤中查無",
-   "change": "前一夜盤38,709",
-   "date": "2026-12-30 切點",
-   "source": "經濟日報",
-   "sourceUrl": "https://money.udn.com/money/story/11112/9969464"
+   "value": "38,814–39,358",
+   "change": "23:30前區間，終場未查得",
+   "date": "2026-12-30 23:30截點",
+   "source": "中時新聞網",
+   "sourceUrl": "https://www.chinatimes.com/realtimenews/20261230004880-260410"
   },
   {
    "name": "標普500",
-   "value": "7,393.40",
-   "change": "-25.57 (-0.34%)",
-   "date": "2026-12-29 收盤",
-   "source": "First Feed News",
-   "sourceUrl": "https://firstfeednews.com/2026/12/29/market-closing-bell-dec-29-2026/"
+   "value": "7,331.44",
+   "change": "-61.96 (-0.84%)",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "道瓊工業",
-   "value": "50,455.94",
-   "change": "-25.98 (-0.05%)",
-   "date": "2026-12-29 收盤",
-   "source": "First Feed News",
-   "sourceUrl": "https://firstfeednews.com/2026/12/29/market-closing-bell-dec-29-2026/"
+   "value": "49,962.51",
+   "change": "-493.43 (-0.98%)",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "那斯達克",
-   "value": "24,936.33",
-   "change": "-154.30 (-0.61%)",
-   "date": "2026-12-29 收盤",
-   "source": "First Feed News",
-   "sourceUrl": "https://firstfeednews.com/2026/12/29/market-closing-bell-dec-29-2026/"
+   "value": "24,729.82",
+   "change": "-206.51 (-0.83%)",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "費半 SOX",
-   "value": "9,634.80",
-   "change": "-190.27 (-1.94%)",
-   "date": "2026-12-29 收盤",
-   "source": "First Feed News",
-   "sourceUrl": "https://firstfeednews.com/2026/12/29/market-closing-bell-dec-29-2026/"
+   "value": "9,491.35",
+   "change": "-143.45 (-1.49%)",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "台積電 ADR (TSM)",
-   "value": "342.59 美元",
-   "change": "-1.56%",
-   "date": "2026-12-29 收盤",
-   "source": "市場彙整",
-   "sourceUrl": "https://blockchainnews.azurewebsites.net/stocks/sector/semiconductors"
+   "value": "341.38 美元",
+   "change": "-0.35%",
+   "date": "2026-12-30 收盤",
+   "source": "Finnhub",
+   "sourceUrl": "https://finnhub.io/?q=%22TSM%22"
   },
   {
    "name": "輝達 NVDA",
-   "value": "140.11 美元",
-   "change": "-1.23%",
-   "date": "2026-12-29 收盤",
-   "source": "市場彙整",
-   "sourceUrl": "https://blockchainnews.azurewebsites.net/stocks/sector/semiconductors"
+   "value": "136.67 美元",
+   "change": "-2.46%",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "美光 MU",
-   "value": "712.35 美元",
-   "change": "-4.54%",
-   "date": "2026-12-29 收盤",
-   "source": "First Feed News",
-   "sourceUrl": "https://firstfeednews.com/2026/12/29/market-closing-bell-dec-29-2026/"
+   "value": "698.22 美元",
+   "change": "-1.98%",
+   "date": "2026-12-30 收盤",
+   "source": "鉅亨網",
+   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
    "name": "VIX 恐慌指數",
-   "value": "15.55",
-   "change": "+0.78%",
-   "date": "2026-12-29 收盤",
+   "value": "16.82",
+   "change": "+8.17%",
+   "date": "2026-12-30 收盤",
    "source": "KabutoWire",
-   "sourceUrl": "https://kabutowire.com/en/news/us-stocks-close-2026-12-29"
+   "sourceUrl": "https://kabutowire.com/en/news/us-stocks-close-2026-12-30"
   },
   {
    "name": "美元指數 DXY",
-   "value": "106.77~106.81",
-   "change": "近22個月高",
-   "date": "2026-12-30",
-   "source": "TradingFuse",
-   "sourceUrl": "https://tradingfuse.com/research/tuesday-10y-5-064-5y-4-896-dollar-index-highest-close-since-february-2025-no-plan"
+   "value": "106.98",
+   "change": "+0.16%",
+   "date": "2026-12-30 收盤",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "10年期美債殖利率",
-   "value": "約5.06%",
-   "change": "盤中（12/29官方5.07%）",
-   "date": "2026-12-30盤中",
-   "source": "財政部平價殖利率整理",
-   "sourceUrl": "https://retailinterest.com/treasury/yield-curve"
+   "value": "5.06%",
+   "change": "-1bp",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "30年期美債殖利率",
-   "value": "5.46%",
-   "change": "官方收盤",
-   "date": "2026-12-29",
-   "source": "財政部平價殖利率整理",
-   "sourceUrl": "https://retailinterest.com/treasury/yield-curve"
+   "value": "5.47%",
+   "change": "+1bp",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "WTI 原油",
-   "value": "78.22 美元",
-   "change": "-0.90%",
-   "date": "2026-12-30 13:57台北",
-   "source": "Reuters",
-   "sourceUrl": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511"
+   "value": "77.07 美元",
+   "change": "-2.36%",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "Brent 原油",
-   "value": "86.32 美元",
-   "change": "-0.99%（3月合約）",
-   "date": "2026-12-30 13:55台北",
-   "source": "Reuters",
-   "sourceUrl": "https://www.channelnewsasia.com/business/oil-prices-dip-despite-gulf-tanker-attacks-6740511"
+   "value": "85.10 美元",
+   "change": "-4.78%",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "黃金期貨",
-   "value": "3,574.90 美元",
-   "change": "+0.30%",
-   "date": "2026-12-30 13:56台北",
-   "source": "Dow Jones",
-   "sourceUrl": "https://www.morningstar.com/news/dow-jones/202612293444/comex-gold-settles-108-lower-at-354940-data-talk"
+   "value": "3,532.40 美元",
+   "change": "-0.89%",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   },
   {
    "name": "白銀期貨",
-   "value": "41.72 美元",
-   "change": "+0.60%",
-   "date": "2026-12-30 13:56台北",
-   "source": "Dow Jones",
-   "sourceUrl": "https://www.morningstar.com/news/dow-jones/202612293445/comex-silver-settles-101-lower-at-41133-data-talk"
+   "value": "40.57 美元",
+   "change": "約-1.37%",
+   "date": "2026-12-30",
+   "source": "Globicus",
+   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
   }
  ],
  "businessCycle": {
@@ -378,24 +378,20 @@
  ],
  "headlines": [
   {
-   "title": "UKMTO警告281-26：阿曼灣汽車運輸船遭不明投射物擊中起火，船員傷亡未公布",
-   "url": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
+   "title": "美股連三跌、費半跌1.49%",
+   "url": "https://today.line.me/tw/v3/article/vXJjNvK"
   },
   {
-   "title": "台股漲301.47點收39,075.91點站回39,000，櫃買-0.26%",
-   "url": "https://www.twse.com.tw/zh/trading/foreign/t86.html"
+   "title": "Fed紀要偏鷹：幾乎所有官員支持進一步升息",
+   "url": "https://news.cnyes.com/news/id/6709690"
   },
   {
-   "title": "外資台指期淨空104,552口、投信淨多100,671口，差3,881口",
-   "url": "https://www.taifex.com.tw/cht/3/futContractsDate"
+   "title": "SK海力士向ASML採購約70億美元DUV設備",
+   "url": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762"
   },
   {
-   "title": "Fed 1月升息機率升至85%，美元指數近22個月高",
-   "url": "https://www.fxbus.com/en/news/20261230060913078706.html"
-  },
-  {
-   "title": "漢翔2634與氫谷動能簽氫巴國產化合作備忘錄",
-   "url": "https://www.cna.com.tw/news/afe/202612300070.aspx"
+   "title": "UKMTO 281-26阿曼灣汽車運輸船遭擊",
+   "url": "https://kaitanji.com/"
   }
  ],
  "chartSeries": {
@@ -829,7 +825,7 @@
   ]
  },
  "dualSeries": {
-  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-29收盤）",
+  "label": "雙系列比較（各週期首點=100標準化，日/週/月各35點，至2026-12-30收盤）",
   "seriesA": {
    "name": "標普500（首點=100）",
    "points": [
@@ -3872,6 +3868,10 @@
     [
      "2026-12-29",
      7393.4
+    ],
+    [
+     "2026-12-30",
+     7331.44
     ]
    ]
   },
@@ -6917,35 +6917,35 @@
     [
      "2026-12-29",
      9634.8
+    ],
+    [
+     "2026-12-30",
+     9491.35
     ]
    ]
   }
  },
  "highlights": [
   {
-   "label": "【重大突發】",
-   "text": "UKMTO官方警告281-26：汽車運輸船12/30 15:00台灣時間在富查伊拉東方5海里遭不明投射物擊中起火，警告16:37公布。"
+   "label": "【盤勢重點】",
+   "text": "加權39,075.91點（+0.78%）站回39,000點、櫃買299.96點（-0.26%）；台指期夜盤衝39,358點後下探38,814點（23:30截點），今日封關。"
   },
   {
-   "label": "【盤勢重點】",
-   "text": "加權39,075.91點（+0.78%）站回39,000、櫃買-0.26%，資訊服務+7.70%領漲，電子通路-2.18%連二日最弱，成交量縮13.9%。"
+   "label": "【美股連動】",
+   "text": "美股連三跌、費半跌1.49%，輝達跌2.46%、台積電ADR跌0.35%相對抗跌；Fed紀要偏鷹。"
   },
   {
    "label": "【籌碼重點】",
-   "text": "外資台指期淨空104,552口 vs 投信淨多100,671口極度對作、差3,881口；散戶小台+30.09%、微台+22.44%。"
-  },
-  {
-   "label": "【全球重點】",
-   "text": "日經封關+0.50%、KOSPI封關-1.16%，美股期貨S&P +0.2%；美元指數近22個月高，Fed 1月升息機率85%。"
+   "text": "外資台指期淨空104,552口 vs 投信淨多100,671口極度對作；散戶小台多空比+30.09%、微台+22.44%。"
   },
   {
    "label": "【今日事件】",
-   "text": "漢翔2634與台灣大3045簽合作備忘錄；SpaceX USSF-494天候取消延至1/4；12/31台股封關、Fed紀要台北03:00。"
+   "text": "台股封關日；中國PMI 09:30、法說9場、美國初領失業金21:30，1/1台美休市。"
   }
  ],
  "globalEvents": {
   "title": "全球重大公司事件行事曆＋結果跟進（常設，2026-12-21整理）",
-  "updatedAt": "2026-12-30 16:30",
+  "updatedAt": "2026-12-31 07:30",
   "upcoming": [
    [
     "日期時間（台北）",
