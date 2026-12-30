@@ -1,7 +1,71 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-30 13:07",
+ "updatedAt": "2026-12-30 19:07",
  "sections": [
+  {
+   "heading": "2026-12-30 19:07 國外：UKMTO警告281-26，阿曼灣汽車運輸船遭不明投射物擊中起火，船員傷亡未公布",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "汽車運輸船281-26",
+     "UKMTO官方警告：汽車運輸船2026-12-30 15:00台灣時間在阿曼灣富查伊拉東方5海里遭不明投射物擊中起火，第三方通報，船名、船員傷亡、損壞與攻擊者未公布；警告16:37台灣時間公布，晚於16:07檢查與16:30晚報"
+    ],
+    [
+     "定位說明",
+     "富查伊拉為阿聯酋港口城市；UKMTO警告原文寫「5NM east of Fujairah, Oman」，Reuters定位為阿曼灣富查伊拉東方5海里"
+    ],
+    [
+     "282-26漁船劫持",
+     "UKMTO遲報索馬利亞Durdura外海漁船12/29 19:00台灣時間遭8名武裝人員劫持，疑似海盜；未達速報門檻，併晨報"
+    ],
+    [
+     "與279-26／280-26區別",
+     "279-26為今日04:30荷姆茲入境油輪、280-26為09:46 Jazan煉油廠油輪，皆已速報；281-26為15:00阿曼灣汽車運輸船新事件不重複計數"
+    ],
+    [
+     "台灣",
+     "國防部12/30公布共機5架次（逾越中線4架次）、共艦5艘、公務船1艘，屬例行規模；川普區間內無對台新決策"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/"
+    },
+    {
+     "name": "Defcon Level引UKMTO官方警告281-26全文",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-vehicle-carrier-reported-hit-by-projectile-off-fujairah"
+    },
+    {
+     "name": "ThePrint轉載Reuters",
+     "url": "https://theprint.in/world/projectile-hits-vehicle-carrier-in-gulf-of-oman-ukmto-says/3140109/"
+    },
+    {
+     "name": "Defcon Level引UKMTO官方警告282-26全文",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-armed-persons-seize-fishing-dhow-off-somalia"
+    },
+    {
+     "name": "自由時報引中華民國國防部",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5687519"
+    },
+    {
+     "name": "Newtalk轉CNN專題",
+     "url": "https://newtalk.tw/news/view/2026-12-30/1079572"
+    },
+    {
+     "name": "Kyodo引日本氣象廳",
+     "url": "https://english.kyodonews.net/articles/-/95882"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/world/middle-east/projectile-hits-vehicle-carrier-gulf-oman-ukmto-says-2026-12-30/",
+   "pdfUrl": "https://drive.google.com/file/d/1q938pfwMJZLeC8ph8AKF_BgRBkYb_i3T/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-30 13:07 國外：UKMTO證實沙烏地Jazan煉油廠油輪遭不明投射物擊中（280-26），船員平安",
    "rows": [
