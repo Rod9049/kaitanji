@@ -1,7 +1,83 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-30 07:07",
+ "updatedAt": "2026-12-30 13:07",
  "sections": [
+  {
+   "heading": "2026-12-30 13:07 國外：UKMTO證實沙烏地Jazan煉油廠油輪遭不明投射物擊中（280-26），船員平安",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "Jazan煉油廠油輪280-26",
+     "UKMTO官方證實：油輪2026-12-30 09:46台灣時間在沙烏地Jazan煉油廠遭不明投射物擊中，船員平安、無環境影響通報，船名、損壞與攻擊者未公布；警告11:37台灣時間公布，晚於10:07檢查"
+    ],
+    [
+     "煉油廠與警報",
+     "Jazan煉油廠日煉量40萬桶；沙烏地民防潛在危險警報發布數分鐘後宣布威脅解除，未說明設施是否受影響，煉油廠受損或停運未公布"
+    ],
+    [
+     "未證實宣稱",
+     "胡塞宣稱攻擊Najran、Jazan能源設施與Yanbu東方泵站並要求撤離紅海七港口，沙方未證實損壞，不寫成供應中斷、不與280-26直接歸因"
+    ],
+    [
+     "油價（盤後）",
+     "Brent 01:27 GMT每桶88.62美元跌0.84%、WTI 78.46美元跌0.60%；報價早於280-26事件，不反映本事件反應"
+    ],
+    [
+     "與279-26區別",
+     "279-26為今日04:30荷姆茲入境油輪、07:07已速報；280-26為09:46 Jazan煉油廠油輪新事件不重複計數"
+    ],
+    [
+     "台灣",
+     "國防部12/30公布共機5架次（逾越中線4架次）、共艦5艘、公務船1艘，屬例行規模；川普區間內無對台新決策"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Gulf News即時報導引UKMTO警告280-26",
+     "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076"
+    },
+    {
+     "name": "Arab Times引UKMTO警告280-26",
+     "url": "https://www.arabtimesonline.com/news/tanker-struck-by-unknown-projectile-near-saudi-arabias-jizan-refinery/"
+    },
+    {
+     "name": "Defcon Level引UKMTO官方警告280-26全文",
+     "url": "https://www.defconlevel.com/alert/2026-12-30-ukmto-tanker-struck-by-projectile-at-saudi-arabia-s-jizan-refinery"
+    },
+    {
+     "name": "ThePrint轉載Reuters",
+     "url": "https://theprint.in/world/saudi-arabia-lifts-jazan-alert-ukmto-says-tanker-hit-at-refinery/3139851/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-civil-defence-lifts-danger-warning-jazan-after-houthi-threats-2026-12-30/"
+    },
+    {
+     "name": "Reuters油價報導",
+     "url": "https://www.reuters.com/business/energy/oil-prices-dip-despite-fresh-houthi-strikes-saudi-energy-facilities-2026-12-30/"
+    },
+    {
+     "name": "自由時報引中華民國國防部",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5687519"
+    },
+    {
+     "name": "Kyodo引日本氣象廳",
+     "url": "https://english.kyodonews.net/articles/-/95882"
+    },
+    {
+     "name": "SCMP",
+     "url": "https://www.scmp.com/news/us/diplomacy/article/3379738/chinas-military-build-raises-crisis-risk-us-and-allies-pentagon-warns"
+    }
+   ],
+   "sourceUrl": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+   "pdfUrl": "https://drive.google.com/file/d/1wyl8jOwuMVCgsWe4rm0zt19hidBsqgex/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-30 07:07 國外：UKMTO證實荷姆茲入境油輪遭不明投射物擊中（279-26），船員平安",
    "rows": [
