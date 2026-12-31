@@ -1,7 +1,71 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-30 19:07",
+ "updatedAt": "2026-12-31 10:07",
  "sections": [
+  {
+   "heading": "2026-12-31 10:07 台灣/國外：川普簽署豪豬法案加速對台軍售、台灣享北約+待遇；胡塞彈道飛彈朝利雅德遭攔截、首都傳爆炸聲",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "豪豬法案簽署",
+     "川普2026-12-30簽署S.1744豪豬法案成法（白宮官方聲明），台灣享北約+待遇；中央社12/31 05:52台灣時間發布，今日07:30晨報未收錄，本封速報補齊"
+    ],
+    [
+     "法案重點",
+     "對台軍售國會審查期30天縮至15天、通報門檻1,400萬提高至2,500萬美元；第三方對台移轉取消須經美國總統同意；國務院90天評估加速盟國轉讓、180天簡報；7年失效，不改變台灣關係法政策，未直接新增軍售項目"
+    ],
+    [
+     "利雅德飛彈攔截",
+     "胡塞朝利雅德發射彈道飛彈遭聯軍攔截（聯軍說法），此前威脅攻擊Majdoul Tower，沙方警報約10分鐘解除、首都傳爆炸聲；AFP未見濃煙或明顯重大損害，傷亡損害未公布"
+    ],
+    [
+     "台灣",
+     "國防部12/31公布共機1架次進入西南空域、共艦7艘、公務船5艘、空飄氣球2顆，屬例行規模"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "美國白宮官方聲明",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/"
+    },
+    {
+     "name": "中央社",
+     "url": "https://www.cna.com.tw/news/aipl/202612310016.aspx"
+    },
+    {
+     "name": "Taiwan News",
+     "url": "https://taiwannews.com.tw/zh/news/6494859"
+    },
+    {
+     "name": "TVBS",
+     "url": "https://news.tvbs.com.tw/world/4073126"
+    },
+    {
+     "name": "Gulf News引AFP",
+     "url": "https://gulfnews.com/world/gulf/saudi/explosion-heard-in-saudi-capital-after-aerial-threat-alert-1.500801111"
+    },
+    {
+     "name": "Malay Mail引AFP",
+     "url": "https://www.malaymail.com/amp/news/world/2026/12/31/explosion-heard-in-saudi-capital-after-houthis-threaten-iconic-tower/249019"
+    },
+    {
+     "name": "Interfax",
+     "url": "https://www.interfax.ru/world/1139902"
+    },
+    {
+     "name": "青年日報引中華民國國防部",
+     "url": "https://www.ydn.com.tw/tw/News/ugC_News_Detail.aspx?ID=653897"
+    }
+   ],
+   "sourceUrl": "https://www.whitehouse.gov/briefings-statements/2026/12/president-trump-signed-103-congressional-bills-into-law-and-issued-3-vetoes/",
+   "pdfUrl": "https://drive.google.com/file/d/1e10AUsqUB3tMEhGipMh5Spn1XZuKeGgm/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-30 19:07 國外：UKMTO警告281-26，阿曼灣汽車運輸船遭不明投射物擊中起火，船員傷亡未公布",
    "rows": [
