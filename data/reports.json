@@ -1,7 +1,15 @@
 {
  "title": "站內報告",
- "updatedAt": "2026-12-31 07:30",
+ "updatedAt": "2026-12-31 16:30",
  "reports": [
+  {
+   "id": "evening-20261231-1630",
+   "title": "探吉晚報（2026-12-31 16:30）",
+   "time": "2026-12-31 16:30",
+   "desc": "加權38,835.27點（-0.62%）封關跌回39,000下、櫃買+0.75%，三大法人賣超214.15億元，外資台指期淨空102,910口土洋極度對作，巴菲特指標推算約353.8%危險級距。",
+   "pdf": "https://drive.google.com/file/d/1MbgnM06WYflu9KO-yFZ1HDdBKBczmd2S/view?usp=drivesdk",
+   "sourceTab": "full"
+  },
   {
    "id": "morning-20261231-0730",
    "title": "探吉晨報（2026-12-31 07:30）",
