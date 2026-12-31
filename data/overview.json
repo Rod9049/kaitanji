@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31 16:30",
- "theme": "【探吉晚報】台股封關跌240.64點收38,835.27點（-0.62%）跌回39,000下、櫃買302.22點（+0.75%），資訊服務+6.17%連二日居首，塑膠-5.28%領跌。三大法人合計賣超214.15億元（外資-214.71、投信-18.74、自營商+19.31億元）。外資台指期淨空102,910口、投信淨多100,317口極度對作、差2,593口，散戶小台多空比+27.79%、微台+24.71%。美國精煉銅15%關稅2027-01-01生效、LME銅+6.8%，Fed 1月升息機率85%，中國PMI 49.5連三月收縮。",
+ "updatedAt": "2026-12-31 23:30",
+ "theme": "【23:30最後開市日更新】台股封關收38,835.27點（-0.62%）；上市融資金額4,218.81億元續增16.12億元、融券211,291張，上櫃融資（4碼）1,831,158張。台指期夜盤一度站上39,000點後跌逾280點、高低震盪逾400點。美股封關日盤中四大指數齊跌，費半9,466.01點（約-0.27%）、台積電ADR 339.68美元（-0.50%，23:27台北盤中）。川普評估對伊朗新一輪打擊未做最終決定，油價盤中漲約6%，10年期美債殖利率5.15%。",
  "quotes": [
   {
    "name": "加權指數",
@@ -20,49 +20,49 @@
   },
   {
    "name": "台指期夜盤（1月）",
-   "value": "盤中查無",
-   "change": "前一夜盤38,814~39,358",
-   "date": "2026-12-31 切點",
-   "source": "中時新聞網",
-   "sourceUrl": "https://www.chinatimes.com/realtimenews/20261230004880-260410"
+   "value": "跌逾280點",
+   "change": "一度站上39,000、高低震盪逾400點",
+   "date": "2026-12-31 22:48報導（盤中）",
+   "source": "TVBS",
+   "sourceUrl": "https://news.tvbs.com.tw/money/4073558"
   },
   {
    "name": "標普500",
-   "value": "7,331.44",
-   "change": "-61.96 (-0.84%)",
-   "date": "2026-12-30 收盤",
-   "source": "鉅亨網",
-   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
+   "value": "7,315.53",
+   "change": "-15.91 (-0.22%)",
+   "date": "2026-12-31 美股盤中",
+   "source": "TVBS",
+   "sourceUrl": "https://news.tvbs.com.tw/money/4073558"
   },
   {
    "name": "道瓊工業",
-   "value": "49,962.51",
-   "change": "-493.43 (-0.98%)",
-   "date": "2026-12-30 收盤",
-   "source": "鉅亨網",
-   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
+   "value": "49,815.99",
+   "change": "-146.52 (-0.29%)",
+   "date": "2026-12-31 美股盤中",
+   "source": "TVBS",
+   "sourceUrl": "https://news.tvbs.com.tw/money/4073558"
   },
   {
    "name": "那斯達克",
-   "value": "24,729.82",
-   "change": "-206.51 (-0.83%)",
-   "date": "2026-12-30 收盤",
-   "source": "鉅亨網",
-   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
+   "value": "24,668.61",
+   "change": "-61.21 (-0.25%)",
+   "date": "2026-12-31 美股盤中",
+   "source": "TVBS",
+   "sourceUrl": "https://news.tvbs.com.tw/money/4073558"
   },
   {
    "name": "費半 SOX",
-   "value": "9,491.35",
-   "change": "-143.45 (-1.49%)",
-   "date": "2026-12-30 收盤",
-   "source": "鉅亨網",
-   "sourceUrl": "https://today.line.me/tw/v3/article/vXJjNvK"
+   "value": "9,466.01",
+   "change": "約-25.34 (約-0.27%)",
+   "date": "2026-12-31 美股盤中",
+   "source": "TVBS",
+   "sourceUrl": "https://news.tvbs.com.tw/money/4073558"
   },
   {
    "name": "台積電 ADR (TSM)",
-   "value": "341.38 美元",
-   "change": "-0.35%",
-   "date": "2026-12-30 收盤",
+   "value": "339.68 美元",
+   "change": "-1.71 (-0.50%)",
+   "date": "2026-12-31 23:27台北盤中",
    "source": "Finnhub",
    "sourceUrl": "https://finnhub.io/?q=%22TSM%22"
   },
@@ -100,11 +100,11 @@
   },
   {
    "name": "10年期美債殖利率",
-   "value": "約5.118%",
-   "change": "盤中升破5.10%（12/30收5.06%）",
+   "value": "5.15%",
+   "change": "盤中（12/30收5.06%）",
    "date": "2026-12-31盤中",
-   "source": "Globicus",
-   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
+   "source": "ETF.net彙整",
+   "sourceUrl": "https://etf.net/news/oil-jumps-on-iran-strike-report-2026-12-31"
   },
   {
    "name": "30年期美債殖利率",
@@ -116,19 +116,19 @@
   },
   {
    "name": "WTI 原油",
-   "value": "79.80 美元",
-   "change": "約+3.6%",
-   "date": "2026-12-31 15:35台北",
-   "source": "Globicus",
-   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
+   "value": "80.95 美元",
+   "change": "約+6.0%",
+   "date": "2026-12-31 18:15台北盤中",
+   "source": "Reuters彙整",
+   "sourceUrl": "https://investedalpha.com/news/oil-jumps-6-percent-on-report-trump-weighs-new-iran-strikes-stock-futures-fall-on-final-day-of-2026"
   },
   {
    "name": "Brent 原油",
-   "value": "87.87 美元",
-   "change": "約+3.5%",
-   "date": "2026-12-31 15:35台北",
-   "source": "Globicus",
-   "sourceUrl": "https://globicus.com/daily-markets-2026-12-30/"
+   "value": "89.42 美元",
+   "change": "+6.05%",
+   "date": "2026-12-31 18:15台北盤中",
+   "source": "Reuters彙整",
+   "sourceUrl": "https://investedalpha.com/news/oil-jumps-6-percent-on-report-trump-weighs-new-iran-strikes-stock-futures-fall-on-final-day-of-2026"
   },
   {
    "name": "黃金期貨",
@@ -378,20 +378,20 @@
  ],
  "headlines": [
   {
-   "title": "台股封關跌240.64點收38,835.27點跌回39,000下，櫃買+0.75%",
-   "url": "https://www.twse.com.tw/zh/trading/foreign/t86.html"
+   "title": "台指期夜盤一度站上39,000點後跌逾280點，美股封關日四大指數盤中齊跌",
+   "url": "https://news.tvbs.com.tw/money/4073558"
   },
   {
-   "title": "外資台指期淨空102,910口、投信淨多100,317口，差2,593口",
-   "url": "https://www.taifex.com.tw/cht/3/futContractsDate"
+   "title": "上市融資金額4,218.81億元續增16.12億元，融券211,291張（12/31）",
+   "url": "https://www.twse.com.tw/zh/trading/margin/mi-margn.html"
   },
   {
-   "title": "美國精煉銅15%關稅2027-01-01生效，LME銅+6.8%",
-   "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+   "title": "川普評估對伊朗新一輪打擊未做最終決定，油價盤中漲約6%",
+   "url": "https://etf.net/news/oil-jumps-on-iran-strike-report-2026-12-31"
   },
   {
-   "title": "中國12月製造業PMI 49.5連三月收縮",
-   "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html"
+   "title": "美國初領失業金18.8萬人（至12/26當週），前週修訂值18.2萬人",
+   "url": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/"
   }
  ],
  "chartSeries": {
@@ -6928,19 +6928,19 @@
  "highlights": [
   {
    "label": "【盤勢重點】",
-   "text": "加權38,835.27點（-0.62%）封關跌回39,000下、櫃買+0.75%，資訊服務+6.17%連二日居首，塑膠-5.28%領跌，成交量增16.8%。"
+   "text": "加權38,835.27點（-0.62%）封關、櫃買302.22點（+0.75%）；台指期夜盤一度站上39,000點後跌逾280點，高低震盪逾400點。"
   },
   {
    "label": "【籌碼重點】",
-   "text": "外資台指期淨空102,910口 vs 投信淨多100,317口極度對作、差2,593口；散戶小台+27.79%收斂、微台+24.71%。"
+   "text": "上市融資金額4,218.81億元續增16.12億元、融券211,291張；上櫃融資（4碼）1,831,158張、融券32,066張。外資台指期淨空102,910口 vs 投信淨多100,317口（2026-12-31盤後，見晚報內文期貨章節）。極度對作、雙方淨部位規模接近（絕對值差2,593口，僅規模對照），跨年長假後1/4開盤波動可能放大（異常提示，非投資建議）。"
   },
   {
    "label": "【全球重點】",
-   "text": "美國精煉銅15%關稅2027-01-01生效、LME銅+6.8%；恆生封關+0.22%、上證+0.76%，Fed 1月升息機率85%。"
+   "text": "美股封關日盤中四大指數齊跌，費半約-0.27%、台積電ADR -0.50%（23:27台北）；油價盤中漲約6%，10年期美債殖利率5.15%。"
   },
   {
    "label": "【今日事件】",
-   "text": "豪豬法案簽署與利雅德攔截已速報；中國PMI 49.5連三月收縮；1/1休市、1/4開紅盤，SpaceX窗口1/4約09:20。"
+   "text": "川普評估對伊朗新一輪打擊未做最終決定；美國初領失業金18.8萬人。1/1台美休市，1/4開紅盤。"
   }
  ],
  "globalEvents": {
