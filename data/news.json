@@ -1,7 +1,83 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2026-12-31 23:30",
+ "updatedAt": "2027-01-01 13:07",
  "sections": [
+  {
+   "heading": "2027-01-01 13:07 國外：UKMTO警告283-26阿曼外海油輪遭不明投射物擊中；荷姆茲VLCC「MT AL FAYA」遭擊3人失蹤",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "UKMTO警告283-26",
+     "台灣時間2027-01-01 06:56，阿曼Sohar北方約9海里油輪遭不明投射物擊中或在其附近爆炸，無傷亡通報；船名、攻擊者、損壞與環境影響未公布"
+    ],
+    [
+     "MT AL FAYA遭擊",
+     "賴比瑞亞籍VLCC於2026-12-31穿越荷姆茲海峽遭投射物擊中，印度官方證實3人失蹤含2名印度船員，滅火與搜救進行中；與283-26為不同船隻"
+    ],
+    [
+     "伊朗南部爆炸聲（未證實）",
+     "Bandar Abbas與Qeshm島凌晨傳爆炸聲無法獨立證實；美軍中央司令部否認攻擊伊朗，荷莫茲甘省稱機場未遭攻擊；川普稱對伊朗攻擊並非迫在眉睫"
+    ],
+    [
+     "聯軍攔截",
+     "沙烏地領導聯軍稱12/31攔截胡塞巡弋飛彈、2架無人機與紅海南部爆炸船，清除26枚漂流水雷；傷亡損害未公布"
+    ],
+    [
+     "台灣",
+     "國防部1/1公布共艦5艘、未偵獲共機、空飄氣球1顆，屬例行規模；川普社群查無對台新決策"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Gulf News引UKMTO",
+     "url": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186"
+    },
+    {
+     "name": "Al Jazeera即時報導",
+     "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?update=5295625"
+    },
+    {
+     "name": "The Hindu",
+     "url": "https://www.thehindu.com/news/national/two-indian-seafarers-missing-after-oil-tanker-attacked-in-strait-of-hormuz/article71877866.ece"
+    },
+    {
+     "name": "The Week引印度航運部長Sonowal於X貼文",
+     "url": "https://www.theweek.in/news/middle-east/2027/01/01/two-indian-seafarers-missing-after-projectile-strikes-oil-tanker-in-strait-of-hormuz.html"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
+    },
+    {
+     "name": "The Jerusalem Post",
+     "url": "https://www.jpost.com/international/article-920024"
+    },
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/world/gulf/saudi/houthi-cruise-missile-2-drones-and-bomb-boat-intercepted-saudi-led-coalition-1.500802130"
+    },
+    {
+     "name": "Saudi Gazette",
+     "url": "https://saudigazette.com.sa/article/667367/saudi-arabia/saudi-air-defenses-intercept-houthi-cruise-missile-and-drones-launched-toward-riyadh-and-western-regions"
+    },
+    {
+     "name": "自由時報引中華民國國防部",
+     "url": "https://def.ltn.com.tw/article/breakingnews/5689555"
+    },
+    {
+     "name": "Bangkok Post",
+     "url": "https://www.bangkokpost.com/world/3380374/taiwans-leader-says-relations-with-us-remain-strong-and-robust"
+    }
+   ],
+   "sourceUrl": "https://gulfnews.com/world/gulf/oman/tanker-reports-explosion-off-oman-as-uk-issues-maritime-warning-near-strait-of-hormuz-1.500802186",
+   "pdfUrl": "https://drive.google.com/file/d/16LevaALbaAHDvQ3cizTeHBoaTmQa3Trf/view?usp=drivesdk"
+  },
   {
    "heading": "2026-12-31 23:30 更新（非速報）：川普評估對伊朗新一輪打擊未做最終決定、油價盤中漲約6%；伊朗油輪觸雷宣稱未證實",
    "rows": [
