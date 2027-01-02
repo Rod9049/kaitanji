@@ -1,7 +1,79 @@
 {
  "title": "重大突發新聞",
- "updatedAt": "2027-01-01 13:07",
+ "updatedAt": "2027-01-02 13:07",
  "sections": [
+  {
+   "heading": "2027-01-02 13:07 國外：美以恢復大規模空襲伊朗、伊朗飛彈反擊以色列與沙烏地，油價週末盤急漲",
+   "rows": [
+    [
+     "項目",
+     "內容"
+    ],
+    [
+     "美以空襲伊朗",
+     "美國時間1/1晚間（台灣時間1/2清晨起）美以恢復大規模空襲，川普Truth Social證實，美軍中央司令部稱對革命衛隊主要作戰行動持續中，首小時投下GBU-43；以方稱目標為指揮官、飛彈發射場、防空與核計畫，官員稱預計持續數日"
+    ],
+    [
+     "伊朗反擊",
+     "伊朗飛彈攻擊特拉維夫、耶路撒冷等地；沙烏地稱攔截5枚朝Al Kharj彈道飛彈，約旦稱擊落7枚；革命衛隊命中宣稱未獨立證實"
+    ],
+    [
+     "傷亡",
+     "伊朗紅新月會稱31省中至少27省遭襲，國營電視台稱Bandar Abbas 4人死亡含1名1歲女嬰；完整傷亡未公布，穆吉塔巴生死未獲官方證實"
+    ],
+    [
+     "油價",
+     "WTI週末平台交易跳漲近8%（非正式期貨收盤）；12/31布蘭特期貨漲7.1%至90.33美元、WTI漲5.9%至80.87美元"
+    ],
+    [
+     "台灣",
+     "國防部1/2公布共艦5艘、未偵獲共機、空飄氣球1顆，屬例行規模；川普社群查無對台關稅、晶片、軍售、台海新決策"
+    ]
+   ],
+   "notes": [
+    "原文連結直連來源網站；本內容為資訊整理，不構成投資建議。"
+   ],
+   "sources": [
+    {
+     "name": "Reuters即時報導",
+     "url": "https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/"
+    },
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+    },
+    {
+     "name": "Air & Space Forces Magazine",
+     "url": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/"
+    },
+    {
+     "name": "聯合新聞網引中央社",
+     "url": "https://udn.com/news/story/124061/9975894"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/world/middle-east/saudi-arabia-says-it-intercepts-five-missiles-launched-iran-reserves-right-2027-01-02/"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/energy/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-2027-01-02/"
+    },
+    {
+     "name": "Gulf News即時更新",
+     "url": "https://gulfnews.com/uae/middle-east-war-us-drops-mother-of-all-bombs-on-iran-uae-issues-missile-warnings-1.500802959"
+    },
+    {
+     "name": "Newtalk引中華民國國防部",
+     "url": "https://newtalk.tw/news/view/2027-01-02/1079925"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/business/aerospace-defense/israel-says-iran-assault-will-take-time-2027-01-02/"
+    }
+   ],
+   "sourceUrl": "https://www.reuters.com/live/iran-war-live-us-israel-launch-new-wave-major-air-attacks-tehran-2027-01-02/",
+   "pdfUrl": "https://drive.google.com/file/d/1UbnMDofDYWt_7ojq9oYgIfCGaYmf8ruQ/view?usp=drivesdk"
+  },
   {
    "heading": "2027-01-01 13:07 國外：UKMTO警告283-26阿曼外海油輪遭不明投射物擊中；荷姆茲VLCC「MT AL FAYA」遭擊3人失蹤",
    "rows": [
